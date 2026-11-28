@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-11-28T23:35:38+08:00",
+  "updated_at": "2026-11-29T06:30:33+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDErZMIEfkTLc9qUSzFWAEc261128.shtml",
@@ -1817,9 +1817,11 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/11/11/d9af84c29c8e432f864c5eb25bafea89-64816111-1.jpg",
       "kind": "highlight",
       "duration": 163,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:28:30+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-11-29T06:30:33+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/11/VIDEk5XRmUge3ptcshiDPaDl261111.shtml",
@@ -1852,9 +1854,11 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/11/f84d762205364d5bada1c83b2a4df77e-64815825-1.jpg",
       "kind": "highlight",
       "duration": 164,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:28:30+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-11-29T06:30:33+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/11/VIDELvF8o2CTJMH9P7gLaKIU261111.shtml",
@@ -1879,9 +1883,11 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/11/10/c849587365464eb3a435d8317057ede0-64794843-1.jpg",
       "kind": "top",
       "duration": 148,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:28:30+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-11-29T06:30:33+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/11/10/VIDEKFC1XqU9IvFm4OVMSvDN261110.shtml",
@@ -1907,7 +1913,7 @@
       "kind": "top",
       "duration": 74,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:28:30+08:00",
+      "checked_at": "2026-11-29T06:30:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1987,7 +1993,7 @@
       "kind": "highlight",
       "duration": 244,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:28:30+08:00",
+      "checked_at": "2026-11-29T06:30:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1998,7 +2004,7 @@
       "kind": "highlight",
       "duration": 72,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:28:30+08:00",
+      "checked_at": "2026-11-29T06:30:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2009,7 +2015,7 @@
       "kind": "highlight",
       "duration": 93,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:28:30+08:00",
+      "checked_at": "2026-11-29T06:30:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2091,7 +2097,7 @@
       "kind": "highlight",
       "duration": 121,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:41:53+08:00",
+      "checked_at": "2026-11-29T06:30:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2118,7 +2124,7 @@
       "kind": "highlight",
       "duration": 99,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:41:53+08:00",
+      "checked_at": "2026-11-29T06:30:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2137,7 +2143,7 @@
       "kind": "highlight",
       "duration": 121,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:41:53+08:00",
+      "checked_at": "2026-11-29T06:30:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2188,7 +2194,7 @@
       "kind": "highlight",
       "duration": 108,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:41:53+08:00",
+      "checked_at": "2026-11-29T06:30:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2199,7 +2205,7 @@
       "kind": "highlight",
       "duration": 133,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:41:53+08:00",
+      "checked_at": "2026-11-29T06:30:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2989,49 +2995,6 @@
       "url": "https://tv.cctv.com/2026/10/30/VIDE3uRLJEyi2cUAKDldYUS9261030.shtml",
       "title": "[NBA]小布泽尔三双 灰熊保持全胜",
       "date": "2026-10-30",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/10/29/VIDEIGO0tyU3yyivqC5sUa34261029.shtml",
-      "title": "[NBA]38岁库里44分 勇士战胜森林狼",
-      "date": "2026-10-29",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/10/29/VIDEt72cK93lYLwEUVT4efFH261029.shtml",
-      "title": "[NBA]布泽利斯空接暴扣领衔10月29日NBA五佳球",
-      "date": "2026-10-29",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/10/29/7597f5f2b00f453aa8630ab792965ad3-64331169-1.jpg",
-      "kind": "top",
-      "duration": 80,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T14:00:42+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://tv.cctv.com/2026/10/29/VIDErhGJovkGSW08sBimA6CB261029.shtml",
-      "title": "[NBA]41岁詹姆斯两双 76人击败步行者",
-      "date": "2026-10-29",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/10/29/VIDEOj7qPHsOz3W22rTnRffZ261029.shtml",
-      "title": "[NBA]七人得分上双 马刺主场大胜国王",
-      "date": "2026-10-29",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/10/29/VIDEN0papcWMOoHovLYaau7l261029.shtml",
-      "title": "[NBA]唐斯大号两双 尼克斯迎来新赛季首胜",
-      "date": "2026-10-29",
       "image": "",
       "kind": "other",
       "duration": 0
