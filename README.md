@@ -61,3 +61,12 @@ V1.0.0 标签不变。B 站主账号之外，发现多伦多猛龙发布的2019�
 
 
 P0专项本地检查支持 `--decode` 三位置真实MPEG-TS分片抽样，见 [本地验收说明](docs/replay-home.md)。B站候选新增未核验的球队录像记录，冷却机制不变。
+
+
+## 三源统一入口（含央视录像测试）
+
+- GH-Proxy：https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/v1-all-proxy.json
+- GHFast：https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/v1-all-ghfast.json
+- GitHub 直连：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/v1-all.json
+
+统一加载 B 站官方公开视频、央视长时比赛（本地测试）和 NBA 官网已解码短片。B站及官网短片继续使用 v1.0.0 标签代码，央视使用独立测试模块。央视录像尚未通过实际播放验收；B站经典整场录像仍待专项核验，暂不加入。旧版双源接口保持不变。GitHub 代理仅用于配置、脚本和索引，不转发媒体。
