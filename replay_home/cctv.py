@@ -21,7 +21,10 @@ HEADERS={'User-Agent':'Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 Chrome
 PAGES={'sports.cctv.com','tv.cctv.com','sports.cctv.cn','tv.cctv.cn'}
 DENIALS={401,403,412,429,451}
 # CCTV/CNTV public origins and the documented official HLS CDN hostname.
-CDN_EXACT={'hls.cntv.kcdnvip.com'}
+# hls.cntv.cdn20.com was returned verbatim by CCTV's public metadata API
+# for the 2026-11-28 Lakers/Spurs match (data/cctv-metadata-audit.json).
+# This is origin recognition only, not a grant of playback permission.
+CDN_EXACT={'hls.cntv.kcdnvip.com','hls.cntv.cdn20.com'}
 CDN_SUFFIX=('cctv.com','cctv.cn','cntv.cn','cntv.com')
 MIN_SECONDS=4200
 
@@ -148,10 +151,17 @@ def choose_hls(data):
     if d.get('scheme')=='http' and d.get('format')=='m3u8':code='hls_http_not_supported'
     raise HlsSelectionError(code,d)
 
+def safe_origin_label(url):
+    d=hls_description(url)
+    return (d.get('scheme','')+' '+d.get('host','')).strip()
+
+def manifest_origin_error(url):
+    return HlsSelectionError('manifest_origin_not_approved',hls_description(url))
+
 def diagnostic_label(exc):
     if isinstance(exc,HlsSelectionError):
         d=exc.description
-        reason={'hls_missing':'未返回HLS地址','hls_http_not_supported':'返回HTTP地址，未获当前安全策略许可','hls_origin_not_approved':'CDN地址未核验','hls_invalid_format':'返回格式非M3U8','hls_invalid_url':'媒体地址无效'}.get(exc.code,exc.code)
+        reason={'hls_missing':'未返回HLS地址','hls_http_not_supported':'返回HTTP地址，未获当前安全策略许可','hls_origin_not_approved':'CDN地址未核验','hls_invalid_format':'返回格式非M3U8','hls_invalid_url':'媒体地址无效','manifest_origin_not_approved':'清单分片或子清单来源未核验'}.get(exc.code,exc.code)
         return reason+('｜'+d.get('scheme','')+' '+d.get('host','') if d.get('host') else '')
     return status(exc)
 
@@ -192,8 +202,8 @@ def manifest(url,expected,fetch=None,include_segments=False):
             if line.startswith('#EXT-X-MEDIA:') and 'URI=' in line:raise ValueError('external_media_not_validated')
             if 'URI=' in line:
                 for m in re.finditer(r'URI="([^"]+)"',line):
-                    if not media_origin(urljoin(current,m[1])):raise ValueError('unapproved_manifest_uri')
-            if not line.startswith('#') and not media_origin(urljoin(current,line)):raise ValueError('unapproved_manifest_uri')
+                    if not media_origin(urljoin(current,m[1])):raise manifest_origin_error(urljoin(current,m[1]))
+            if not line.startswith('#') and not media_origin(urljoin(current,line)):raise manifest_origin_error(urljoin(current,line))
         durations=[]
         for line in lines:
             if line.startswith('#EXTINF:'):

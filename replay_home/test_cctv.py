@@ -53,4 +53,18 @@ class Tests(unittest.TestCase):
         import json
         with patch.object(c,'read_text',side_effect=['var guid = "'+'a'*32+'";',json.dumps(data)]):
             with self.assertRaisesRegex(ValueError,'provider_restricted'):c.fetch_metadata(X)
+    def test_verified_new_cdn_exact_host(self):
+        u='https://hls.cntv.cdn20.com/original.m3u8?token=fixture'
+        self.assertEqual(c.choose_hls({'hls_url':u}),u)
+        self.assertTrue(c.media_origin('https://hls.cntv.cdn20.com/segment.ts'))
+        self.assertFalse(c.media_origin('https://other.cdn20.com/a.m3u8'))
+        self.assertFalse(c.media_origin('https://hls.cntv.cdn20.com.evil.test/a.m3u8'))
+        self.assertFalse(c.media_origin('http://hls.cntv.cdn20.com/a.m3u8'))
+        self.assertEqual(c.manifest(u,6179,lambda x:vod())['duration'],6179)
+    def test_unapproved_segment_origin_sanitized(self):
+        with self.assertRaises(c.HlsSelectionError) as got:
+            c.manifest(HLS,6179,lambda u:vod().replace('seg0.ts','https://other.cdn20.com/secret.ts?token=fixture'))
+        self.assertEqual(got.exception.code,'manifest_origin_not_approved')
+        self.assertNotIn('fixture',c.diagnostic_label(got.exception))
+        self.assertNotIn('/secret.ts',str(got.exception.description))
 if __name__=='__main__':unittest.main()
