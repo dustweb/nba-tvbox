@@ -1,50 +1,17 @@
 {
   "source": "NBA public newsroom MP4",
-  "updated_at": "2026-11-28T06:00:41+00:00",
+  "updated_at": "2026-11-28T07:23:48+00:00",
   "items": [
-    {
-      "id": "klay",
-      "title": "汤普森比赛三分片段",
-      "date": "2026-01",
-      "url": "https://cdn.nba.com/manage/2026/01/Klay.mp4",
-      "source": "https://www.nba.com/news/the-athletic-klay-thompson-love-for-the-game-keeps-him-going",
-      "kind": "history",
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-11-28T06:00:41+00:00"
-    },
-    {
-      "id": "hawks_challenge",
-      "title": "湖人对老鹰比赛片段（一）",
-      "date": "2026-01",
-      "url": "https://cdn.nba.com/manage/2026/01/Hawks-failed-challenge.mp4",
-      "source": "https://www.nba.com/news/the-athletic-lakers-reveal-their-blueprint",
-      "kind": "history",
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-11-28T06:00:41+00:00"
-    },
-    {
-      "id": "luka",
-      "title": "东契奇比赛片段",
-      "date": "2026-01",
-      "url": "https://cdn.nba.com/manage/2026/01/Luka-7th-turnover.mp4",
-      "source": "https://www.nba.com/news/the-athletic-lakers-reveal-their-blueprint",
-      "kind": "history",
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-11-28T06:00:41+00:00"
-    },
     {
       "id": "stew_queta",
       "title": "斯图尔特对凯尔特人防守片段",
       "date": "2026-01",
       "url": "https://cdn.nba.com/manage/2026/01/Stew-block-on-Queta.mp4",
       "source": "https://www.nba.com/news/the-athletic-secret-to-isaiah-stewarts-shot-blocking-prowess",
-      "kind": "history",
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T06:00:41+00:00"
+      "checked_at": "2026-11-28T07:23:48+00:00",
+      "kind": "history"
     },
     {
       "id": "stew_hawks",
@@ -52,10 +19,43 @@
       "date": "2026-01",
       "url": "https://cdn.nba.com/manage/2026/01/Stew-block-on-Hawks.mp4",
       "source": "https://www.nba.com/news/the-athletic-secret-to-isaiah-stewarts-shot-blocking-prowess",
-      "kind": "history",
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T06:00:41+00:00"
+      "checked_at": "2026-11-28T07:23:48+00:00",
+      "kind": "history"
+    },
+    {
+      "id": "luka",
+      "title": "东契奇比赛片段",
+      "date": "2026-01",
+      "url": "https://cdn.nba.com/manage/2026/01/Luka-7th-turnover.mp4",
+      "source": "https://www.nba.com/news/the-athletic-lakers-reveal-their-blueprint",
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-28T07:23:48+00:00",
+      "kind": "history"
+    },
+    {
+      "id": "klay",
+      "title": "汤普森比赛三分片段",
+      "date": "2026-01",
+      "url": "https://cdn.nba.com/manage/2026/01/Klay.mp4",
+      "source": "https://www.nba.com/news/the-athletic-klay-thompson-love-for-the-game-keeps-him-going",
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-28T07:23:48+00:00",
+      "kind": "history"
+    },
+    {
+      "id": "hawks_challenge",
+      "title": "湖人对老鹰比赛片段（一）",
+      "date": "2026-01",
+      "url": "https://cdn.nba.com/manage/2026/01/Hawks-failed-challenge.mp4",
+      "source": "https://www.nba.com/news/the-athletic-lakers-reveal-their-blueprint",
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-28T07:23:48+00:00",
+      "kind": "history"
     }
   ]
 }

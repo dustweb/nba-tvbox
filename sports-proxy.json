@@ -35,7 +35,7 @@
       "name": "NBA｜官网公开短片",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/official_clips.py",
-      "ext": "{\"index_url\":\"https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/newsroom.json\",\"mode\":\"direct\"}",
+      "ext": "{\"index_url\": \"https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/newsroom.json\", \"mode\": \"direct\"}",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,

@@ -1,6 +1,33 @@
 {
-  "checked_at": "2026-11-28T06:00:41+00:00",
+  "checked_at": "2026-11-28T07:23:48+00:00",
   "decoded_count": 5,
+  "recent_count": 0,
+  "discovery": {
+    "status": "ok",
+    "articles": [
+      {
+        "source": "https://www.nba.com/jazz/news/utah-jazz-film-study-darryn-peterson-is-finding-his-groove",
+        "status": "ok",
+        "candidates": 0
+      },
+      {
+        "source": "https://www.nba.com/news/4-takeaways-warriors-historic-turnaround",
+        "status": "ok",
+        "candidates": 0
+      },
+      {
+        "source": "https://www.nba.com/news/visualizing-the-game-luka-doncic-first-10-games",
+        "status": "ok",
+        "candidates": 0
+      },
+      {
+        "source": "https://www.nba.com/news/inside-the-sixers-surprising-start",
+        "status": "ok",
+        "candidates": 0
+      }
+    ],
+    "candidates": 0
+  },
   "items": [
     {
       "id": "klay",
@@ -33,5 +60,5 @@
       "frames": 12
     }
   ],
-  "note": "Decoded first 12 frames or fewer if clip ends; not complete video or TV acceptance."
+  "note": "Only decoded frames of public MP4, not complete video or TV acceptance. Article date is not game date."
 }
