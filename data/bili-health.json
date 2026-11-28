@@ -1,98 +1,42 @@
 {
-  "checked_at": "2026-11-28T10:33:41+00:00",
-  "status": "ok",
+  "checked_at": "2026-11-28T10:58:43+00:00",
+  "status": "upstream_stopped",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV1AkN76KEAT",
+      "bvid": "BV1JCy6z3Enh",
       "status": "decode_ok",
-      "date": "2026-07-10",
-      "kind": "game",
-      "duration": 1394,
+      "date": "2026-11-25",
+      "kind": "top",
+      "duration": 159,
       "frames": 12
     },
     {
-      "bvid": "BV16WEY66Eug",
+      "bvid": "BV1yK1FzMEdh",
       "status": "decode_ok",
-      "date": "2026-06-11",
-      "kind": "game",
-      "duration": 143,
+      "date": "2026-11-24",
+      "kind": "top",
+      "duration": 162,
       "frames": 12
     },
     {
-      "bvid": "BV14SEY6XEkQ",
+      "bvid": "BV1JKyHz9EQd",
       "status": "decode_ok",
-      "date": "2026-06-11",
-      "kind": "game",
-      "duration": 61,
+      "date": "2026-11-23",
+      "kind": "top",
+      "duration": 86,
       "frames": 12
     },
     {
-      "bvid": "BV12e7z6PEST",
-      "status": "not_public_or_not_official"
-    },
-    {
-      "bvid": "BV1bG4F6EEqx",
-      "status": "decode_failed",
-      "date": "2026-11-02",
+      "bvid": "BV1huyVzSE8L",
+      "status": "http_403",
+      "date": "2026-11-22",
       "kind": "top",
-      "duration": 61
-    },
-    {
-      "bvid": "BV19Jxs6dEaw",
-      "status": "decode_failed",
-      "date": "2026-11-01",
-      "kind": "top",
-      "duration": 146
-    },
-    {
-      "bvid": "BV1TMxY6TEgs",
-      "status": "decode_ok",
-      "date": "2026-10-30",
-      "kind": "top",
-      "duration": 172,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1CQso6cE7x",
-      "status": "decode_failed",
-      "date": "2026-10-29",
-      "kind": "top",
-      "duration": 164
-    },
-    {
-      "bvid": "BV1MVHG6BEd4",
-      "status": "decode_ok",
-      "date": "2026-10-25",
-      "kind": "top",
-      "duration": 148,
-      "frames": 12
-    },
-    {
-      "bvid": "BV16RHP6qEd4",
-      "status": "decode_ok",
-      "date": "2026-10-24",
-      "kind": "top",
-      "duration": 151,
-      "frames": 12
-    },
-    {
-      "bvid": "BV17Bnb6aENR",
-      "status": "decode_failed",
-      "date": "2026-10-23",
-      "kind": "top",
-      "duration": 91
-    },
-    {
-      "bvid": "BV1nhJe6UEUF",
-      "status": "decode_failed",
-      "date": "2026-10-17",
-      "kind": "top",
-      "duration": 154
+      "duration": 162
     }
   ],
-  "verified": 10,
-  "recent": 2,
+  "verified": 13,
+  "recent": 5,
   "collection_pages": 2,
   "collections_found": [
     {
@@ -236,6 +180,12 @@
       "count": 20
     },
     {
+      "name": "合集·十佳球",
+      "page": 2,
+      "status": "ok",
+      "count": 20
+    },
+    {
       "name": "合集·略懂点球",
       "page": 1,
       "status": "ok",
@@ -248,28 +198,20 @@
       "count": 6
     }
   ],
-  "candidate_count": 134,
+  "candidate_count": 154,
   "candidate_kinds": {
     "replay": 0,
-    "game": 4,
-    "top": 23,
+    "game": 0,
+    "fragment": 4,
+    "top": 43,
     "highlight": 63,
     "other": 44
   },
-  "classic_metadata": {
-    "bvid": "BV1pDGy6cE1n",
-    "title": "【NBA经典回放】2009年季后赛首轮G6 凯尔特人VS公牛",
-    "owner": "哔哩哔哩篮球赛事",
-    "owner_mid": 1980666392,
-    "duration": 5470,
-    "pages": 1,
-    "no_reprint": true,
-    "restricted": false,
-    "status": "metadata_only_not_admitted"
-  },
-  "added": 6,
+  "added": 3,
   "long_replay_candidates": 0,
-  "game_highlights": 3,
-  "previously_verified": 4,
+  "game_highlights": 0,
+  "game_fragments": 3,
+  "archive_cursor_count": 3,
+  "previously_verified": 10,
   "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }

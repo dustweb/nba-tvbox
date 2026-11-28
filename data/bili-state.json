@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T10:33:41+00:00",
+  "updated_at": "2026-11-28T10:58:43+00:00",
   "checks": {
     "BV1xyGc6LEkJ": {
       "status": "decode_ok",
@@ -72,6 +72,36 @@
     "BV1nhJe6UEUF": {
       "status": "decode_failed",
       "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV1JCy6z3Enh": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T10:58:43+00:00"
+    },
+    "BV1yK1FzMEdh": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T10:58:43+00:00"
+    },
+    "BV1JKyHz9EQd": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T10:58:43+00:00"
+    },
+    "BV1huyVzSE8L": {
+      "status": "http_403",
+      "checked_at": "2026-11-28T10:58:43+00:00"
+    }
+  },
+  "archive_progress": {
+    "seasons_list:8218969": {
+      "next_page": 3,
+      "last_read": "2026-11-28T10:58:47+00:00"
+    },
+    "seasons_list:9115100": {
+      "next_page": 1,
+      "last_read": "2026-11-28T10:58:48+00:00"
+    },
+    "seasons_list:8908023": {
+      "next_page": 1,
+      "last_read": "2026-11-28T10:58:49+00:00"
     }
   }
 }
