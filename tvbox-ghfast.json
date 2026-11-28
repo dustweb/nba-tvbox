@@ -2,10 +2,10 @@
   "sites": [
     {
       "key": "nba_cctv",
-      "name": "NBA｜视频点播",
+      "name": "NBA｜央视录像与集锦",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/nba.py",
-      "ext": "{\"index_url\": \"https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\", \"spoiler\": true, \"mode\": \"direct\"}",
+      "ext": "{\"index_url\":\"https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\",\"spoiler\":true,\"mode\":\"direct\"}",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

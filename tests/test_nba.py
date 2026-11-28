@@ -26,7 +26,7 @@ class Tests(unittest.TestCase):
         with patch.object(nba,'fetch',side_effect=['var guid="'+'a'*32+'"','{"status":"403","hls_url":"https://example.org/master.m3u8"}']):
             with self.assertRaises(ValueError): nba.info(URL)
     def test_spider(self):
-        s=nba.Spider(); s.init(''); self.assertEqual(len(s.homeContent(False)['class']),7); s.index_url=''
+        s=nba.Spider(); s.init(''); self.assertEqual(len(s.homeContent(False)['class']),9); s.index_url=''
         with patch.object(nba,'fetch',return_value=FIXTURE):
             self.assertEqual(s.searchContent('独行侠',False)['total'],1)
             self.assertEqual(s.categoryContent('candidate','1',False,{})['total'],1)
@@ -155,4 +155,23 @@ class Tests(unittest.TestCase):
         self.assertFalse(nba.valid_mp4('https://example.org/m.mp4#x'))
         for bad in ('portal:cctv',URL+'|mp4|unknown|0',URL+'|mp4|chapters|-1','https://example.org/m.mp4'):
             with self.assertRaises(ValueError): nba.native_play_id(bad)
+    def test_game_highlight_classification(self):
+        game={'title':'[NBA]常规赛11月22日：凯尔特人VS国王 集锦','kind':'highlight'}
+        recap={'title':'[NBA]常规赛11月24日：马刺VS国王 比赛回顾','kind':'highlight'}
+        player={'title':'[NBA]常规赛11月22日：凯尔特人VS国王 乔治集锦','kind':'highlight'}
+        self.assertTrue(nba.in_category(game,'game_highlight'))
+        self.assertTrue(nba.in_category(recap,'game_highlight'))
+        self.assertFalse(nba.in_category(player,'game_highlight'))
+        self.assertTrue(nba.in_category(player,'player_highlight'))
+        self.assertTrue(nba.in_category({'kind':'long'},'match'))
+    def test_metadata_cache(self):
+        s=nba.Spider()
+        data={'status':'001','hls_url':'https://example.org/master.m3u8'}
+        with patch.object(nba,'info',return_value=data) as info:
+            s.media_info(URL)
+            s.playerContent('央视官方HLS',URL,[])
+            self.assertEqual(info.call_count,1)
+            s.destroy()
+            s.media_info(URL)
+            self.assertEqual(info.call_count,2)
 if __name__=='__main__': unittest.main()

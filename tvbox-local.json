@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "nba_cctv",
-      "name": "NBA｜视频点播",
+      "name": "NBA｜央视录像与集锦",
       "type": 3,
       "api": "./spider/nba.py",
       "ext": "{\"index_url\":\"\",\"spoiler\":true,\"mode\":\"direct\"}",

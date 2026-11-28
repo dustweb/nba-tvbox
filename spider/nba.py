@@ -182,6 +182,36 @@ def category(title, seconds=0):
     return 'other'
 
 
+# These virtual categories leave the persisted v1 index schema unchanged.
+DIRECT_CLASSES = [
+    ('match','比赛录像'), ('game_highlight','整场集锦与回顾'),
+    ('player_highlight','球星集锦'), ('top','五佳球／十佳球'),
+    ('all','全部NBA视频'), ('replay','明确完整录像'),
+    ('long','长时比赛（待核验）'), ('candidate','其他录像候选'),
+    ('other','其他NBA视频')
+]
+
+
+def game_highlight(item):
+    if item.get('kind')!='highlight': return False
+    title=item.get('title','')
+    # Match CCTV's actual "A VS B 集锦／比赛回顾" title form.
+    # A named player after the second team is not a game-wide highlight.
+    m=re.search(r'(?:VS|对阵)\s*(.+?)\s*(?:集锦|比赛回顾|全场回顾)$',title,re.I)
+    if not m: return False
+    right=m.group(1).strip(' ：:，,')
+    return any(right.lower()==alias.lower() for row in TEAMS for alias in row[1:])
+
+
+def in_category(item,tid):
+    kind=item.get('kind')
+    if tid=='all': return True
+    if tid=='match': return kind in ('replay','long','candidate')
+    if tid=='game_highlight': return game_highlight(item)
+    if tid=='player_highlight': return kind=='highlight' and not game_highlight(item)
+    return kind==tid
+
+
 def display_name(title):
     t = re.sub(r'^\s*\[NBA\]\s*', '', title).strip()
     match = re.match(r'^(.{1,35}?(?:VS|vs|Vs|对阵)\s*[^：:，,。！! ]{1,16})(?:\s|$|[：:，,。！!])', t)
@@ -370,11 +400,12 @@ def failure_code(exc):
 
 
 def card(item, spoiler=True):
-    kind = dict(CLASSES).get(item.get('kind'), 'NBA视频')
+    kind = '整场集锦与回顾' if game_highlight(item) else ('球星／其他集锦' if item.get('kind')=='highlight' else dict(CLASSES).get(item.get('kind'), 'NBA视频'))
     remarks = (item.get('date', '') + ' ' + kind).strip()
-    if item.get('duration', 0): remarks += '｜%d分钟' % (item['duration']//60)
+    if item.get('duration', 0):
+        n=int(item['duration']); remarks += '｜%d:%02d' % (n//60,n%60)
     if item.get('probe_status') == 'manifest_ok': remarks += '｜云端清单可达'
-    elif item.get('last_error') == 'http_403': remarks += '｜云端403'
+    elif item.get('last_error') == 'http_403': remarks += '｜云端403（本地待测）'
     return {'vod_id': item['url'], 'vod_name': safe_title(item,spoiler), 'vod_pic': '' if spoiler else item.get('image', ''), 'vod_remarks': remarks}
 
 
@@ -410,6 +441,7 @@ class Spider(BaseSpider):
     def __init__(self):
         super().__init__(); self._items = []; self._ts = 0; self.index_url = DEFAULT_INDEX; self.offline_only = False
         self.mode='direct'; self.spoiler=True; self.youtube_index=DEFAULT_YOUTUBE_INDEX; self._youtube=[]; self._youtube_ts=0
+        self._metadata_cache={}
     def getName(self): return '央视频官方回看' if self.mode=='yangshipin' else ('NBA官方网页' if self.mode=='web' else 'NBA央视视频点播')
     def init(self, extend=''):
         try:
@@ -463,7 +495,7 @@ class Spider(BaseSpider):
         return self._youtube
     def homeContent(self, filter):
         if self.mode=='yangshipin': return {'class':[{'type_id':'portals','type_name':'央视频官方回看入口','type_flag':'1'}]}
-        classes=[{'type_id':k,'type_name':n} for k,n in CLASSES]
+        classes=[{'type_id':k,'type_name':n} for k,n in (DIRECT_CLASSES if self.mode=='direct' else CLASSES)]
         if self.mode=='web':
             for c in classes: c['type_flag']='1'
             classes=[{'type_id':'portals','type_name':'官方观看入口','type_flag':'1'},*classes]
@@ -473,14 +505,19 @@ class Spider(BaseSpider):
     def homeVideoContent(self):
         if self.mode in ('web','yangshipin'): return {'list':portal_cards(self.mode=='yangshipin')}
         records=self.items()
-        priority={'replay':0,'long':0,'candidate':0,'highlight':1,'top':1,'other':2}
-        return page_cards([card(x,self.spoiler) for x in sorted(records,key=lambda x:priority.get(x.get('kind'),2))],1)
+        def priority(x):
+            if in_category(x,'match'): return 0
+            if game_highlight(x): return 1
+            if x.get('kind')=='top': return 2
+            if x.get('kind')=='highlight': return 3
+            return 4
+        return page_cards([card(x,self.spoiler) for x in sorted(records,key=priority)],1)
     def categoryContent(self, tid, pg, filter, extend):
         extend=extend if isinstance(extend,dict) else {}
         team,days=extend.get('team',''),extend.get('days','')
         if self.mode=='yangshipin': return page_cards(portal_cards(True),pg)
         if self.mode=='web' and tid=='portals': return page_cards(portal_cards(),pg)
-        selected=[x for x in self.items() if (tid=='all' or x.get('kind')==tid) and matches(x,team,days)]
+        selected=[x for x in self.items() if in_category(x,tid) and matches(x,team,days)]
         return page_cards([(web_card if self.mode=='web' else card)(x,self.spoiler) for x in selected],pg)
     def searchContent(self, key, quick, pg='1'):
         if self.mode=='yangshipin': return page_cards([x for x in portal_cards(True) if str(key).lower() in (x['vod_name']+' '+x['vod_remarks']).lower()],pg)
@@ -494,6 +531,14 @@ class Spider(BaseSpider):
             url=action[5:]
         else: url=''
         return {'web':{'url':url,'mode':'browser'}} if url else {'msg':'未找到官方观看入口'}
+    def media_info(self,page,refresh=False):
+        # Short-lived process-only cache; no signed URLs are written to disk.
+        now=time.monotonic(); cached=self._metadata_cache.get(page)
+        if cached and now-cached[0]<20 and not refresh: return cached[1]
+        data=info(page)
+        if len(self._metadata_cache)>=16: self._metadata_cache.clear()
+        self._metadata_cache[page]=(time.monotonic(),data)
+        return data
     def detailContent(self, ids):
         results = []
         for url in ids:
@@ -502,7 +547,7 @@ class Spider(BaseSpider):
             if not item: continue
             result = card(item,self.spoiler)
             try:
-                data = info(url)
+                data = self.media_info(url)
                 duration = metadata_duration(data)
                 if duration:
                     item['duration'] = duration; item['kind'] = category(item['title'], duration)
@@ -520,10 +565,10 @@ class Spider(BaseSpider):
     def playerContent(self, flag, id, vipFlags):
         try:
             page,key,index=native_play_id(id)
-            return select_native(info(page),key,index)
+            return select_native(self.media_info(page),key,index)
         except Exception as exc:
             print('NBA play:', failure_code(exc)); return {'parse':0, 'jx':0, 'url':'', 'msg':'央视官方视频接口不可用：'+failure_code(exc)}
     def isVideoFormat(self, url): return valid_mp4(url) or bool(re.search(r'\.m3u8(?:$|\?)', url or '', re.I))
     def manualVideoCheck(self): return False
     def localProxy(self, param): return [404, 'text/plain', 'Not supported']
-    def destroy(self): pass
+    def destroy(self): self._metadata_cache.clear()

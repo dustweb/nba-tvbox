@@ -20,6 +20,10 @@ class TestProxyConfig(unittest.TestCase):
                 self.assertEqual(len(data['sites']), len(direct['sites']))
                 for site, original in zip(data['sites'], direct['sites']):
                     self.assertEqual(site['key'], original['key'])
+                    if site['key']=='nba_official_clips':
+                        self.assertEqual(site['api'],prefix+BASE+'spider/official_clips.py')
+                        self.assertEqual(site['ext'],'')
+                        continue
                     self.assertEqual(site['api'], prefix+BASE+'spider/nba.py')
                     opts = json.loads(site['ext'])
                     self.assertEqual(opts['index_url'], prefix+BASE+'data/index.json')
@@ -40,7 +44,7 @@ class TestProxyConfig(unittest.TestCase):
         for name in ('sports.json','sports-local.json','tvbox.json','tvbox-local.json','native.json'):
             config=json.loads((ROOT/name).read_text(encoding='utf-8'))
             self.assertTrue(config['sites'])
-            self.assertTrue(all(json.loads(s['ext'])['mode']=='direct' for s in config['sites']))
+            self.assertTrue(all(s['key']=='nba_official_clips' or json.loads(s['ext'])['mode']=='direct' for s in config['sites']))
 
     def test_generation_is_repeatable(self):
         with tempfile.TemporaryDirectory() as d:
@@ -52,6 +56,9 @@ class TestProxyConfig(unittest.TestCase):
             self.assertEqual(first,second)
             for name, (_, prefix) in PROXY_CONFIGS.items():
                 for site in second[name]['sites']:
+                    if site['key']=='nba_official_clips':
+                        self.assertEqual(site['api'],prefix+'https://raw.githubusercontent.com/owner/fork/main/spider/official_clips.py')
+                        continue
                     self.assertEqual(site['api'],prefix+'https://raw.githubusercontent.com/owner/fork/main/spider/nba.py')
                     self.assertEqual(json.loads(site['ext'])['index_url'],prefix+'https://raw.githubusercontent.com/owner/fork/main/data/index.json')
             self.assertEqual(second['sports.json']['sites'][0]['api'],'https://raw.githubusercontent.com/owner/fork/main/spider/nba.py')

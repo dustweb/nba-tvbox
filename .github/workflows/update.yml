@@ -37,6 +37,9 @@ jobs:
       - name: Check sample native formats
         if: github.event_name != 'schedule'
         run: python scripts/probe_native.py
+      - name: Probe independent NBA official MP4 samples
+        if: github.event_name != 'schedule'
+        run: python scripts/check_playback.py --clips-only --output data/clips-health.json
       - name: Configure published URLs and commit metadata
         env:
           REPO: ${{ github.repository }}
@@ -45,7 +48,7 @@ jobs:
           python scripts/configure.py "$REPO" "$BRANCH"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/index.json data/health.json data/native-health.json tvbox.json tvbox-legacy.json sports.json sports-proxy.json sports-ghfast.json tvbox-proxy.json tvbox-ghfast.json native.json native-proxy.json native-ghfast.json
+          git add data/index.json data/health.json data/native-health.json data/clips-health.json tvbox.json tvbox-legacy.json sports.json sports-proxy.json sports-ghfast.json tvbox-proxy.json tvbox-ghfast.json native.json native-proxy.json native-ghfast.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public NBA video catalogue'
             git push
