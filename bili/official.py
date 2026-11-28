@@ -15,6 +15,9 @@ except ImportError:
 SAMPLE='BV1xyGc6LEkJ'
 OFFICIAL_MID=1744580599
 MAX_PARTS=6
+# Exact publicly indexed team postings; no arbitrary uploader or BV admission.
+REPLAY_SEEDS={'BV1GT7h6DEFB':'多伦多猛龙','BV1YpKU6VE8x':'费城76人'}
+REPLAY_INDEX='https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/bili-replays.json'
 API='https://api.bilibili.com'
 DEFAULT_INDEX='https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/bili-nba.json'
 AGENT='NBA-TVBox/1.0 public NBA viewer'
@@ -106,13 +109,13 @@ def parts_for(item):
 def part_signature(item):
     return [(p['page'],p['cid'],p['duration']) for p in parts_for(item)]
 
-def record(bvid,v,owner_mid=None):
+def record(bvid,v,owner_mid=None,owner_name='NBA'):
     if not valid_bv(bvid) or not isinstance(v,dict):return None
     if v.get('bvid') not in (None,bvid):return None
     owner=v.get('owner') or {}
     if not isinstance(owner,dict):return None
     mid=owner.get('mid')
-    if owner.get('name')!='NBA' or not isinstance(mid,int) or mid<=0:return None
+    if owner.get('name')!=owner_name or not isinstance(mid,int) or mid<=0:return None
     if owner_mid is not None and mid!=owner_mid:return None
     rights=v.get('rights')
     if not isinstance(rights,dict) or restricted(v) or restricted(rights) or rights.get('no_reprint') or v.get('redirect_url'):return None
@@ -125,6 +128,36 @@ def record(bvid,v,owner_mid=None):
     if not parts:return None
     kind=classify(title,duration)
     return {'id':bvid,'bvid':bvid,'cid':cid,'owner_mid':mid,'title':title[:200],'date':d,'pubdate':pubdate,'duration':duration,'kind':kind,'source':page_url(bvid),'parts':parts}
+
+def replay_record(bvid,v,mid=None):
+    owner=REPLAY_SEEDS.get(bvid)
+    if not owner:return None
+    x=record(bvid,v,mid,owner_name=owner)
+    if not x or x['kind']!='replay':return None
+    # Require an explicit full-game title, not duration alone.
+    if not re.search(r'全场回放|整场回放|完整比赛|经典回放|全场录像|整场录像',x['title']):return None
+    return {**x,'owner_name':owner}
+
+def certified_team(mid,name):
+    # Ordinary public user-card response. A matching name alone is not identity proof.
+    if type(mid) is not int or mid<=0 or name not in REPLAY_SEEDS.values():return False
+    data=request('/x/web-interface/card',{'mid':mid},'https://space.bilibili.com/'+str(mid)+'/')
+    card=data.get('card') or {}
+    verify=card.get('official_verify') or {}
+    desc=verify.get('desc') or ''
+    return str(card.get('mid'))==str(mid) and card.get('name')==name and verify.get('type')==1 and isinstance(desc,str) and ('NBA' in desc.upper() or name in desc) and bool(re.search(r'官方|球队|俱乐部|机构认证',desc))
+
+def replay_index(data,now=None):
+    if not isinstance(data,dict) or not isinstance(data.get('items'),list):return []
+    rows={}
+    for x in data['items']:
+        if not verified(x,now) or x.get('owner_name')!=REPLAY_SEEDS.get(x.get('bvid')):continue
+        if x.get('bvid') not in REPLAY_SEEDS or x.get('identity_verified') is not True or x.get('kind')!='replay':continue
+        if not re.search(r'全场回放|整场回放|完整比赛|经典回放|全场录像|整场录像',x['title']) or classify(x['title'],x['duration'])!='replay':continue
+        parts=x.get('parts')
+        if not isinstance(parts,list) or any(not isinstance(p,dict) or p.get('seek_samples')!=3 for p in parts):continue
+        rows[x['bvid']]=x
+    return sorted(rows.values(),key=lambda x:x['pubdate'],reverse=True)
 
 def original_media(bvid,item):
     data=request('/x/player/playurl',{'bvid':bvid,'cid':item['cid'],'qn':16,'fnval':1,'fnver':0,'fourk':0},page_url(bvid))
@@ -311,13 +344,14 @@ def paged(items,pg,spoiler=True):
 
 class Spider(BaseSpider):
     def __init__(self):
-        super().__init__();self.index_url=DEFAULT_INDEX;self._items=[];self._ts=None;self.spoiler=True
+        super().__init__();self.index_url=DEFAULT_INDEX;self._items=[];self._ts=None;self.spoiler=True;self.replay_only=False
     def init(self,extend=''):
         try:
             cfg=json.loads(extend) if isinstance(extend,str) and extend else (extend or {})
-            self.index_url=str(cfg.get('index_url') or DEFAULT_INDEX);self.spoiler=cfg.get('spoiler',True) is not False
+            self.replay_only=cfg.get('mode')=='replay'
+            self.index_url=str(cfg.get('index_url') or (REPLAY_INDEX if self.replay_only else DEFAULT_INDEX));self.spoiler=cfg.get('spoiler',True) is not False
         except (ValueError,TypeError,AttributeError):self.index_url=DEFAULT_INDEX
-    def getName(self):return 'B站NBA官方公开视频'
+    def getName(self):return 'B站官方经典长时录像' if self.replay_only else 'B站NBA官方公开视频'
     def getDependence(self):return []
     def items(self):
         if self._ts is None or time.monotonic()-self._ts>=300:
@@ -327,13 +361,14 @@ class Spider(BaseSpider):
                     b=r.read(2*1024*1024+1)
                 if len(b)>2*1024*1024:raise ValueError('index_too_large')
                 data=json.loads(b)
-                self._items=public_index(data)
+                self._items=replay_index(data) if self.replay_only else public_index(data)
             except Exception:pass
             self._ts=time.monotonic()
         return sorted([x for x in self._items if verified(x)],key=lambda x:x['pubdate'],reverse=True)
     def homeContent(self,filter):
-        result={'class':[{'type_id':k,'type_name':v} for k,v in CLASSES]}
-        if filter:result['filters']={k:filter_rows() for k,v in CLASSES}
+        classes=[('replay','经典长时录像（抽样验证）')] if self.replay_only else CLASSES
+        result={'class':[{'type_id':k,'type_name':v} for k,v in classes]}
+        if filter:result['filters']={k:filter_rows() for k,v in classes}
         return result
     def homeVideoContent(self):return paged(self.items(),1,self.spoiler)
     def categoryContent(self,tid,pg,filter,extend):return paged([x for x in self.items() if selected(x,tid) and filter_match(x,extend)],pg,self.spoiler)
@@ -354,7 +389,10 @@ class Spider(BaseSpider):
         item=next((x for x in self.items() if x['bvid']==bvid),None)
         if not item or page>len(parts_for(item)):return {'parse':0,'jx':0,'url':'','msg':'视频不在已验证目录内'}
         try:
-            current=record(bvid,view(bvid),item['owner_mid'])
+            if self.replay_only:
+                current=replay_record(bvid,view(bvid),item['owner_mid'])
+                if not current or not certified_team(item['owner_mid'],item['owner_name']):raise ValueError('not_public_or_pages_changed')
+            else:current=record(bvid,view(bvid),item['owner_mid'])
             if not current or part_signature(item)!=part_signature(current):raise ValueError('not_public_or_pages_changed')
             part=parts_for(current)[page-1]
             u=original_media(bvid,part)

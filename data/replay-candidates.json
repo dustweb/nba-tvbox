@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-11-28T10:58:43+00:00",
+  "note": "Discovery only: no media admission. Durations of Bilibili team postings derived from public search results, pending metadata verification.",
+  "bilibili": [
+    {
+      "bvid": "BV1GT7h6DEFB",
+      "owner": "多伦多猛龙",
+      "match": "2019东决G3 猛龙VS雄鹿",
+      "duration": 5876,
+      "source": "https://www.bilibili.com/video/BV1GT7h6DEFB/",
+      "status": "pending_public_identity_rights_media"
+    },
+    {
+      "bvid": "BV1YpKU6VE8x",
+      "owner": "费城76人",
+      "match": "2019东部半决赛G7 猛龙VS76人",
+      "duration": 6152,
+      "source": "https://www.bilibili.com/video/BV1YpKU6VE8x/",
+      "status": "pending_explicit_full_game_title_and_rights"
+    },
+    {
+      "bvid": "BV1kXG26iE2P",
+      "owner": "哔哩哔哩篮球赛事",
+      "match": "2016年2月28日 勇士VS雷霆",
+      "duration": 6043,
+      "source": "https://www.bilibili.com/video/BV1kXG26iE2P/",
+      "status": "public_no_reprint_not_admitted"
+    },
+    {
+      "bvid": "BV1pDGy6cE1n",
+      "owner": "哔哩哔哩篮球赛事",
+      "match": "2009年季后赛G6 凯尔特人VS公牛",
+      "duration": 5470,
+      "source": "https://www.bilibili.com/video/BV1pDGy6cE1n/",
+      "status": "api_no_reprint_not_admitted"
+    }
+  ],
+  "cctv": [
+    {
+      "title": "[NBA]NBA杯11月28日：湖人VS马刺",
+      "date": "2026-11-28",
+      "duration": 6179,
+      "source": "https://sports.cctv.com/2026/11/28/VIDE4gfSi3AWPxXZUypYYqgO261128.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    },
+    {
+      "title": "[NBA]NBA杯11月25日：独行侠VS掘金",
+      "date": "2026-11-25",
+      "duration": 5554,
+      "source": "https://sports.cctv.com/2026/11/25/VIDE9l5hdiKSWxiRBMUgzQsa261125.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    },
+    {
+      "title": "[NBA]常规赛11月22日：凯尔特人VS国王",
+      "date": "2026-11-22",
+      "duration": 5749,
+      "source": "https://sports.cctv.com/2026/11/22/VIDE6YXqRaXmlHuGBAsd1Q1F261122.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    },
+    {
+      "title": "[NBA]NBA杯11月21日：火箭VS掘金",
+      "date": "2026-11-21",
+      "duration": 5897,
+      "source": "https://sports.cctv.com/2026/11/21/VIDE7BLpJ1ORjqSX0Q3beIbw261121.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    },
+    {
+      "title": "[NBA]NBA杯11月14日：勇士VS马刺",
+      "date": "2026-11-14",
+      "duration": 5817,
+      "source": "https://sports.cctv.com/2026/11/14/VIDEotIP7gqPU4X33bBymCcX261114.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    },
+    {
+      "title": "[NBA]常规赛11月11日：凯尔特人 VS 76人",
+      "date": "2026-11-11",
+      "duration": 5042,
+      "source": "https://sports.cctv.com/2026/11/11/VIDEzHNUIl2aYWkRNQCKYSWs261111.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    },
+    {
+      "title": "[NBA]常规赛11月8日：尼克斯VS骑士",
+      "date": "2026-11-08",
+      "duration": 5629,
+      "source": "https://sports.cctv.com/2026/11/08/VIDEyuaxXVQBIAYHfzvzvcD6261108.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    },
+    {
+      "title": "[NBA]NBA杯11月7日：开拓者VS湖人",
+      "date": "2026-11-07",
+      "duration": 7452,
+      "source": "https://sports.cctv.com/2026/11/07/VIDE7R8spPbSDCPR5gzW8p0A261107.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    },
+    {
+      "title": "[NBA]常规赛11月3日：热火VS湖人",
+      "date": "2026-11-03",
+      "duration": 6264,
+      "source": "https://sports.cctv.com/2026/11/03/VIDEFEoD2Il4oTYBkJk0P1lc261103.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    },
+    {
+      "title": "[NBA]NBA杯10月31日：湖人VS勇士",
+      "date": "2026-10-31",
+      "duration": 6439,
+      "source": "https://sports.cctv.com/2026/10/31/VIDEVNALhmB1pODDMjUCsckN261031.shtml",
+      "status": "manifest_unavailable",
+      "last_error": "http_403"
+    }
+  ]
+}

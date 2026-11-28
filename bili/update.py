@@ -17,11 +17,11 @@ def error(exc):
 def denied(exc):
     return isinstance(exc,HTTPError) and exc.code in (401,403,412,429) or isinstance(exc,o.ApiError) and exc.code not in (-404,-400)
 
-def decode(url,bvid):
+def decode(url,bvid,seek=0):
     if not o.url_ok(url,True):return 0
     if not shutil.which('ffmpeg'):raise RuntimeError('FFmpeg required')
     try:
-        r=subprocess.run(['ffmpeg','-nostdin','-v','error','-rw_timeout','8000000','-protocol_whitelist','https,tls,tcp,crypto','-user_agent',o.AGENT,'-headers','Referer: '+o.page_url(bvid)+'\r\n','-i',url,'-map','0:v:0','-frames:v','12','-progress','pipe:1','-f','null','-'],capture_output=True,text=True,timeout=25)
+        r=subprocess.run(['ffmpeg','-nostdin','-v','error','-rw_timeout','8000000','-protocol_whitelist','https,tls,tcp,crypto','-user_agent',o.AGENT,'-headers','Referer: '+o.page_url(bvid)+'\r\n','-ss',str(seek),'-i',url,'-map','0:v:0','-frames:v','12','-progress','pipe:1','-f','null','-'],capture_output=True,text=True,timeout=25)
         # Do not log ffmpeg output: stderr can contain temporary media URLs.
         if re.search(r'(?:HTTP error|Server returned)\s+(401|403|412|429)\b',r.stderr or '',re.I):
             m=re.search(r'(?:HTTP error|Server returned)\s+(401|403|412|429)\b',r.stderr,re.I)
@@ -199,11 +199,16 @@ def main():
     report={'checked_at':stamp,'status':'unknown','collections':'not_checked','samples':[],'verified':0,'recent':0}
     stopped=False; remaining=limit
     try:
-        report['collections']='ok'
-        candidates,stopped=discover(mid,report,progress)
+        from bili import replay_audit
+        used,stopped,replay_report=replay_audit.run(ROOT,now,limit,decode,error,denied,atomic,load)
+        remaining-=used
+        report['replay_audit']=replay_report
+        report['collections']='not_checked' if stopped else 'ok'
+        candidates={} if stopped or remaining<=0 else None
+        if candidates is None:candidates,stopped=discover(mid,report,progress)
         report['candidate_count']=len(candidates)
         report['candidate_kinds']={k:sum(x['kind']==k for x in candidates.values()) for k in ('replay','game','fragment','top','highlight','other')}
-        for bv in ([] if stopped else plan(candidates,states,items,now,limit)):
+        for bv in ([] if stopped or remaining<=0 else plan(candidates,states,items,now,remaining)):
             time.sleep(.6)
             entry={'bvid':bv,'status':'unknown'}
             try:

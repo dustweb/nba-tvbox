@@ -1,0 +1,9 @@
+{
+  "checked_at": null,
+  "status": "cooldown_pending",
+  "cooldown_until": "2026-11-29T10:58:43+00:00",
+  "checks": {},
+  "verified_long_media": 0,
+  "complete_game_content_verified": 0,
+  "note": "No verified replay media. The existing scheduled updater will only audit after its provider cooldown expires."
+}

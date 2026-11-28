@@ -46,3 +46,10 @@ B 站 NBA 官方公开视频与 NBA 官网短片的 TVBox 原生点播配置。�
     python scripts/release_configs.py dustweb/nba-tvbox main 1.0.0 --check
 
 本地更新 B 站前运行 python bili/update.py --preflight 检查冷却；更新需 FFmpeg。不删除冷却记录规避限制，不保存媒体或登录凭据。
+
+
+## 完整比赛录像专项验收（开发分支功能）
+
+V1.0.0 标签不变。B 站主账号之外，发现多伦多猛龙发布的2019东决G3及费城76人发布的2019东部半决赛G7长时节目。来源： https://www.bilibili.com/video/BV1GT7h6DEFB/ 与 https://www.bilibili.com/video/BV1YpKU6VE8x/ 。两个精确 BV 进入优先审查队列。必须核对账号认证、投稿权益、明确全场题名、各分P时长，以及每个分P开头、中段、接近结尾的实际解码，才标为长时媒体抽样通过。完整比赛内容仍需人工确认。禁止转载或地区受限样本不加入。央视候选仍记录403，不重试规避。参见 data/replay-candidates.json、data/replay-health.json。
+
+专项验收共享既有 B 站定时任务、全局24小时冷却和媒体检测预算，不额外运行请求。只有至少一条长时媒体通过验收才生成独立 replay.json、replay-proxy.json、replay-ghfast.json；未通过时不创建空站源，不修改V1默认入口。首次通过也不等于整场比赛内容及电视播放验收。
