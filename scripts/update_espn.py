@@ -29,14 +29,25 @@ def main():
     kept={x['id']:x for x in old.get('items',[]) if espn.verified(x,now) and x['date']>=cutoff}
     states={k:v for k,v in old.get('events',{}).items() if isinstance(v,dict) and v.get('date','')>=cutoff}
     counts=Counter();status='ok';stop=False;probe_count=0
-    # Prefer newest finished games. A single small scoreboard range includes days with no games.
-    try:
-        dates=(now-timedelta(days=3)).strftime('%Y%m%d')+'-'+now.strftime('%Y%m%d')
-        data=espn.get_json(espn.API+'scoreboard?dates='+dates+'&limit=100',api=True)
-        events=espn.completed_events(data)
-        counts['completed_events']=len(events)
-    except Exception as exc:
-        status=nba.failure_code(exc);events=[]
+    # Single-date scoreboard is more portable than a date range.
+    # A refusal (401/403/429) stops requests; a malformed-date 400 is recorded.
+    event_map={};day_results={}
+    for offset in range(4):
+        day=(now-timedelta(days=offset)).strftime('%Y%m%d')
+        try:
+            data=espn.get_json(espn.API+'scoreboard?dates='+day,api=True)
+            day_events=espn.completed_events(data)
+            event_map.update({e['event_id']:e for e in day_events})
+            day_results[day]='ok'
+        except Exception as exc:
+            code=nba.failure_code(exc);day_results[day]=code
+            if denied(exc):stop=True;status='scoreboard_'+code;break
+        time.sleep(0.3)
+    events=sorted(event_map.values(),key=lambda e:e['date'],reverse=True)
+    counts['completed_events']=len(events)
+    counts['scoreboard_days_ok']=sum(v=='ok' for v in day_results.values())
+    if not counts['scoreboard_days_ok'] and status=='ok':
+        status='scoreboard_unavailable'
     # Revalidate recently kept events after 24h; avoid repeated fetches for empty/denied events.
     due=[]
     for e in events:
@@ -72,7 +83,7 @@ def main():
     items=sorted(kept.values(),key=lambda x:(x['date'],x['kind']=='recap',x['duration']),reverse=True)[:300]
     if status=='ok' and not items:status='no_verified_media'
     result={'source':'ESPN public NBA game summaries','status':status,'updated_at':stamp,'items':items,'events':states}
-    health={'checked_at':stamp,'status':status,'verified_mp4':len(items),'categories':dict(Counter(x['kind'] for x in items)),'counts':dict(counts),'decode_sample':'not_requested','note':'MP4 header and optional short decode are cloud checks, not TV acceptance.'}
+    health={'checked_at':stamp,'status':status,'verified_mp4':len(items),'categories':dict(Counter(x['kind'] for x in items)),'counts':dict(counts),'scoreboard_days':day_results,'decode_sample':'not_requested','note':'MP4 header and optional short decode are cloud checks, not TV acceptance.'}
     if args.decode and items:
         health['decode_sample']=decode_sample(items[0]['url'])
     write_json(path,result);write_json(ROOT/'data/espn-health.json',health)
