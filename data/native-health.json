@@ -1,5 +1,66 @@
 {
-  "checked_at": null,
-  "samples": [],
-  "note": "Native video probe pending."
+  "checked_at": "2026-11-28T05:26:21+00:00",
+  "samples": [
+    {
+      "date": "2026-11-25",
+      "title": "独行侠 / 掘金｜长时比赛",
+      "kind": "long",
+      "groups": [
+        {
+          "key": "hls",
+          "segments": 1,
+          "format": "application/x-mpegURL",
+          "probe": "http_403"
+        }
+      ],
+      "metadata": "ok",
+      "duration": 5554
+    },
+    {
+      "date": "2026-11-22",
+      "title": "凯尔特人 / 国王｜长时比赛",
+      "kind": "long",
+      "groups": [
+        {
+          "key": "hls",
+          "segments": 1,
+          "format": "application/x-mpegURL",
+          "probe": "not_checked"
+        }
+      ],
+      "metadata": "ok",
+      "duration": 5749
+    },
+    {
+      "date": "2026-11-28",
+      "title": "湖人 / 马刺｜比赛集锦／回顾",
+      "kind": "highlight",
+      "groups": [
+        {
+          "key": "hls",
+          "segments": 1,
+          "format": "application/x-mpegURL",
+          "probe": "not_checked"
+        }
+      ],
+      "metadata": "ok",
+      "duration": 179
+    },
+    {
+      "date": "2026-11-28",
+      "title": "湖人 / 马刺｜比赛集锦／回顾",
+      "kind": "highlight",
+      "groups": [
+        {
+          "key": "hls",
+          "segments": 1,
+          "format": "application/x-mpegURL",
+          "probe": "not_checked"
+        }
+      ],
+      "metadata": "ok",
+      "duration": 91
+    }
+  ],
+  "note": "Only public provider-advertised media formats; HEAD/manifest results are not playback acceptance."
 }
