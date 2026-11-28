@@ -1,0 +1,19 @@
+{
+  "sites": [
+    {
+      "key": "nba_official_clips",
+      "name": "NBA｜已解码官网短片",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/official_clips.py",
+      "ext": "{\"index_url\":\"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/newsroom.json\",\"mode\":\"direct\"}",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.78
+      },
+      "timeout": 30
+    }
+  ]
+}

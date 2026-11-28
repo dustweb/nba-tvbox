@@ -1,0 +1,11 @@
+{
+  "checked_at": null,
+  "bilibili": {
+    "status": "pending"
+  },
+  "nba_stats": {
+    "status": "pending",
+    "decoded_count": 0
+  },
+  "note": "Not part of the production source until verified."
+}

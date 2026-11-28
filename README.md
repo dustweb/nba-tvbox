@@ -134,3 +134,19 @@ ESPN 逐日赛事查询已成功，但rc.6未筛出可验证媒体。本版记�
 - ESPN仍受访问限制筛选；央视近期完整录像仍待真实电视网络验收。
 
 本版新增候选文章包括 https://www.nba.com/jazz/news/utah-jazz-film-study-darryn-peterson-is-finding-his-groove 等官方比赛分析。是否公开提供原始 MP4 以自动检测结果为准。
+
+## 已验证资源独立入口与新增来源验收
+
+如只想使用已经通过云端视频帧解码的资源，导入以下独立配置（不含央视或空ESPN站源）：
+
+- https://raw.githubusercontent.com/dustweb/nba-tvbox/main/verified.json
+- https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/verified-proxy.json
+- https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/verified-ghfast.json
+
+其索引为 data/newsroom.json，目前是历史短片，不是近期完整比赛。免 Python 仍可用 mp4-test-proxy.json（需客户端支持 M3U 里的 MP4）。
+
+新增诊断任务独立运行：B站已公开的官方账号投稿样本、NBA Stats 公开比赛回合视频。只进行常规匿名请求，不尝试规避登录、权限、风控或地区限制；不发布临时播放地址、不自动加入空站源。状态见 data/upstream-health.json；已验证的比赛回合结果如有则保存在 data/stats-plays.json（非完整录像）。诊断脚本可在家庭网络执行：
+
+    python diagnostics/probe_public.py
+
+FFmpeg 可选；缺少解码器时不能将 Stats 媒体认定为已解码。请不要把包含个人账号的诊断数据提交到公开仓库。任何媒体访问仍受原平台权限约束。
