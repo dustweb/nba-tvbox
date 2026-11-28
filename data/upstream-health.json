@@ -1,11 +1,21 @@
 {
-  "checked_at": null,
+  "checked_at": "2026-11-28T07:54:36+00:00",
   "bilibili": {
-    "status": "pending"
+    "sample_bvid": "BV1xyGc6LEkJ",
+    "source": "https://www.bilibili.com/video/BV1xyGc6LEkJ/",
+    "status": "media_unverified",
+    "metadata": "ok",
+    "media": "unapproved_media",
+    "owner_name": "NBA",
+    "duration": 599,
+    "published_at": 1785495600,
+    "segments": 1
   },
   "nba_stats": {
-    "status": "pending",
+    "status": "http_403",
+    "completed_games": 0,
+    "samples": [],
     "decoded_count": 0
   },
-  "note": "Not part of the production source until verified."
+  "note": "Single public-source feasibility run. No transient Bilibili URLs. Stats clips are individual plays, not full games."
 }
