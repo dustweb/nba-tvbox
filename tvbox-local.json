@@ -1,0 +1,14 @@
+{
+  "sites": [
+    {
+      "key": "nba_cctv",
+      "name": "NBA｜央视体育专用",
+      "type": 3,
+      "api": "./spider/nba.py",
+      "ext": "{\"index_url\":\"\"}",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}

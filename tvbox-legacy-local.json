@@ -1,0 +1,14 @@
+{
+  "sites": [
+    {
+      "key": "py_nba",
+      "name": "NBA｜央视体育专用兼容版",
+      "type": 3,
+      "api": "py_nba",
+      "ext": "./spider/nba.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
