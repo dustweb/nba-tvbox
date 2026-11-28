@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-11-28T12:25:25+08:00",
+  "updated_at": "2026-11-28T12:31:58+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDErZMIEfkTLc9qUSzFWAEc261128.shtml",
@@ -30,9 +30,14 @@
       "url": "https://tv.cctv.com/2026/11/27/VIDEVBQDBvgJf9BK8TuAhp0b261127.shtml",
       "title": "[NBA]布里奇斯三分绝杀领衔上周NBA十佳球",
       "date": "2026-11-27",
-      "image": "",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/27/cb0326c2f83449bb854b11df35b79a90-65384839-1.jpg",
       "kind": "top",
-      "duration": 0
+      "duration": 164,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/11/27/VIDEPRBZUVB3kw7815w6IWNZ261127.shtml",
@@ -54,9 +59,14 @@
       "url": "https://tv.cctv.com/2026/11/26/VIDE479X4vsrJdHJLiParh6G261126.shtml",
       "title": "[NBA]布里奇斯神来之笔领衔11月26日五佳球",
       "date": "2026-11-26",
-      "image": "",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/26/6eab578814a64eefb67608dfbfa030b1-65335507-1.jpg",
       "kind": "top",
-      "duration": 0
+      "duration": 76,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/11/26/VIDEVWMDYJ8aLevbjc6Don6Z261126.shtml",
@@ -78,17 +88,27 @@
       "url": "https://sports.cctv.com/2026/11/25/VIDE9l5hdiKSWxiRBMUgzQsa261125.shtml",
       "title": "[NBA]NBA杯11月25日：独行侠VS掘金",
       "date": "2026-11-25",
-      "image": "",
-      "kind": "candidate",
-      "duration": 0
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/25/2d6c492f82ea4ad9b3d891b336bf9048-65292291-1.jpg",
+      "kind": "long",
+      "duration": 5554,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/11/25/VIDE5iDpQoCs3gjgLXTeeQJT261125.shtml",
       "title": "[NBA]乔治晃倒对手领衔11月25日五佳球",
       "date": "2026-11-25",
-      "image": "",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/25/f96bea078b2e47e7acb85b846bd20927-65299481-1.jpg",
       "kind": "top",
-      "duration": 0
+      "duration": 79,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/11/25/VIDEpziKtvJ3LzYjO537WVee261125.shtml",
@@ -446,9 +466,14 @@
       "url": "https://sports.cctv.com/2026/11/22/VIDE6YXqRaXmlHuGBAsd1Q1F261122.shtml",
       "title": "[NBA]常规赛11月22日：凯尔特人VS国王",
       "date": "2026-11-22",
-      "image": "",
-      "kind": "candidate",
-      "duration": 0
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/22/724ab0ee30ce4b9bbe982c0208b7914e-65234457-1.jpg",
+      "kind": "long",
+      "duration": 5749,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/22/VIDEuwzdTmgbt9QVZcqlBHUO261122.shtml",
@@ -582,9 +607,14 @@
       "url": "https://sports.cctv.com/2026/11/21/VIDE7BLpJ1ORjqSX0Q3beIbw261121.shtml",
       "title": "[NBA]NBA杯11月21日：火箭VS掘金",
       "date": "2026-11-21",
-      "image": "",
-      "kind": "candidate",
-      "duration": 0
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/21/1a9188afc8414696ad7440bec4a2635e-65218337-1.jpg",
+      "kind": "long",
+      "duration": 5897,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/21/VIDEgNKaugti1ZhbRRqqrsLy261121.shtml",
@@ -998,9 +1028,14 @@
       "url": "https://sports.cctv.com/2026/11/14/VIDEotIP7gqPU4X33bBymCcX261114.shtml",
       "title": "[NBA]NBA杯11月14日：勇士VS马刺",
       "date": "2026-11-14",
-      "image": "",
-      "kind": "candidate",
-      "duration": 0
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/11/14/02620b8c446e4e7db4239befa02b289f-64964849-1.jpg",
+      "kind": "long",
+      "duration": 5817,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/14/VIDEhM0CYfxCp15VOE1KhDzo261114.shtml",
@@ -1334,9 +1369,14 @@
       "url": "https://sports.cctv.com/2026/11/11/VIDEzHNUIl2aYWkRNQCKYSWs261111.shtml",
       "title": "[NBA]常规赛11月11日：凯尔特人 VS 76人",
       "date": "2026-11-11",
-      "image": "",
-      "kind": "candidate",
-      "duration": 0
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/11/7a2e2563f0bc4e11ba31a9020d1b0427-64817731-1.jpg",
+      "kind": "long",
+      "duration": 5042,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/11/VIDE63Zu55kD9DSoyx64oPwb261111.shtml",
@@ -1606,9 +1646,14 @@
       "url": "https://sports.cctv.com/2026/11/08/VIDEyuaxXVQBIAYHfzvzvcD6261108.shtml",
       "title": "[NBA]常规赛11月8日：尼克斯VS骑士",
       "date": "2026-11-08",
-      "image": "",
-      "kind": "candidate",
-      "duration": 0
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/08/aa54ba687e9942debc7ca7442ca9f8c6-64690681-1.jpg",
+      "kind": "long",
+      "duration": 5629,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/08/VIDEgJhHFn3VKAztvHV8Cy5q261108.shtml",
@@ -1830,9 +1875,14 @@
       "url": "https://sports.cctv.com/2026/11/07/VIDE7R8spPbSDCPR5gzW8p0A261107.shtml",
       "title": "[NBA]NBA杯11月7日：开拓者VS湖人",
       "date": "2026-11-07",
-      "image": "",
-      "kind": "candidate",
-      "duration": 0
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/07/6f1e3cdd9b5e4b86b4c3659bb21681b1-64654323-1.jpg",
+      "kind": "long",
+      "duration": 7452,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/07/VIDEyLPlcrFcXM6Q4VJBELmB261107.shtml",
@@ -2118,9 +2168,14 @@
       "url": "https://sports.cctv.com/2026/11/03/VIDEFEoD2Il4oTYBkJk0P1lc261103.shtml",
       "title": "[NBA]常规赛11月3日：热火VS湖人",
       "date": "2026-11-03",
-      "image": "",
-      "kind": "candidate",
-      "duration": 0
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/55677fe8366046cab082b34cc7356d7f-64502331-1.jpg",
+      "kind": "long",
+      "duration": 6264,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDEqmZfFRXWss65IBBiZFfJ261103.shtml",
@@ -2270,9 +2325,14 @@
       "url": "https://sports.cctv.com/2026/10/31/VIDEVNALhmB1pODDMjUCsckN261031.shtml",
       "title": "[NBA]NBA杯10月31日：湖人VS勇士",
       "date": "2026-10-31",
-      "image": "",
-      "kind": "candidate",
-      "duration": 0
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/10/31/1d3168ddddcb42ee8f0f3e2e61d6515f-64388547-1.jpg",
+      "kind": "long",
+      "duration": 6439,
+      "checked_at": "2026-11-28T12:31:58+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/10/31/VIDEhUuwMN973w5T1lw4mnoz261031.shtml",

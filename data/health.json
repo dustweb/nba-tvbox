@@ -1,5 +1,18 @@
 {
-  "updated_at": null,
-  "catalogue": "awaiting_v0_2_probe",
-  "note": "The initial workflow succeeded. Enhanced manifest checks are not yet run."
+  "updated_at": "2026-11-28T12:31:58+08:00",
+  "catalogue": "ok",
+  "total": 311,
+  "categories": {
+    "other": 198,
+    "top": 25,
+    "long": 9,
+    "highlight": 79
+  },
+  "probe_status": {
+    "untested": 299,
+    "manifest_unavailable": 12
+  },
+  "attempts_this_run": 12,
+  "known_duration": 12,
+  "note": "Manifest availability is not device playback confirmation."
 }
