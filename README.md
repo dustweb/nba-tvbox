@@ -1,4 +1,4 @@
-# NBA-TVBox 1.0.0-rc.4
+# NBA-TVBox 1.0.0-rc.5
 
 面向安卓电视的 NBA 比赛录像与集锦聚合仓库。此版本为**完整部署候选版，电视端验收尚未完成**；不把目录、视频地址或云端清单可用等同于真机可播。
 
@@ -8,7 +8,7 @@
 
     https://raw.githubusercontent.com/dustweb/nba-tvbox/main/sports.json
 
-默认提供两个内置播放器站源：央视录像与集锦、NBA官网历史短片；没有网页导航站源。
+默认提供三个内置播放器站源：央视录像与集锦、ESPN近期集锦、NBA官网历史短片；没有网页导航站源。
 
 - NBA｜央视录像与集锦：央视网公开接口明确返回的 HLS 和 MP4 原始媒体格式。MP4 多分段按顺序列出，不把一段当整场。不嗅探网页，不跳转网页，不修改媒体地址或绕过访问限制。未取得直链则显示错误。央视频暂未获得可验证的直连，已从默认配置移除。
 
@@ -53,7 +53,7 @@
 - 浏览器大屏目录：http://服务器IP:8765/
 - 健康报告：http://服务器IP:8765/health
 
-Type-1 API 只提供央视直连，在播放时返回官方 URL 的302跳转，电视仍需可访问央视 CDN。浏览器大屏目录则提供官方网页观看、搜索及日期分类。Docker 包含自动更新容器，间隔两小时刷新本地数据。没有Docker也可执行 python server.py 和 python scripts/refresh_loop.py（分别启动；需Python 3.10+）。
+Type-1 API 提供央视、ESPN与NBA官网MP4短片；央视直连，在播放时返回官方 URL 的302跳转，电视仍需可访问央视 CDN。浏览器大屏目录则提供官方网页观看、搜索及日期分类。Docker 包含自动更新容器，间隔两小时刷新本地数据。没有Docker也可执行 python server.py 和 python scripts/refresh_loop.py（分别启动；需Python 3.10+）。
 
 ## 更新和诊断
 
@@ -97,3 +97,15 @@ Actions 每两小时更新央视30天视频索引。YouTube 自动采集已停�
 也可将 `--kind` 改为 `game_highlight`，或者使用 `--clips-only` 只测试独立官方MP4。报告不包含媒体链接和账号信息。只检查官方播放清单和公开MP4的HEAD，不下载视频、不绕过访问限制。收到拒绝访问时停止该组探测。
 
 云端独立MP4抽查： https://github.com/dustweb/nba-tvbox/blob/main/data/clips-health.json 。如果该源可播放而央视不能播放，则可将排查集中到央视网络或媒体服务；如果两源都不能播放，还需要判断客户端、网络或两个上游分别不可用。
+
+## rc.5 ESPN近期集锦（原生MP4）
+
+使用 ESPN 公开赛事摘要（非正式开放开发者接口，可能变化），只收录已结束NBA比赛、原始官方MP4地址、没有显式登录/付费/地区/DRM限制标识且通过MP4文件头检测的短视频。按整场比赛集锦与其他片段分类；不把短集锦当作完整录像。目录只保存稳定的公开媒体URL，不保存签名地址、Cookie或视频文件。检测过期（72小时）或原平台显式拒绝时停止使用相应条目；自动更新不尝试绕过拒绝访问。TVBox内置播放器直接播放，支持搜索中文球队和英文标题。新增源没有视频时请查看健康报告，不提供网页回退。
+
+- https://github.com/dustweb/nba-tvbox/blob/main/data/espn-health.json
+- https://github.com/dustweb/nba-tvbox/blob/main/data/espn.json
+- 本地检测：python scripts/update_espn.py --decode
+- 局域网 Type-1 配置同样新增 ESPN 和官方历史短片，不依赖电视 Python 模块。
+- MP4文件头检测只证明响应包含视频容器头，云端可选2秒解码检测仅用于确认一个样本，不能代替电视及家庭网络播放。
+
+央视、央视频的未通过的直连仍保持原有状态，不添加未经确认的完整录像来源。ESPN 接入的目的为近期集锦，不提供完整赛事回放。

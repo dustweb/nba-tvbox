@@ -20,6 +20,10 @@ class TestProxyConfig(unittest.TestCase):
                 self.assertEqual(len(data['sites']), len(direct['sites']))
                 for site, original in zip(data['sites'], direct['sites']):
                     self.assertEqual(site['key'], original['key'])
+                    if site['key']=='nba_espn':
+                        self.assertEqual(site['api'],prefix+BASE+'spider/espn.py')
+                        self.assertEqual(json.loads(site['ext'])['index_url'],prefix+BASE+'data/espn.json')
+                        continue
                     if site['key']=='nba_official_clips':
                         self.assertEqual(site['api'],prefix+BASE+'spider/official_clips.py')
                         self.assertEqual(site['ext'],'')
@@ -56,6 +60,10 @@ class TestProxyConfig(unittest.TestCase):
             self.assertEqual(first,second)
             for name, (_, prefix) in PROXY_CONFIGS.items():
                 for site in second[name]['sites']:
+                    if site['key']=='nba_espn':
+                        self.assertEqual(site['api'],prefix+'https://raw.githubusercontent.com/owner/fork/main/spider/espn.py')
+                        self.assertEqual(json.loads(site['ext'])['index_url'],prefix+'https://raw.githubusercontent.com/owner/fork/main/data/espn.json')
+                        continue
                     if site['key']=='nba_official_clips':
                         self.assertEqual(site['api'],prefix+'https://raw.githubusercontent.com/owner/fork/main/spider/official_clips.py')
                         continue

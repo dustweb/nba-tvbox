@@ -5,7 +5,7 @@
       "name": "NBA｜央视录像与集锦",
       "type": 3,
       "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/nba.py",
-      "ext": "{\"index_url\": \"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\", \"spoiler\": true, \"mode\": \"direct\"}",
+      "ext": "{\"index_url\":\"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\",\"spoiler\":true,\"mode\":\"direct\"}",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -14,6 +14,21 @@
         "ratio": 1.78
       },
       "timeout": 40
+    },
+    {
+      "key": "nba_espn",
+      "name": "NBA｜ESPN近期集锦",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/espn.py",
+      "ext": "{\"index_url\":\"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/espn.json\",\"mode\":\"direct\"}",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.78
+      },
+      "timeout": 30
     },
     {
       "key": "nba_official_clips",

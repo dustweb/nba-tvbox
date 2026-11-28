@@ -30,6 +30,10 @@ def rewrite(config, base, prefix='', legacy=False):
         if legacy:
             site['ext'] = base + 'spider/nba.py'
             continue
+        if site['key']=='nba_espn':
+            site['api']=prefix+base+'spider/espn.py'
+            site['ext']=json.dumps({'index_url':prefix+base+'data/espn.json','mode':'direct'},ensure_ascii=False)
+            continue
         if site['key']=='nba_official_clips':
             site['api']=prefix+base+'spider/official_clips.py'
             site['ext']=''

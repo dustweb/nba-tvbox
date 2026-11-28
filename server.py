@@ -4,12 +4,14 @@ import hashlib, json, os, re, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
-from spider import nba
+from spider import nba,espn,official_clips
 
 ROOT=Path(__file__).resolve().parent
 INDEX=ROOT/'data/index.json'
 HEALTH=ROOT/'data/health.json'
 YOUTUBE=ROOT/'data/youtube.json'
+ESPN=ROOT/'data/espn.json'
+ESPN_HEALTH=ROOT/'data/espn-health.json'
 CLASSES={str(i+1): (key,name) for i,(key,name) in enumerate(nba.CLASSES)}
 
 def item_id(item):
@@ -57,6 +59,35 @@ def catalogue(query,base,records):
         result['class']=[{'type_id':int(i),'type_name':name} for i,(_,name) in CLASSES.items()]
     return result
 
+def espn_items():
+    try:
+        return [x for x in json.loads(ESPN.read_text(encoding='utf-8')).get('items',[]) if espn.verified(x)]
+    except (OSError,ValueError):return []
+
+
+def independent_catalogue(query,provider):
+    def q(key,default=''):return query.get(key,[default])[0]
+    if provider=='espn':
+        records=espn_items();classes=espn.CLASSES
+        make=espn.card
+    else:
+        records=official_clips.CLIPS;classes=[('clips','官方历史短片')]
+        make=official_clips.card
+    ids=set(q('ids').split(',')) if q('ids') else set()
+    if ids:
+        out=[]
+        for item in records:
+            if item['id'] not in ids:continue
+            c=make(item);c.update({'vod_play_from':'原始MP4','vod_play_url':'播放$'+item['url'],'vod_content':'公开MP4短视频，非完整比赛。'});out.append(c)
+        return {'list':out}
+    kind=next((k for i,(k,n) in enumerate(classes,1) if str(i)==q('t')),'all')
+    if provider=='espn':rows=[x for x in records if espn.match(x,q('wd'),kind)]
+    else:rows=[x for x in records if q('wd').lower() in x['title'].lower()]
+    try:pg=max(1,int(q('pg','1')))
+    except ValueError:pg=1
+    return {'code':1,'msg':'ok','class':[{'type_id':i,'type_name':n} for i,(k,n) in enumerate(classes,1)],'list':[make(x) for x in rows[(pg-1)*24:pg*24]],'page':pg,'pagecount':max(1,(len(rows)+23)//24),'limit':24,'total':len(rows)}
+
+
 class Handler(BaseHTTPRequestHandler):
     def send_json(self,obj,status=200):
         body=json.dumps(obj,ensure_ascii=False).encode('utf-8')
@@ -78,13 +109,15 @@ class Handler(BaseHTTPRequestHandler):
             try: return self.send_json(json.loads(target.read_text(encoding='utf-8')))
             except (OSError,ValueError): return self.send_json({'items':[],'status':'unavailable'},503)
         if p.path=='/tvbox.json':
-            return self.send_json({'sites':[{'key':'nba_lan','name':'NBA央视｜局域网','type':1,'api':base+'/api.php/provide/vod/','searchable':1,'quickSearch':1,'filterable':0,'style':{'type':'rect','ratio':1.78}}]})
+            return self.send_json({'sites':[{'key':'nba_lan','name':'NBA央视｜局域网','type':1,'api':base+'/api.php/provide/vod/','searchable':1,'quickSearch':1,'filterable':0,'style':{'type':'rect','ratio':1.78}},{'key':'nba_espn_lan','name':'ESPN近期集锦｜局域网','type':1,'api':base+'/espn/api.php/provide/vod/','searchable':1,'quickSearch':1},{'key':'nba_clips_lan','name':'NBA官网历史短片｜局域网','type':1,'api':base+'/clips/api.php/provide/vod/','searchable':1,'quickSearch':1}]})
         if p.path in ('/api.php/provide/vod','/api.php/provide/vod/'):
             return self.send_json(catalogue(parse_qs(p.query),base,items()))
+        if p.path.rstrip('/') in ('/espn/api.php/provide/vod','/clips/api.php/provide/vod'):
+            return self.send_json(independent_catalogue(parse_qs(p.query),p.path.split('/')[1]))
         if p.path=='/health':
             try: health=json.loads(HEALTH.read_text(encoding='utf-8'))
             except (OSError,ValueError): health={'catalogue':'unknown'}
-            return self.send_json({'service':'ok','index_items':len(items()),'upstream':health,'youtube':{'status':'disabled'},'yangshipin':{'status':'official_web_only','direct_play':'unverified'}})
+            return self.send_json({'service':'ok','index_items':len(items()),'upstream':health,'espn_verified':len(espn_items()),'youtube':{'status':'disabled'},'yangshipin':{'status':'official_web_only','direct_play':'unverified'}})
         m=re.fullmatch(r'/play/([a-f0-9]{24})\.m3u8',p.path)
         if m:
             record=next((x for x in items() if item_id(x)==m.group(1)),None)

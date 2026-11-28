@@ -1,0 +1,80 @@
+"""Refresh a bounded sample of public ESPN NBA highlights; do not retry denials."""
+import argparse,json,sys,time,subprocess,shutil
+from collections import Counter
+from datetime import datetime,timedelta,timezone
+from pathlib import Path
+from urllib.error import HTTPError
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
+from spider import espn,nba
+from scripts.update import write_json
+
+def denied(exc):return isinstance(exc,HTTPError) and exc.code in (401,403,429)
+
+def decode_sample(url):
+    """Optional first-two-second decode, no media saved. Only after MP4 header success."""
+    if not shutil.which('ffmpeg'):return 'not_available'
+    try:
+        result=subprocess.run(['ffmpeg','-nostdin','-v','error','-rw_timeout','8000000','-i',url,'-t','2','-map','0:v:0','-f','null','-'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=25)
+        return 'decode_ok' if result.returncode==0 else 'decode_failed'
+    except subprocess.TimeoutExpired:return 'decode_timeout'
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--events',type=int,default=10);p.add_argument('--probe',type=int,default=16);p.add_argument('--decode',action='store_true');args=p.parse_args()
+    now=datetime.now(timezone.utc);stamp=now.isoformat(timespec='seconds')
+    path=ROOT/'data/espn.json'
+    try:old=json.loads(path.read_text(encoding='utf-8'))
+    except (OSError,ValueError):old={'items':[],'events':{}}
+    cutoff=(now-timedelta(days=14)).date().isoformat()
+    kept={x['id']:x for x in old.get('items',[]) if espn.verified(x,now) and x['date']>=cutoff}
+    states={k:v for k,v in old.get('events',{}).items() if isinstance(v,dict) and v.get('date','')>=cutoff}
+    counts=Counter();status='ok';stop=False;probe_count=0
+    # Prefer newest finished games. A single small scoreboard range includes days with no games.
+    try:
+        dates=(now-timedelta(days=3)).strftime('%Y%m%d')+'-'+now.strftime('%Y%m%d')
+        data=espn.get_json(espn.API+'scoreboard?dates='+dates+'&limit=100',api=True)
+        events=espn.completed_events(data)
+        counts['completed_events']=len(events)
+    except Exception as exc:
+        status=nba.failure_code(exc);events=[]
+    # Revalidate recently kept events after 24h; avoid repeated fetches for empty/denied events.
+    due=[]
+    for e in events:
+        checked=espn.date_value(states.get(e['event_id'],{}).get('checked_at'))
+        if not checked or now-checked>=timedelta(hours=24):due.append(e)
+    for e in due[:max(1,min(args.events,15))]:
+        if stop or probe_count>=max(1,min(args.probe,24)):break
+        ident=e['event_id']; counts['summaries_attempted']+=1
+        try:
+            data=espn.get_json(espn.API+'summary?event='+ident,api=True)
+            clips=espn.candidates(e,data)
+            counts['eligible_candidates']+=len(clips)
+            # Drop no-longer-published records for a successfully refreshed event.
+            valid_ids={x['id'] for x in clips}
+            kept={i:x for i,x in kept.items() if x.get('event_id')!=ident or i in valid_ids}
+            for clip in clips[:2]:
+                if probe_count>=max(1,min(args.probe,24)):break
+                probe_count+=1
+                try:
+                    if espn.mp4_header(clip['url']):
+                        clip.update({'probe':'mp4_header_ok','checked_at':stamp});kept[clip['id']]=clip;counts['mp4_header_ok']+=1
+                    else:
+                        kept.pop(clip['id'],None);counts['non_video_response']+=1
+                except Exception as exc:
+                    kept.pop(clip['id'],None);counts[nba.failure_code(exc)]+=1
+                    if denied(exc):stop=True;status='media_'+nba.failure_code(exc);break
+                time.sleep(0.3)
+            states[ident]={'date':e['date'],'checked_at':stamp}
+        except Exception as exc:
+            counts[nba.failure_code(exc)]+=1
+            if denied(exc):stop=True;status='summary_'+nba.failure_code(exc)
+        time.sleep(0.5)
+    items=sorted(kept.values(),key=lambda x:(x['date'],x['kind']=='recap',x['duration']),reverse=True)[:300]
+    if status=='ok' and not items:status='no_verified_media'
+    result={'source':'ESPN public NBA game summaries','status':status,'updated_at':stamp,'items':items,'events':states}
+    health={'checked_at':stamp,'status':status,'verified_mp4':len(items),'categories':dict(Counter(x['kind'] for x in items)),'counts':dict(counts),'decode_sample':'not_requested','note':'MP4 header and optional short decode are cloud checks, not TV acceptance.'}
+    if args.decode and items:
+        health['decode_sample']=decode_sample(items[0]['url'])
+    write_json(path,result);write_json(ROOT/'data/espn-health.json',health)
+    print(json.dumps(health,ensure_ascii=False))
+if __name__=='__main__':main()
