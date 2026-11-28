@@ -169,3 +169,13 @@ FFmpeg 可选；缺少解码器时不能将 Stats 媒体认定为已解码。请
 - https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/verified-all-ghfast.json
 
 包含 B 站官方公开视频与 NBA 官网已解码短片两个独立原生播放器站源。首次验收 B 站 4 条（其中 1 条近30天），NBA 官网 5 条历史短片。资源随各自索引更新，数量以最新健康报告为准。并非完整比赛库。原有 native、verified、bili 配置继续保留。第三方 GitHub 代理仅传递项目文件，不代理媒体。
+
+
+## B站官方投稿扩容与轮换验收（第二阶段）
+
+- 固定 NBA 官方账号 UID 1744580599，逐条重新核对投稿归属。
+- 公开合集列表分页、优先读取回放/赛事合集的公开档案，单轮最多验证12条投稿。
+- 记录 BV 级验证状态及时间：未验证优先，失败冷却，已通过条目定期复查；任何上游拒绝访问立即停止继续请求。
+- 单场集锦、十佳球、球星短片及长时回放候选独立分类；日期为投稿日期而非比赛日期。只使用原平台公开普通画质原始媒体。
+- 对B站公开发布的经典回放样本 BV1pDGy6cE1n 仅核对元数据与权限状态，不在未经核验情况下加入点播源。
+- 报告：data/bili-health.json；轮换状态：data/bili-state.json；原有 bili-proxy.json 与 verified-all-proxy.json 无须更换。

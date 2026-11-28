@@ -36,4 +36,25 @@ class Tests(unittest.TestCase):
         self.assertEqual(o.collection_candidates(123,data),[BV])
         self.assertFalse(o.url_ok('https://bilivideo.com.evil.test/x.mp4',True))
         self.assertFalse(o.url_ok('http://upos-hz-mirrorakam.akamaized.net/a.mp4',True))
+    def test_categories(self):
+        self.assertEqual(o.classify('湖人VS勇士 比赛集锦',180),'game')
+        self.assertEqual(o.classify('2016年西决经典回放 勇士VS雷霆',6000),'replay')
+        self.assertEqual(o.classify('NBA十佳球',180),'top')
+        self.assertNotEqual(o.classify('全场高光集锦',6000),'replay')
+    def test_archives_and_pagination(self):
+        p={'items_lists':{'seasons_list':[{'meta':{'mid':123,'season_id':77,'name':'经典回放'},'archives':[{'bvid':BV,'pubdate':100,'title':'NBA精彩集锦','duration':200}]}]}}
+        self.assertEqual(o.collection_records(123,p)[BV]['kind'],'highlight')
+        group=o.collection_groups(123,p)[0]
+        with patch.object(o,'request',return_value={}) as r:
+            o.collection_archive(123,group,2)
+            self.assertEqual(r.call_args.args[1]['page_num'],2)
+    def test_plan_rotation(self):
+        from bili import update as u
+        now=datetime.now(timezone.utc)
+        a={'bvid':BV,'pubdate':10,'kind':'highlight'}
+        b={'bvid':'BV1joWv6sE5h','pubdate':20,'kind':'game'}
+        c={'bvid':'BV1iTHz64ExW','pubdate':30,'kind':'other'}
+        old={BV:{'status':'decode_failed','checked_at':now.isoformat()}}
+        self.assertEqual(u.plan({x['bvid']:x for x in (a,b,c)},old,{},now,2),[b['bvid'],c['bvid']])
+        self.assertNotIn(BV,u.plan({BV:a},old,{},now,2))
 if __name__=='__main__':unittest.main()

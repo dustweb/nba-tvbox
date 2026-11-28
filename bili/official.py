@@ -12,11 +12,12 @@ except ImportError:
     class BaseSpider:pass
 
 SAMPLE='BV1xyGc6LEkJ'
+OFFICIAL_MID=1744580599
 API='https://api.bilibili.com'
 DEFAULT_INDEX='https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/bili-nba.json'
 AGENT='NBA-TVBox/1.0 public NBA viewer'
 TEAMS=['老鹰','凯尔特人','篮网','黄蜂','公牛','骑士','独行侠','掘金','活塞','勇士','火箭','步行者','快船','湖人','灰熊','热火','雄鹿','森林狼','鹈鹕','尼克斯','雷霆','魔术','76人','太阳','开拓者','国王','马刺','猛龙','爵士','奇才']
-CLASSES=[('recent','近期官方视频'),('replay','长时比赛回放候选'),('highlight','官方集锦'),('all','全部公开NBA视频')]
+CLASSES=[('recent','近30天官方视频'),('game','单场比赛集锦'),('replay','长时比赛回放候选'),('top','十佳球与五佳球'),('highlight','球星及其他集锦'),('all','全部公开NBA视频')]
 
 class ApiError(Exception):
     def __init__(self,code):
@@ -67,6 +68,16 @@ def restricted(x):
         if x.get(k):return True
     return False
 
+def classify(title,duration):
+    title=str(title or '')
+    n=duration if isinstance(duration,int) else 0
+    if re.search(r'十佳球|五佳球|10佳球|5佳球|TOP\s*10|TOP\s*5',title,re.I):return 'top'
+    if n>=4200 and re.search(r'全场|整场|完整|经典比赛|经典回放|比赛回放',title) and not re.search(r'集锦|高光|速看|解说|混剪',title):return 'replay'
+    teams=[t for t in TEAMS if t in title]
+    if 60<=n<=1800 and len(teams)>=2 and re.search(r'集锦|回顾|战胜|逆转|绝杀|力克|大胜|险胜|VS|对阵|击败',title,re.I):return 'game'
+    if n<=1800 and re.search(r'集锦|回顾|高光|精彩|名场面|盘点|合集|瞬间|扣篮|隔扣|三分|NBA|比赛',title,re.I):return 'highlight'
+    return 'other'
+
 def record(bvid,v,owner_mid=None):
     if not valid_bv(bvid) or not isinstance(v,dict):return None
     if v.get('bvid') not in (None,bvid):return None
@@ -83,7 +94,7 @@ def record(bvid,v,owner_mid=None):
     try:d=datetime.fromtimestamp(pubdate,timezone.utc).date().isoformat()
     except (ValueError,OverflowError,OSError):return None
     if isinstance(pages,list) and pages[0].get('cid')!=cid:return None
-    kind='replay' if duration>=4200 and re.search(r'全场|整场|完整|经典比赛|比赛回放',title) else 'highlight' if duration<=1800 and re.search(r'集锦|回顾|高光|精彩|十佳球|五佳球|NBA|比赛',title,re.I) else 'other'
+    kind=classify(title,duration)
     return {'id':bvid,'bvid':bvid,'cid':cid,'owner_mid':mid,'title':title[:200],'date':d,'pubdate':pubdate,'duration':duration,'kind':kind,'source':page_url(bvid)}
 
 def original_media(bvid,item):
@@ -110,28 +121,57 @@ def check_header(url,bvid):
         b=r.read(4096)
         return len(b)>=12 and b[4:8]==b'ftyp'
 
-def collection_candidates(mid,payload):
+def archive_records(archives):
     out={}
+    for a in archives or []:
+        if not isinstance(a,dict) or restricted(a):continue
+        bv=a.get('bvid');published=a.get('pubdate') or a.get('ctime')
+        if not valid_bv(bv) or not isinstance(published,int):continue
+        title=a.get('title') if isinstance(a.get('title'),str) else ''
+        duration=a.get('duration')
+        if not isinstance(duration,int):duration=0
+        out[bv]={'bvid':bv,'pubdate':published,'title':title[:200],'duration':duration,'kind':classify(title,duration)}
+    return out
+
+def collection_groups(mid,payload):
     listing=payload.get('items_lists') or {}
-    for kind in ('seasons_list','series_list'):
-        for group in (listing.get(kind) or [])[:12]:
+    groups=[]
+    for group_type,id_key in [('seasons_list','season_id'),('series_list','series_id')]:
+        for group in (listing.get(group_type) or [])[:24]:
             if not isinstance(group,dict):continue
             meta=group.get('meta') or {}
             if meta.get('mid') not in (None,mid):continue
-            for a in (group.get('archives') or [])[:20]:
-                if not isinstance(a,dict):continue
-                bv=a.get('bvid')
-                if valid_bv(bv) and isinstance(a.get('pubdate'),int) and not restricted(a):out[bv]=a['pubdate']
-    return sorted(out,key=out.get,reverse=True)
+            groups.append({'type':group_type,'id':meta.get(id_key),'name':str(meta.get('name') or '')[:120],'total':meta.get('total',0),'archives':group.get('archives') or []})
+    return groups
 
-def collection_list(mid):
-    return request('/x/polymer/web-space/seasons_series_list',{'mid':mid,'page_num':1,'page_size':12},'https://space.bilibili.com/'+str(mid)+'/')
+def collection_records(mid,payload):
+    out={}
+    for group in collection_groups(mid,payload):
+        out.update(archive_records(group['archives']))
+    return out
+
+def collection_candidates(mid,payload):
+    records=collection_records(mid,payload)
+    return sorted(records,key=lambda b:records[b]['pubdate'],reverse=True)
+
+def collection_list(mid,page=1):
+    return request('/x/polymer/web-space/seasons_series_list',{'mid':mid,'page_num':page,'page_size':12},'https://space.bilibili.com/'+str(mid)+'/')
+
+def collection_archive(mid,group,page=1):
+    ident=group['id']
+    if not isinstance(ident,int) or ident<=0:raise ValueError('invalid_collection_id')
+    ref='https://space.bilibili.com/'+str(mid)+'/'
+    if group['type']=='seasons_list':
+        return request('/x/polymer/web-space/seasons_archives_list',{'mid':mid,'season_id':ident,'page_num':page,'page_size':20,'sort_reverse':'false'},ref)
+    if group['type']=='series_list':
+        return request('/x/series/archives',{'mid':mid,'series_id':ident,'pn':page,'ps':20,'only_normal':'true','sort':'desc'},ref)
+    raise ValueError('invalid_collection_type')
 
 def verified(x,now=None):
     if not isinstance(x,dict) or x.get('status')!='decode_ok' or not isinstance(x.get('frames'),int) or x['frames']<1:return False
     if not valid_bv(x.get('bvid')) or x.get('id')!=x['bvid'] or x.get('source')!=page_url(x['bvid']):return False
     if not isinstance(x.get('title'),str) or not isinstance(x.get('owner_mid'),int) or x['owner_mid']<=0 or not isinstance(x.get('cid'),int) or x['cid']<=0:return False
-    if not isinstance(x.get('duration'),int) or not 5<=x['duration']<=14400 or x.get('kind') not in ('highlight','replay','other'):return False
+    if not isinstance(x.get('duration'),int) or not 5<=x['duration']<=14400 or x.get('kind') not in ('highlight','replay','other','game','top'):return False
     try:
         stamp=datetime.fromisoformat(x['checked_at'].replace('Z','+00:00'))
         d=datetime.fromisoformat(x['date']).date()
@@ -145,14 +185,20 @@ def recent(x):
 def selected(x,tid):
     if tid=='all':return True
     if tid=='recent':return recent(x)
-    return x.get('kind')==tid
+    kind=classify(x.get('title'),x.get('duration'))
+    return kind==tid
 
 def card(x,spoiler=True):
     title=x['title']
     if spoiler:
         teams=[t for t in TEAMS if t in title]
-        label={'highlight':'官方集锦','replay':'长时比赛回放候选','other':'官方NBA视频'}[x['kind']]
-        title=(' / '.join(teams) if teams else 'NBA')+'｜'+label
+        kind=classify(title,x['duration'])
+        label={'highlight':'官方集锦','replay':'长时比赛回放候选','game':'单场比赛集锦','top':'精彩进球排行','other':'官方NBA视频'}[kind]
+        players=[p for p in ('库里','詹姆斯','东契奇','约基奇','文班亚马','文班','威少','爱德华兹','杜兰特','哈登','字母哥','恩比德','塔图姆','亚历山大','普拉姆利') if p in title]
+        if not teams and not players:
+            # Keep the topic when there is no identifiable matchup; hide scores/results.
+            players=[p for p in ('扣篮','隔扣','拉杆','三分','助攻','封盖','训练','采访') if p in title]
+        title=(' / '.join(teams or players[:2]) if teams or players else 'NBA')+'｜'+label
     n=x['duration']
     return {'vod_id':x['bvid'],'vod_name':title,'vod_pic':'','vod_remarks':x['date']+'｜%d:%02d'%(n//60,n%60)+'｜B站官方'}
 
@@ -180,7 +226,7 @@ class Spider(BaseSpider):
                 if len(b)>2*1024*1024:raise ValueError('index_too_large')
                 data=json.loads(b)
                 mid=data.get('owner_mid')
-                self._items=[x for x in data.get('items',[]) if verified(x) and x['owner_mid']==mid]
+                self._items=[x for x in data.get('items',[]) if verified(x) and x['owner_mid']==mid==OFFICIAL_MID]
             except Exception:pass
             self._ts=time.monotonic()
         return sorted([x for x in self._items if verified(x)],key=lambda x:x['pubdate'],reverse=True)

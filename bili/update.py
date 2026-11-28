@@ -1,6 +1,6 @@
 """Bounded public official-upload discovery and actual video-frame validation."""
 import argparse,json,re,shutil,subprocess,sys,time
-from datetime import datetime,timezone
+from datetime import datetime,timezone,timedelta
 from pathlib import Path
 from urllib.error import HTTPError,URLError
 ROOT=Path(__file__).resolve().parents[1]
@@ -29,62 +29,137 @@ def decode(url,bvid):
 def atomic(path,obj):
     tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');tmp.replace(path)
 
+def load(path,default):
+    try:return json.loads(path.read_text(encoding='utf-8'))
+    except (OSError,ValueError):return default
+
+def elapsed(now,stamp):
+    try:return now-datetime.fromisoformat(stamp.replace('Z','+00:00'))
+    except (AttributeError,TypeError,ValueError):return timedelta(days=365)
+
+def plan(candidates,states,items,now,limit):
+    """New candidates first; dedicate a small quota to stale verified records."""
+    def age(bv):return elapsed(now,states.get(bv,{}).get('checked_at'))
+    def rank(x):
+        return (0 if x.get('kind')=='replay' else 1 if x.get('kind')=='game' else 2 if x.get('kind')=='top' else 3,-x.get('pubdate',0),x['bvid'])
+    rows=[]
+    for bv,x in candidates.items():
+        if bv in items:continue
+        state=states.get(bv,{})
+        status=state.get('status')
+        wait=timedelta(days=7 if status=='not_public_or_not_official' else 2)
+        if status and age(bv)<wait:continue
+        rows.append(x)
+    rows.sort(key=rank)
+    # Avoid filling the entire budget with old classics: reserve half for newest eligible videos.
+    new_recent=sorted(rows,key=lambda x:x.get('pubdate',0),reverse=True)
+    selected=[]
+    for x in rows[:max(1,limit//3)]+new_recent+rows:
+        if x['bvid'] not in selected:selected.append(x['bvid'])
+    due=[bv for bv,x in items.items() if elapsed(now,x.get('checked_at'))>=timedelta(days=7)]
+    due.sort(key=lambda bv:items[bv].get('checked_at',''))
+    recheck=due[:min(2,limit)]
+    return recheck+selected[:max(0,limit-len(recheck))]
+
+def discover(mid,report):
+    candidates={};groups=[]
+    first=o.collection_list(mid)
+    candidates.update(o.collection_records(mid,first))
+    groups.extend(o.collection_groups(mid,first))
+    listing=first.get('items_lists') or {}
+    page=listing.get('page') or first.get('page') or {}
+    total=page.get('total',0) if isinstance(page,dict) else 0
+    report['collection_pages']=1
+    if len(groups)>=12 or (isinstance(total,int) and total>12):
+        time.sleep(.6)
+        second=o.collection_list(mid,2)
+        candidates.update(o.collection_records(mid,second))
+        groups.extend(o.collection_groups(mid,second));report['collection_pages']=2
+    def priority(g):
+        return (0 if re.search(r'回放|经典|全场|整场',g['name']) else 1 if re.search(r'赛后|比赛|集锦|十佳|五佳',g['name']) else 2,-len(g['archives']))
+    valid_groups=[g for g in groups if isinstance(g['id'],int) and g['id']>0]
+    valid_groups.sort(key=priority)
+    report['collections_found']=[{'type':g['type'],'id':g['id'],'name':g['name'],'total':g['total']} for g in valid_groups[:24]]
+    report['archive_pages']=[]
+    # Bounded additional archive reads. Do not retry any refusal or switch to another endpoint.
+    for g in valid_groups[:3]:
+        try:
+            time.sleep(.6)
+            data=o.collection_archive(mid,g,1)
+            candidates.update(o.archive_records(data.get('archives')))
+            report['archive_pages'].append({'name':g['name'],'page':1,'status':'ok','count':len(data.get('archives') or [])})
+        except Exception as exc:
+            report['archive_pages'].append({'name':g['name'],'page':1,'status':error(exc)})
+            if denied(exc):
+                report['collections']='partial_'+error(exc)
+                return candidates,True
+    return candidates,False
+
+def inspect_classic(report):
+    # Public provenance only. No media request for this separately published sample.
+    sample='BV1pDGy6cE1n'
+    v=o.view(sample);owner=v.get('owner') or {};rights=v.get('rights') or {}
+    report['classic_metadata']={'bvid':sample,'title':v.get('title'),'owner':owner.get('name'),'owner_mid':owner.get('mid'),'duration':v.get('duration'),'pages':len(v.get('pages') or []),'no_reprint':bool(rights.get('no_reprint')),'restricted':o.restricted(v) or o.restricted(rights),'status':'metadata_only_not_admitted'}
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--limit',type=int,default=6);args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--limit',type=int,default=12);args=p.parse_args()
     if not shutil.which('ffmpeg'):raise RuntimeError('FFmpeg required; preserve old catalogue')
-    stamp=datetime.now(timezone.utc).isoformat(timespec='seconds')
-    path=ROOT/'data/bili-nba.json'
-    try:old=json.loads(path.read_text(encoding='utf-8'))
-    except (OSError,ValueError):old={}
+    now=datetime.now(timezone.utc);stamp=now.isoformat(timespec='seconds')
+    limit=max(1,min(args.limit,12))
+    path=ROOT/'data/bili-nba.json';state_path=ROOT/'data/bili-state.json'
+    old=load(path,{});last=load(ROOT/'data/bili-health.json',{})
+    states=load(state_path,{}).get('checks',{})
+    if not isinstance(states,dict):states={}
+    items={x['bvid']:x for x in old.get('items',[]) if o.verified(x) and x['owner_mid']==o.OFFICIAL_MID}
+    if not states:
+        for x in last.get('samples',[]):
+            if o.valid_bv(x.get('bvid')):states[x['bvid']]={'status':x.get('status'),'checked_at':last.get('checked_at','')}
+    for bv,x in items.items():states.setdefault(bv,{'status':'decode_ok','checked_at':x['checked_at']})
+    before=set(items);mid=o.OFFICIAL_MID
     report={'checked_at':stamp,'status':'unknown','collections':'not_checked','samples':[],'verified':0,'recent':0}
-    items={x['bvid']:x for x in old.get('items',[]) if o.verified(x)}
-    mid=old.get('owner_mid')
-    if not isinstance(mid,int):mid=None
+    stopped=False
     try:
-        seed=o.record(o.SAMPLE,o.view(o.SAMPLE),mid)
-        if not seed:raise ValueError('official_seed_not_public')
-        mid=seed['owner_mid']
-        items={k:v for k,v in items.items() if v['owner_mid']==mid}
-        def validate(item):
-            bv=item['bvid']
+        report['collections']='ok'
+        candidates,stopped=discover(mid,report)
+        report['candidate_count']=len(candidates)
+        report['candidate_kinds']={k:sum(x['kind']==k for x in candidates.values()) for k in ('replay','game','top','highlight','other')}
+        for bv in ([] if stopped else plan(candidates,states,items,now,limit)):
+            time.sleep(.6)
+            entry={'bvid':bv,'status':'unknown'}
             try:
-                u=o.original_media(bv,item)
-                if not o.check_header(u,bv):raise ValueError('invalid_mp4_header')
-                n=decode(u,bv)
+                v=o.view(bv);item=o.record(bv,v,mid)
+                if not item:raise ValueError('not_public_or_not_official')
+                entry.update(date=item['date'],kind=item['kind'],duration=item['duration'])
+                url=o.original_media(bv,item)
+                if not o.check_header(url,bv):raise ValueError('invalid_mp4_header')
+                n=decode(url,bv)
                 if not n:raise ValueError('decode_failed')
                 items[bv]={**item,'status':'decode_ok','frames':n,'checked_at':stamp}
-                report['samples'].append({'bvid':bv,'date':item['date'],'status':'decode_ok','frames':n})
+                entry.update(status='decode_ok',frames=n)
             except Exception as exc:
-                items.pop(bv,None);report['samples'].append({'bvid':bv,'status':error(exc)})
-                if denied(exc):raise
-        validate(seed)
-        # The ordinary collections endpoint is queried once. If it rejects the request,
-        # do not switch to signed or authenticated endpoints.
-        try:
-            candidates=o.collection_candidates(mid,o.collection_list(mid))
-            report['collections']='ok';report['candidate_count']=len(candidates)
-        except Exception as exc:
-            candidates=[];report['collections']=error(exc)
-        else:
-            for bv in [x for x in candidates if x!=o.SAMPLE][:max(0,min(args.limit,8)-1)]:
-                time.sleep(.6)
-                try:
-                    item=o.record(bv,o.view(bv),mid)
-                    if not item:
-                        items.pop(bv,None);report['samples'].append({'bvid':bv,'status':'not_public_or_not_official'});continue
-                    validate(item)
-                except Exception as exc:
-                    report['samples'].append({'bvid':bv,'status':error(exc)})
-                    if denied(exc):break
-        report['status']='ok' if items else 'no_verified_media'
+                entry['status']=error(exc)
+                # Explicit restriction, denial, or failed media removes this record from verified results.
+                items.pop(bv,None)
+                if denied(exc):stopped=True
+            states[bv]={'status':entry['status'],'checked_at':stamp}
+            report['samples'].append(entry)
+            if stopped:break
+        if not stopped:
+            try:inspect_classic(report)
+            except Exception as exc:report['classic_metadata']={'bvid':'BV1pDGy6cE1n','status':error(exc)}
+        report['status']='upstream_stopped' if stopped else 'ok' if items else 'no_verified_media'
     except Exception as exc:
-        report['status']=error(exc)
-        if denied(exc):items={}
-    rows=sorted(items.values(),key=lambda x:x['pubdate'],reverse=True)[:100]
-    report['verified']=len(rows);report['recent']=sum(o.recent(x) for x in rows)
-    report['long_replay_candidates']=sum(x['kind']=='replay' for x in rows)
-    report['note']='Only original public upload IDs and metadata saved. Decoding sample frames does not verify whole-game playback.'
+        report['status']=error(exc);report['collections']=error(exc)
+    rows=sorted(items.values(),key=lambda x:x['pubdate'],reverse=True)[:150]
+    report['verified']=len(rows);report['added']=len(set(x['bvid'] for x in rows)-before)
+    report['recent']=sum(o.recent(x) for x in rows)
+    report['long_replay_candidates']=sum(o.classify(x['title'],x['duration'])=='replay' for x in rows)
+    report['game_highlights']=sum(o.classify(x['title'],x['duration'])=='game' for x in rows)
+    report['previously_verified']=len(before)
+    report['note']='Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.'
+    states={k:v for k,v in states.items() if o.valid_bv(k) and elapsed(now,v.get('checked_at'))<timedelta(days=60)}
     atomic(path,{'updated_at':stamp,'owner_mid':mid,'items':rows})
+    atomic(state_path,{'updated_at':stamp,'checks':states})
     atomic(ROOT/'data/bili-health.json',report)
     print(json.dumps(report,ensure_ascii=False))
 if __name__=='__main__':main()
