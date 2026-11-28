@@ -161,3 +161,11 @@ FFmpeg 可选；缺少解码器时不能将 Stats 媒体认定为已解码。请
 - 数据报告：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/bili-health.json
 
 每日定时复核公开投稿。近期视频与长时回放候选分别分类；合集接口覆盖有限，不保证每场比赛或全部官方投稿。完整比赛仍须时长和实际内容确认。当前保持独立入口，已验证资源数量以最新报告为准。
+
+## 已验证双源合并入口
+
+- https://raw.githubusercontent.com/dustweb/nba-tvbox/main/verified-all.json
+- https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/verified-all-proxy.json
+- https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/verified-all-ghfast.json
+
+包含 B 站官方公开视频与 NBA 官网已解码短片两个独立原生播放器站源。首次验收 B 站 4 条（其中 1 条近30天），NBA 官网 5 条历史短片。资源随各自索引更新，数量以最新健康报告为准。并非完整比赛库。原有 native、verified、bili 配置继续保留。第三方 GitHub 代理仅传递项目文件，不代理媒体。
