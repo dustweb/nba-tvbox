@@ -1,13 +1,2493 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": null,
+  "updated_at": "2026-11-28T12:25:25+08:00",
   "items": [
+    {
+      "url": "https://sports.cctv.com/2026/11/28/VIDErZMIEfkTLc9qUSzFWAEc261128.shtml",
+      "title": "[NBA]哈珀抢断快速反击 拉杆飞身上篮得手",
+      "date": "2026-11-28",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/28/VIDEidPr2zi8z7YNZghq89SI261128.shtml",
+      "title": "[NBA]东契奇中路突破 罚球线急停抛投打进",
+      "date": "2026-11-28",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/28/VIDEWg6AUx3p1NsiT2qFVGfy261128.shtml",
+      "title": "[NBA]杨瀚森：只想证明自己有能力在NBA立足",
+      "date": "2026-11-28",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/27/VIDEVBQDBvgJf9BK8TuAhp0b261127.shtml",
+      "title": "[NBA]布里奇斯三分绝杀领衔上周NBA十佳球",
+      "date": "2026-11-27",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/27/VIDEPRBZUVB3kw7815w6IWNZ261127.shtml",
+      "title": "[NBA]杜兰特生涯里程碑 火箭战胜太阳",
+      "date": "2026-11-27",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/27/VIDE2uBDoxVPXJof1b4JzGsA261127.shtml",
+      "title": "[NBA]骑士双后卫空砍58分 尼克斯末节逆转取胜",
+      "date": "2026-11-27",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/26/VIDE479X4vsrJdHJLiParh6G261126.shtml",
+      "title": "[NBA]布里奇斯神来之笔领衔11月26日五佳球",
+      "date": "2026-11-26",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/26/VIDEVWMDYJ8aLevbjc6Don6Z261126.shtml",
+      "title": "[NBA]文班亚马44分 难阻马刺客场首败",
+      "date": "2026-11-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/26/VIDEaeU2Vqp9uELQEKdcNMn7261126.shtml",
+      "title": "[NBA]詹姆斯赛季首次三双 76人终结热队七连胜",
+      "date": "2026-11-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://sports.cctv.com/2026/11/25/VIDE9l5hdiKSWxiRBMUgzQsa261125.shtml",
       "title": "[NBA]NBA杯11月25日：独行侠VS掘金",
       "date": "2026-11-25",
       "image": "",
       "kind": "candidate",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/25/VIDE5iDpQoCs3gjgLXTeeQJT261125.shtml",
+      "title": "[NBA]乔治晃倒对手领衔11月25日五佳球",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/25/VIDEpziKtvJ3LzYjO537WVee261125.shtml",
+      "title": "[NBA]活塞客场大胜魔术",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/25/VIDESLpEGEBVlVII6xh5cR0z261125.shtml",
+      "title": "[NBA]塔图姆、保罗·乔治合砍69分 凯尔特人胜奇才",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/25/VIDEUDM0FSTqaiiv78co8V9S261125.shtml",
+      "title": "[NBA]弗拉格贡献两双 独行侠大胜掘金",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEbtSb9Ib1LZd44ERMOayq261125.shtml",
+      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 欧文集锦",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEitEouMtwAeUSsm2lPBBM261125.shtml",
+      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 约基奇集锦",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEMKGLqoj0l9jLGs5Se2P1261125.shtml",
+      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 默里集锦",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEuI7LT0IkUhaxv8zFDLKj261125.shtml",
+      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 集锦",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDE0FMbP92K9iBS0wIRkBch261125.shtml",
+      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 弗拉格集锦",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEvbVnCc7PDmauAodKbBDs261125.shtml",
+      "title": "[NBA]神来之笔！默里空中拉杆打成2+1",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDERG3OcQKHbTDRKA4h6wuz261125.shtml",
+      "title": "[NBA]克莱顿反击妙传 约翰逊献战斧劈扣",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDE5Zop3cj19QanL8K5rx1f261125.shtml",
+      "title": "[NBA]欧文突破重重防守 急停跳投命中",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEfCgVeh0q0dNGz2cAnqhO261125.shtml",
+      "title": "[NBA]手感火热！布劳恩干拔三分应声入网",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEXnmLinBdjITbnrciUePn261125.shtml",
+      "title": "[NBA]常规赛11月24日：马刺VS国王 比赛回顾",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEbMerr81e76HKbZJTq2jH261125.shtml",
+      "title": "[NBA]欧文击地妙传 弗拉格空切暴扣得手",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEfvnU6SOloivZKeQ55Jmk261125.shtml",
+      "title": "[NBA]掘金连续失误 弗拉格反击再送暴扣",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEfwvuTTmwUwRyL7FNQ2NA261125.shtml",
+      "title": "[NBA]常规赛11月24日：雷霆VS步行者 比赛回顾",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDESDf7Fv3avvYHtYCyt65k261125.shtml",
+      "title": "[NBA]马丁断球反击 弗拉格跟进暴扣打成2+1",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEEvVuunYLymlfriSMHdaO261125.shtml",
+      "title": "[NBA]约基奇挡拆造良机 默里三分应声入网",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEeAMBo1z2b4GGCvAdPCHL261125.shtml",
+      "title": "[NBA]马丁断球反击 极速快攻上演战斧劈扣",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDE2yTKhHD41qhQpKnzdvFw261125.shtml",
+      "title": "[NBA]终于进球！欧文顶着防守上篮得手",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDE3jVhTfH9y5KPyEAjNygN261125.shtml",
+      "title": "[NBA]加福德内传内 弗拉格送上双手暴扣",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEsKxGqSanVav4MoK0JuL2261125.shtml",
+      "title": "[NBA]常规赛11月24日：篮网VS森林狼 比赛回顾",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDE1Xg8jNtulF2TVHid6de8261125.shtml",
+      "title": "[NBA]常规赛11月24日：爵士VS湖人 比赛回顾",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEFiizthtswvWwVKEurMX3261125.shtml",
+      "title": "[NBA]克莱顿突破妙传 加福德篮下吃饼暴扣",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDECaMDmiDesBE2krZx10VF261125.shtml",
+      "title": "[NBA]面对弗拉格 默里突破抛投得手",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEKgSSU2FRY18kpUYSfzJz261125.shtml",
+      "title": "[NBA]常规赛11月24日：雄鹿VS猛龙 比赛回顾",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDE9MkTQg4T2L8TtHoaZ1Y0261125.shtml",
+      "title": "[NBA]常规赛11月24日：快船VS火箭 比赛回顾",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEwIgkEFYwWW2raY4qnooW261125.shtml",
+      "title": "[NBA]常规赛11月24日：骑士VS公牛 比赛回顾",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEdT85mwmgQLNy34yDS8Yc261125.shtml",
+      "title": "[NBA]三分如雨！弗拉格干拔三分空心入网",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEOG9sixTctOLY1dgLeUeh261125.shtml",
+      "title": "[NBA]常规赛11月24日：开拓者 VS 76人 比赛回顾",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDEt2nZSfXc096QvXYtBwxP261125.shtml",
+      "title": "[NBA]面对加福德 约基奇强突内线上篮得手",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDE5st38d6aVb86DrTABr7d261125.shtml",
+      "title": "[NBA]布劳恩再送助攻 约基奇空切上篮得手",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/25/VIDE3ncNXNFqRo7IMNHmdApC261125.shtml",
+      "title": "[NBA]布劳恩妙传 约翰逊三分应声入网",
+      "date": "2026-11-25",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/24/VIDED57w2yg51evfxkOQP9tG261124.shtml",
+      "title": "[NBA]凯尔·菲利波夫斯基霸气隔扣领衔11月24日五佳球",
+      "date": "2026-11-24",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/24/VIDERaV0L5o5mQelsidV7xnF261124.shtml",
+      "title": "[NBA]湖人主场战胜爵士 稳坐西部次席",
+      "date": "2026-11-24",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/24/VIDEqaJj4z4xawXIrNoV8pTC261124.shtml",
+      "title": "[NBA]恩比德生病缺席 76人连胜被终止",
+      "date": "2026-11-24",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/24/VIDEmy1xzCEHoMZcbvGog7JA261124.shtml",
+      "title": "[NBA]火箭送快船四连败",
+      "date": "2026-11-24",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/24/VIDEqbsequF9SZcV7nT2FyZn261124.shtml",
+      "title": "[NBA]弗拉格准绝杀 独行侠险胜爵士",
+      "date": "2026-11-24",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/24/VIDEj3YysYWxPMnJ8HUnAyYx261124.shtml",
+      "title": "[NBA]唐斯大号两双 尼克斯战胜步行者",
+      "date": "2026-11-24",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/24/VIDE3qc94pAdVds3jg5zPsvN261124.shtml",
+      "title": "[NBA]默里、约基奇合砍82分 掘金赢下对攻大战",
+      "date": "2026-11-24",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/22/VIDEYVfsCemAaFUexWp2wqUo261122.shtml",
+      "title": "[NBA]塔图姆缺阵 凯尔特人不敌国王",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/22/VIDE9jC1SD39UcrLXOVM8WKZ261122.shtml",
+      "title": "[NBA]尼克斯一分险胜开拓者",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/22/VIDEv8wSdQJ4koYx9jrUAuuA261122.shtml",
+      "title": "[NBA]50分 希罗个人新高不够赢球",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/22/VIDEFEcN7JuligSj5lpNNA57261122.shtml",
+      "title": "[NBA]50分 文班亚马数据胜利全都要",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDE6YXqRaXmlHuGBAsd1Q1F261122.shtml",
+      "title": "[NBA]常规赛11月22日：凯尔特人VS国王",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "candidate",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEuwzdTmgbt9QVZcqlBHUO261122.shtml",
+      "title": "[NBA]常规赛11月22日：凯尔特人VS国王 集锦",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEP6N3cwbGinhSCkUlymtH261122.shtml",
+      "title": "[NBA]常规赛11月22日：凯尔特人VS国王 乔治集锦",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEiNuTS6zwMBtWiKjUx46S261122.shtml",
+      "title": "[NBA]常规赛11月22日：凯尔特人VS国王 阿卡夫集锦",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDErQhgmVRTFJytjBvkNUpT261122.shtml",
+      "title": "[NBA]拉文中路带球推进 借挡拆飙射打进3+1",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEVESXZ0ndP6q8chGa6Uyu261122.shtml",
+      "title": "[NBA]乔治高位分球助攻 康利三分一箭穿心",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEFMRBfBWxPe9QQlCa6Pav261122.shtml",
+      "title": "[NBA]亨特侧翼虚晃突破 拉杆上篮打进2+1",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEJAdBHH9471LBSJAbTmBj261122.shtml",
+      "title": "[NBA]普理查德弧顶抛传 奎塔顺下空接暴扣",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEQn6ZwNLwmxIhx5Lc4CUR261122.shtml",
+      "title": "[NBA]阿卡夫变向突禁区 骑马射箭抛投打进",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEKlyXQM2N0uBBpkwwHWvq261122.shtml",
+      "title": "[NBA]康利右翼反击回传 豪泽跟进追身三分",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEaq6USnzJkX8Cd6OEakmo261122.shtml",
+      "title": "[NBA]阿卡夫发动反击 中路突破挑篮打进2+1",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/22/VIDEdfvIl5yXPByF4ypinvMu261122.shtml",
+      "title": "[NBA]萨博尼斯持球推进 左侧突破勾手打进",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/22/VIDEQJoUfgSe1QMnYmlJ2jFr261122.shtml",
+      "title": "[NBA]高中队友对决 猛龙客场三分险胜活塞",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/22/VIDEzZOqSnz4sw0sUSUAHkEh261122.shtml",
+      "title": "[NBA]关键三分制胜 湖人主场两分险胜国王",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/22/VIDEecyijPeVwxbR4Ag4YRHm261122.shtml",
+      "title": "[NBA]“瓦格纳弟弟”准绝杀 魔术客场两分险胜网队",
+      "date": "2026-11-22",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/21/VIDE6nc4e1HIUgTETCOFiyYB261121.shtml",
+      "title": "[NBA]哈登状态火热 骑士主场战胜步行者",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/21/VIDEFuALu4pqomGO2ybkLClR261121.shtml",
+      "title": "[NBA]掘金末节爆发战胜火箭",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDE7BLpJ1ORjqSX0Q3beIbw261121.shtml",
+      "title": "[NBA]NBA杯11月21日：火箭VS掘金",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "candidate",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDEgNKaugti1ZhbRRqqrsLy261121.shtml",
+      "title": "[NBA]NBA杯11月21日：火箭VS掘金 集锦",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDES7EWwhVS3oLxg1ox8cKw261121.shtml",
+      "title": "[NBA]NBA杯11月21日：火箭VS掘金 申京集锦",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDEQWDHqo7ZHQ3R5jgV2Ecd261121.shtml",
+      "title": "[NBA]NBA杯11月21日：火箭VS掘金 杜兰特集锦",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDE7YWXEIaUEOMkmlD7Jso0261121.shtml",
+      "title": "[NBA]范弗里特突破妙传 阿门起飞空接暴扣",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDE1D0DJsqVGl6mOf1hk9M0261121.shtml",
+      "title": "[NBA]史密斯突入三秒区 起飞上篮打进2+1",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDEamFbk5M7GaYxH0e1zv1u261121.shtml",
+      "title": "[NBA]杜兰特交叉步突破 欧洲步接双手扣篮",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDEodNsQmEF56RIUkxeYDTn261121.shtml",
+      "title": "[NBA]穆雷中路持球突破 拉杆上篮打进2+1",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDEsl7aieV5cI3yyeUt5ZBA261121.shtml",
+      "title": "[NBA]申京抢下前场篮板 篮下勾手强投得手",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDEEB6YpSEKvEIzSD2qZDiZ261121.shtml",
+      "title": "[NBA]德罗赞持球突禁区 急停跳投出手2+1",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDEGxKe3a5nYjFyjTFhLtyv261121.shtml",
+      "title": "[NBA]穆雷弧顶突破分球 戈登底角飙射三分",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/21/VIDEQ41PpcCodeMGKVSa249t261121.shtml",
+      "title": "[NBA]杜兰特借挡拆突破 低位急停中投命中",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/21/VIDEUy7XleFT6XXcVbtY28bj261121.shtml",
+      "title": "[NBA]利拉德33分创个人赛季新高 开拓者客胜雄鹿",
+      "date": "2026-11-21",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/20/VIDEPAlOxVqFOxJOymHFJo51261120.shtml",
+      "title": "[NBA]巴恩斯霸气隔扣领衔11月20日五佳球",
+      "date": "2026-11-20",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/20/VIDE97HREBzeHnMLlLP1H4bI261120.shtml",
+      "title": "[NBA]唐斯继续两双 尼克斯客场取胜",
+      "date": "2026-11-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/20/VIDEcVuqGxtyKzyp42NNJvht261120.shtml",
+      "title": "[NBA]主场战胜快船 马刺重回西部第一",
+      "date": "2026-11-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/19/VIDEP6wN2ao6WLo77VeqbglY261119.shtml",
+      "title": "[NBA]字母哥遮天大帽领衔11月19日十佳球",
+      "date": "2026-11-19",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/19/VIDE6PjznHH9yWT22e2vSdMY261119.shtml",
+      "title": "[NBA]鹰队客场战胜雷霆",
+      "date": "2026-11-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/19/VIDEFyRJR491yFXcGFZvTEvV261119.shtml",
+      "title": "[NBA]客场保持不败 灰熊战胜骑士",
+      "date": "2026-11-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/19/VIDE1XH7u7fSfijtIFKyoI02261119.shtml",
+      "title": "[NBA]申京伤退 火箭客胜步行者",
+      "date": "2026-11-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/19/VIDEUK1mPVMEIvumokER5CTX261119.shtml",
+      "title": "[NBA]落后17分逆转 76人客场险胜魔术",
+      "date": "2026-11-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/19/VIDE5ovIGnM772EHYqWh6SGk261119.shtml",
+      "title": "[NBA]字母哥遮天大帽领衔11月19日五佳球",
+      "date": "2026-11-19",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/19/VIDEu4BIGA0Ec9O57Ine5HDj261119.shtml",
+      "title": "[NBA]命中率赛季新低 湖人结束九连胜",
+      "date": "2026-11-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/18/VIDEkh12vCwigDqLJtri6qRs261118.shtml",
+      "title": "[NBA]莱尔斯只手遮天领衔11月18日NBA十佳球",
+      "date": "2026-11-18",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/18/VIDEBq7WU3wku8px7a1daHFo261118.shtml",
+      "title": "[NBA]莱尔斯只手遮天领衔11月18日NBA五佳球",
+      "date": "2026-11-18",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/18/VIDEDOXRlZS3uGROrI921SgX261118.shtml",
+      "title": "[NBA]坎宁安27分 活塞终结马刺12连胜",
+      "date": "2026-11-18",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/18/VIDEiCv67ROAOugmsQ813Ov2261118.shtml",
+      "title": "[NBA]格兰姆斯创新高 湖人加时胜黄蜂",
+      "date": "2026-11-18",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/18/VIDEqyphyjWy6Q6p2wINd2LP261118.shtml",
+      "title": "[NBA]森林狼一分险胜 开拓者背靠背连败",
+      "date": "2026-11-18",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/18/VIDEbCWBdIg9IM7NzpSvDCe3261118.shtml",
+      "title": "[NBA]海兰德顶开防守 空位三分手起刀落",
+      "date": "2026-11-18",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/18/VIDEsGytjHooo4QzmFC2liCu261118.shtml",
+      "title": "[NBA]勇士不敌鹈鹕 苦吞三连败",
+      "date": "2026-11-18",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/18/VIDEQAxPPLX04hMCkzZi3PdD261118.shtml",
+      "title": "[NBA]米切尔末节20分 骑士击退公牛",
+      "date": "2026-11-18",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/17/VIDEuo7MOXI2Sm8pxOc5g8Kl261117.shtml",
+      "title": "[NBA]阿德托昆博和文班亚马当选NBA上周最佳",
+      "date": "2026-11-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/17/VIDEpPNRYnhcZPPxVqTbCWIH261117.shtml",
+      "title": "[NBA]八人得分上双 热队战胜火箭",
+      "date": "2026-11-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/17/VIDERHTnEjf6woRoTWxUSik0261117.shtml",
+      "title": "[NBA]伦德伯格隔扣领衔11月17日NBA五佳球",
+      "date": "2026-11-17",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/17/VIDE13p3wKxyxzOnISDVuHOF261117.shtml",
+      "title": "[NBA]不敌魔术 凯尔特人主场输球",
+      "date": "2026-11-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/17/VIDE4veaM0KV4gfLx8eFw96u261117.shtml",
+      "title": "[NBA]两人交出赛季新高 76人客场破“网”",
+      "date": "2026-11-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/17/VIDE1qZhKWACsvYRTauKJTR3261117.shtml",
+      "title": "[NBA]亚历山大37分 雷霆大胜国王止连败",
+      "date": "2026-11-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/17/VIDEwmT5qU1NXKxIh1FipEIB261117.shtml",
+      "title": "[NBA]尼克斯加时险胜猛龙",
+      "date": "2026-11-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/17/VIDEo7GmVQ45bZtUzivZyyC4261117.shtml",
+      "title": "[NBA]东契奇43分 湖人拒绝被翻盘",
+      "date": "2026-11-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/17/VIDE4HBQgueMEpqFfk909zfR261117.shtml",
+      "title": "[NBA]詹姆斯升至历史助攻榜第三 76人主场击退步行者",
+      "date": "2026-11-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/16/VIDE9YBSAOoAClRSbXCugyff261116.shtml",
+      "title": "[NBA]詹姆斯助飞布朗领衔11月16日NBA五佳球",
+      "date": "2026-11-16",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/16/VIDENQAhnKoExZqocDtcfEEp261116.shtml",
+      "title": "[NBA]单节领先33分 凯尔特人创队史纪录",
+      "date": "2026-11-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/16/VIDE4mAjUZ1ubo2SxjH1nFXK261116.shtml",
+      "title": "[NBA]马刺胜爵士收获12连胜",
+      "date": "2026-11-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/16/VIDEjcsdGCNoZ9oBVxIvIuIq261116.shtml",
+      "title": "[NBA]字母哥花式传球领衔11月15日五佳球",
+      "date": "2026-11-16",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/16/VIDEo1dAPCn1QX1Cnz4N5wze261116.shtml",
+      "title": "[NBA]公牛客场终结森林狼五连胜",
+      "date": "2026-11-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/16/VIDEIOLZDDk2fDHAwG7dTlJ6261116.shtml",
+      "title": "[NBA]詹姆斯助攻里程碑 76人力克步行者",
+      "date": "2026-11-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/15/VIDEj8lfhXzFRwFhpk3rTe3R261115.shtml",
+      "title": "[NBA]多名主力缺阵 骑士照样赢球",
+      "date": "2026-11-15",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/15/VIDE3QonGvHn48QqXq5wddnX261115.shtml",
+      "title": "[NBA]坎宁安“被雪藏” 活塞客场惨败",
+      "date": "2026-11-15",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/15/VIDECK78okFFl0957oM5Js27261115.shtml",
+      "title": "[NBA]伊森战斧暴扣领衔11月14日五佳球",
+      "date": "2026-11-15",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/15/VIDEIIcW2C8VO9pBRiGQwvil261115.shtml",
+      "title": "[NBA]有惊无险 开拓者拒绝国王逆转",
+      "date": "2026-11-15",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/15/VIDE6L6lzNUP8UmcYeQlj22W261115.shtml",
+      "title": "[NBA]快船主场一分险胜雷霆",
+      "date": "2026-11-15",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/14/VIDEYU8npAoqL1KLRfpSMsDJ261114.shtml",
+      "title": "[NBA]库里缺阵勇士哑火 马刺迎来11连胜",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEotIP7gqPU4X33bBymCcX261114.shtml",
+      "title": "[NBA]NBA杯11月14日：勇士VS马刺",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "candidate",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEhM0CYfxCp15VOE1KhDzo261114.shtml",
+      "title": "[NBA]NBA杯11月14日：勇士VS马刺 文班亚马集锦",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDE7RbNAB6hWH67wcBkIUSm261114.shtml",
+      "title": "[NBA]NBA杯11月14日：勇士VS马刺 集锦",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDECbAWvGJUTwqwAzOQL22S261114.shtml",
+      "title": "[NBA]NBA杯11月14日：勇士VS马刺 哈珀集锦",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEnDpIHt6oo9hNKzguflrv261114.shtml",
+      "title": "[NBA]NBA杯11月14日：勇士VS马刺 卡斯尔集锦",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEtPLcZ09V1Boc5cb2PiE3261114.shtml",
+      "title": "[NBA]常规赛11月12日：湖人VS雄鹿 比赛回顾",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDE49B3JJk5mGm6ThP970g1261114.shtml",
+      "title": "[NBA]卡斯尔助攻 文班亚马空接打成2+1",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEhxN5OLw5QJOdPZmhjKVi261114.shtml",
+      "title": "[NBA]哈珀妙传 卡斯尔跟进起飞双手暴扣",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEk7UehFAYBwOi7P73AyzW261114.shtml",
+      "title": "[NBA]文班亚马反击妙传 卡斯尔空接背扣得手",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEIJQvLjEoeCODBGsxslds261114.shtml",
+      "title": "[NBA]常规赛11月13日：猛龙VS费城76人 比赛回顾",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEpT5pYAeVDbIXfgCwmEur261114.shtml",
+      "title": "[NBA]面对文班亚马 梅尔顿高难度三分命中",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEX40pbB8SIkAUyAgCUjND261114.shtml",
+      "title": "[NBA]天赋碾压！瓦塞尔高难度折叠上篮得手",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEq2y4Yg0I3sZY8dmzR69Y261114.shtml",
+      "title": "[NBA]常规赛11月13日：黄蜂VS太阳 比赛回顾",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEE3r57Yqdf6fn3l7KkH2j261114.shtml",
+      "title": "[NBA]终于进球！伦德博格突破大抛投得手",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEvu5m1n3K3Q6FyLGNrLJt261114.shtml",
+      "title": "[NBA]卡斯尔妙传 文班亚马空接单臂暴扣",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEy3T6CtL1QHDWA6eGkJUz261114.shtml",
+      "title": "[NBA]文班亚马妙传 卡斯尔三分应声入网",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEQL6BmYGZuGBvURZVi8aj261114.shtml",
+      "title": "[NBA]哈珀妙传 文班亚马空接点篮得手",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEYx0G7raStGDCrGn4w4jk261114.shtml",
+      "title": "[NBA]贝西挡拆造良机 波杰姆斯基干拔三分命中",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEje29nPX1Ewugmvvx4RwO261114.shtml",
+      "title": "[NBA]常规赛11月12日：雷霆VS开拓者 比赛回顾",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEcnONPy7Hng7RYf0giPqN261114.shtml",
+      "title": "[NBA]伦德博格突破妙传 贝西空接暴扣得手",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEI8BoY85n0tx2wKFTPw16261114.shtml",
+      "title": "[NBA]勇士反击 克赖尔追身三分命中",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDE2hpDa21Az0IYY4s8fkhE261114.shtml",
+      "title": "[NBA]卡斯尔妙传 文班亚马空接背扣打成2+1",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEpGmh1Yy3krxblp38NM15261114.shtml",
+      "title": "[NBA]常规赛11月12日：勇士VS火箭 比赛回顾",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/14/VIDEwXar6U7Aa9In9tD3FNOT261114.shtml",
+      "title": "[NBA]文班亚马再送助攻 哈珀轻松上篮得手",
+      "date": "2026-11-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/13/VIDEXkDXflPnoRn9XR7ZTayw261113.shtml",
+      "title": "[NBA]埃奇库姆一条龙暴扣领衔11月13日五佳球",
+      "date": "2026-11-13",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/13/VIDE7a6nJiLUqoTqaCM2GyUl261113.shtml",
+      "title": "[NBA]六人得分上双 76人主场胜猛龙",
+      "date": "2026-11-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/13/VIDElWI0d2R6m7PqvdyVMLnX261113.shtml",
+      "title": "[NBA]坎宁安生涯新高 活塞双加时胜奇才",
+      "date": "2026-11-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDEDMP8MU8CsRk4dgTeCuHc261112.shtml",
+      "title": "[NBA]顶住反扑 掘金客场战胜灰熊",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDEv4Aw0Ix402CbWJJ83aRT261112.shtml",
+      "title": "[NBA]哈登手感火热 骑士击败尼克斯",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDE6dedPv8XzbzRbQkEqLIq261112.shtml",
+      "title": "[NBA]开拓者背靠背两连胜雷霆",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDEWIGQvVvxUBxsUb9qvBvb261112.shtml",
+      "title": "[NBA]内特·阿门特战斧劈扣领衔11月12日NBA十佳球",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDEw6JqkSLUfaBcutqf6flz261112.shtml",
+      "title": "[NBA]客场逆转公牛 马刺迎来十连胜",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDEUTpwv64tgDog2tth0NJb261112.shtml",
+      "title": "[NBA]“马穆”连续两场贡献23分 湖人收获七连胜",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDEiWphePYJw6i7W3AJPZJZ261112.shtml",
+      "title": "[NBA]库里伤退 勇士结束连胜",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDEISlO6UJAskpOLlp8eK5c261112.shtml",
+      "title": "[NBA]结束四连败 魔术客场战胜国王",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDEyVtEkWr9vGJ6IjgSZtZE261112.shtml",
+      "title": "[NBA]太阳三分雨击溃快船",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/12/VIDEUzzYlv9hAiA3xpxIChff261112.shtml",
+      "title": "[NBA]尼克斯送雄鹿7连败",
+      "date": "2026-11-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/11/VIDEwhhJ0cqkIFAWl69csYVD261111.shtml",
+      "title": "[NBA]塔图姆单手暴扣领衔11月11日NBA十佳球",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/11/VIDE45VVpJQOFHceEPbLtFXp261111.shtml",
+      "title": "[NBA]“字母哥”贡献两双 热队客场战胜爵士",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/11/VIDEHcN2vZDeWw9rtQkyLPfW261111.shtml",
+      "title": "[NBA]六人得分上双 开拓者主场击败雷霆",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/11/VIDEIRCCx3EfqWrpyg3OxISt261111.shtml",
+      "title": "[NBA]塔图姆单手暴扣领衔11月11日NBA五佳球",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/11/VIDESX1HMCpOwqVIAHKuoblJ261111.shtml",
+      "title": "[NBA]主角相见 配角抢戏",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEzHNUIl2aYWkRNQCKYSWs261111.shtml",
+      "title": "[NBA]常规赛11月11日：凯尔特人 VS 76人",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "candidate",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDE63Zu55kD9DSoyx64oPwb261111.shtml",
+      "title": "[NBA]常规赛11月11日：凯尔特人 VS 76人 乔治集锦",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEe3a7ZhuDpWLzhremyDDX261111.shtml",
+      "title": "[NBA]常规赛11月11日：凯尔特人 VS 76人 塔图姆集锦",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEZFdGIFWDpwPWD2tMe4wF261111.shtml",
+      "title": "[NBA]常规赛11月11日：凯尔特人 VS 76人 马克西集锦",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDE9zbEXh5mxQ5bHVJxXf7W261111.shtml",
+      "title": "[NBA]常规赛11月11日：凯尔特人 VS 76人 集锦",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDE2UV9dgGRPZekmix0kEP1261111.shtml",
+      "title": "[NBA]常规赛11月10日：骑士VS黄蜂 比赛回顾",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEZIXDhVrOQFPzkKrZcnzd261111.shtml",
+      "title": "[NBA]马克西火力全开 超远三分一箭穿心",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDETG3KeMSXsIKhCz1sO67I261111.shtml",
+      "title": "[NBA]常规赛11月10日：奇才VS活塞 比赛回顾",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEKdgtjjgnUGvkn6jxWNQJ261111.shtml",
+      "title": "[NBA]马克西击地传球 埃奇库姆空中对抗上篮得手",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEBCFNdv3UBOhGEE1jYpNi261111.shtml",
+      "title": "[NBA]塔图姆快速突破 强杀篮下滑翔劈扣",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDESkYNhQ9RithpBRqq0gPl261111.shtml",
+      "title": "[NBA]常规赛11月10日：掘金VS火箭 比赛回顾",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEItXZNGEbut8p6dZ3E7ee261111.shtml",
+      "title": "[NBA]恩比德上篮不中 埃奇库姆反抢腾空暴扣",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEHDPs2VT1ZyVzJU34AfU2261111.shtml",
+      "title": "[NBA]常规赛11月10日：马刺VS太阳 比赛回顾",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEshe427Bi9maI3DNaB1J7261111.shtml",
+      "title": "[NBA]常规赛11月10日：鹈鹕VS勇士 比赛回顾",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEsftTaYTXu3JtZdC449vd261111.shtml",
+      "title": "[NBA]乔治持球推进 追身三分手起刀落",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEi6anIlLpuS3XH6XVgyHE261111.shtml",
+      "title": "[NBA]埃奇库姆断球反击 助马克西飞身上篮",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEvVJfRayJqpgXRqij4Lh5261111.shtml",
+      "title": "[NBA]常规赛11月10日：湖人VS老鹰 比赛回顾",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEk5XRmUge3ptcshiDPaDl261111.shtml",
+      "title": "[NBA]埃奇库姆潇洒转身 滑翔上篮命中",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEnqec4Dm0cHPFSKAV47Hk261111.shtml",
+      "title": "[NBA]布朗一步过人 杀入篮下双手暴扣",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEevZOmz0F46UtrRC4iYiA261111.shtml",
+      "title": "[NBA]塔图姆手感火热 后撤步三分稳稳落袋",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDEMAUfM2N6sjqq4ZOe6j7Q261111.shtml",
+      "title": "[NBA]常规赛11月10日：步行者VS独行侠 比赛回顾",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/11/VIDELvF8o2CTJMH9P7gLaKIU261111.shtml",
+      "title": "[NBA]凯尔特人抢断反击 塔图姆一条龙暴扣终结",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/11/VIDEv57cNqozdLU3Vhv5nChu261111.shtml",
+      "title": "[NBA]库里三节25分 勇士豪取八连胜",
+      "date": "2026-11-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/10/VIDEYvwttEPXo72lesVov2mm261110.shtml",
+      "title": "[NBA]申京隔人暴扣领衔11月10日NBA十佳球",
+      "date": "2026-11-10",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/10/VIDEKFC1XqU9IvFm4OVMSvDN261110.shtml",
+      "title": "[NBA]黄蜂三分准 结束六连败",
+      "date": "2026-11-10",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/10/VIDEO9JeV5q4fwpLyBfFR1PE261110.shtml",
+      "title": "[NBA]东契奇贡献32分 湖人豪取六连胜",
+      "date": "2026-11-10",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/10/VIDEUYKG8IhrUt5AP42Eu4zC261110.shtml",
+      "title": "[NBA]申京隔人暴扣领衔11月10日NBA五佳球",
+      "date": "2026-11-10",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/10/VIDEcaOa0JMarMNImjekaDSx261110.shtml",
+      "title": "[NBA]弗拉格43+10 独行侠取得三连胜",
+      "date": "2026-11-10",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/10/VIDE0HEX2K5tsUQKEp8kEPQi261110.shtml",
+      "title": "[NBA]文班亚马砍下40分 马刺取得九连胜",
+      "date": "2026-11-10",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/09/VIDEmUX4rKb7eqGsuAEZ24pW261109.shtml",
+      "title": "[NBA]詹姆斯拿下本赛季个人新高 76人客场取胜",
+      "date": "2026-11-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/09/VIDEE8XoSGJREJIGhlfy7pP8261109.shtml",
+      "title": "[NBA]里夫斯单核带队 湖人战胜活塞",
+      "date": "2026-11-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/08/VIDEO9qAAhNh48AJI62BEiKm261108.shtml",
+      "title": "[NBA]布伦森、唐斯双星闪耀 尼克斯客场击败骑士",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/08/VIDEt856LFDp5uB8r0o5OohM261108.shtml",
+      "title": "[NBA]杨瀚森迎来NBA生涯首个“两双”",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDENk0oZLB5L0TQDcUSAf3U261108.shtml",
+      "title": "[NBA]杨瀚森独砍12分10板 斩获NBA生涯首个两双",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEyuaxXVQBIAYHfzvzvcD6261108.shtml",
+      "title": "[NBA]常规赛11月8日：尼克斯VS骑士",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "candidate",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEgJhHFn3VKAztvHV8Cy5q261108.shtml",
+      "title": "[NBA]常规赛11月8日：尼克斯VS骑士 集锦",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEQ3wzVO1rB4MSpbDMcysA261108.shtml",
+      "title": "[NBA]常规赛11月8日：尼克斯VS骑士 米切尔集锦",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEbkdhVGs8t89qTPMDaRZj261108.shtml",
+      "title": "[NBA]常规赛11月8日：尼克斯VS骑士 布伦森集锦",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEquNnQ4VgQnQ45Xi7d0ys261108.shtml",
+      "title": "[NBA]哈登顶着防守 突破抛投拿下两分",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEdLR0f4AMm2RmrHVLyKqD261108.shtml",
+      "title": "[NBA]常规赛11月8日：尼克斯VS骑士 唐斯集锦",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEXEKWSfQqvyIr4FTWCi3e261108.shtml",
+      "title": "[NBA]NBA杯11月7日：开拓者VS湖人 比赛回顾",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEcQXQEmpBDiZUqWDeCwvG261108.shtml",
+      "title": "[NBA]米切尔突破妙传 莫布里空接暴扣得手",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEKi4D9h68UYN2dFpu4E98261108.shtml",
+      "title": "[NBA]米切尔率队追分 追身三分命中打停尼克斯",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEBzp8fZXemdU7Gdz2tnR1261108.shtml",
+      "title": "[NBA]NBA杯11月7日：马刺VS国王 比赛回顾",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDE3hM58wlEBmbmuyrPHLFt261108.shtml",
+      "title": "[NBA]顶着防守 布伦森后撤步两分命中",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDE1IbQV9nE3ozYZA4dmoZV261108.shtml",
+      "title": "[NBA]NBA杯11月7日：爵士VS独行侠 比赛回顾",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEWXKRQHbIV377E6a3h3SJ261108.shtml",
+      "title": "[NBA]莫布里欧洲步突入篮下 单臂暴扣得手",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDESAApnyU9s6dDalIcbKZT261108.shtml",
+      "title": "[NBA]一人带起进攻 布伦森无解三分打成3+1",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEtKGYT0COaovoQNXAvTgs261108.shtml",
+      "title": "[NBA]NBA杯11月7日：猛龙VS雄鹿 比赛回顾",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDE245ZwBz3btdGzKjaKGl4261108.shtml",
+      "title": "[NBA]状态回暖！布伦森追身三分再次入网",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEfxRlvcsXOCO6QOBLc7Yt261108.shtml",
+      "title": "[NBA]NBA杯11月7日：森林狼VS鹈鹕 比赛回顾",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDE4JKuJnY2s8PrZPtcSZge261108.shtml",
+      "title": "[NBA]布里奇斯助攻 布伦森三分空心入网",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEqqLgMfAsmoU8HWrTB83r261108.shtml",
+      "title": "[NBA]科勒克反击妙传 布里奇斯快攻暴扣得手",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDECgjpr2MTAut1oxg6sX39261108.shtml",
+      "title": "[NBA]势不可挡！唐斯突入内线单手劈扣打成2+1",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDERhb8YgG1ob0zbeBi0YF6261108.shtml",
+      "title": "[NBA]面对克内克特 米切尔干拔打成3+1",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDE2cxsJRY651MiT3AFnWzR261108.shtml",
+      "title": "[NBA]唐斯展现强硬一面 自投自抢拿下两分",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEv2jYQnwdlMjoROoyGvWA261108.shtml",
+      "title": "[NBA]NBA杯11月7日：雷霆VS灰熊 比赛回顾",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEBnNcn1tlwqkGB0Y65pXR261108.shtml",
+      "title": "[NBA]NBA杯11月7日：76人VS骑士 比赛回顾",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDE0HlPW4qwqnDtI1kg41l5261108.shtml",
+      "title": "[NBA]哈登妙传 沃特森底角三分应声入网",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEPSfgtc2W7C6j7QdjuLOM261108.shtml",
+      "title": "[NBA]面对米切尔 布伦森后撤步两分命中",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/08/VIDEqDrEE7xOxuzzlvqI0ngW261108.shtml",
+      "title": "[NBA]面对哈登 阿努诺比干拔三分应声入网",
+      "date": "2026-11-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/07/VIDE0YXFMUOiaejKo6IbX0Ye261107.shtml",
+      "title": "[NBA]东契奇的表情包 湖人的晴雨表",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDE7R8spPbSDCPR5gzW8p0A261107.shtml",
+      "title": "[NBA]NBA杯11月7日：开拓者VS湖人",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "candidate",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEyLPlcrFcXM6Q4VJBELmB261107.shtml",
+      "title": "[NBA]NBA杯11月7日：开拓者VS湖人 集锦",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEjZjOxp40v2e8NgVT8YN4261107.shtml",
+      "title": "[NBA]NBA杯11月7日：开拓者VS湖人 杨瀚森集锦",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDElzFRygJrWGc3X79bnhCv261107.shtml",
+      "title": "[NBA]NBA杯11月7日：开拓者VS湖人 阿夫迪亚集锦",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEaKpNznJA5Hyd6lvwVPg4261107.shtml",
+      "title": "[NBA]不可阻挡！东契奇干拔三分应声入网",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEZ7foX5ySf2d1T78QhFPg261107.shtml",
+      "title": "[NBA]NBA杯11月7日：开拓者VS湖人 利拉德集锦",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDE75rjDI4hHqYwghqR07AM261107.shtml",
+      "title": "[NBA]NBA杯11月7日：开拓者VS湖人 东契奇集锦",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEiU3Huar2hzuVxra2ozf0261107.shtml",
+      "title": "[NBA]凯斯勒自抛自抢 双手暴扣终结",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEvlFUXHzRPtNS8QIAnruB261107.shtml",
+      "title": "[NBA]常规赛11月5日：骑士VS雷霆 比赛回顾",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEfkIvgXi3rk6pocPF9Ivh261107.shtml",
+      "title": "[NBA]常规赛11月5日：热火VS快船 比赛回顾",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEKpNScii5havK9SmpmAHX261107.shtml",
+      "title": "[NBA]手感火热！东契奇三分命中打停开拓者",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEc3FJBqPZJLQxp007tzS8261107.shtml",
+      "title": "[NBA]常规赛11月5日：独行侠VS马刺 比赛回顾",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEyNVvEgsDz2ssHwNZRgIS261107.shtml",
+      "title": "[NBA]面对卡马拉 东契奇突破干拔打成2+1",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDERDecs3caIKikf801LaBa261107.shtml",
+      "title": "[NBA]东契奇神奇时刻 后场压哨三分引燃全场",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEhTizpYgboRz7lXp3gdXk261107.shtml",
+      "title": "[NBA]常规赛11月6日：热火VS勇士 比赛回顾",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEeLoBMgmBGr5Yh3McOiw4261107.shtml",
+      "title": "[NBA]常规赛11月6日：魔术VS太阳 比赛回顾",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDE9C1HXy1Ds0D9e4TV3zCr261107.shtml",
+      "title": "[NBA]面对塞布尔 利拉德单打撤步三分命中",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDE8Fm9yzuQLm8zwQTRBCe0261107.shtml",
+      "title": "[NBA]东契奇单打卡马拉 后撤步三分命中",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEXz2OQvA2wbBQBT40VqmG261107.shtml",
+      "title": "[NBA]里夫斯连过数人 中距离抛投命中",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDE2BXRjjr4572cwTytkln4261107.shtml",
+      "title": "[NBA]毫不讲理！利拉德超远三分应声入网",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEg8nkWIVyaxIgp31cHLTp261107.shtml",
+      "title": "[NBA]东契奇妙传 蒂耶罗空接送滑翔飞扣",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEPNRFJsVDQt8IFLjbOUbD261107.shtml",
+      "title": "[NBA]常规赛11月5日：湖人VS国王 比赛回顾",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEyFIAaPfPCTMshMSc47Ol261107.shtml",
+      "title": "[NBA]霍勒迪妙传 阿夫迪亚三分应声入网",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEo64RXm3TacUgUhUTPEx1261107.shtml",
+      "title": "[NBA]东契奇蝴蝶穿花 过掉包夹上篮得手",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEiyYGoB6dhEv06xFtQWYw261107.shtml",
+      "title": "[NBA]东契奇妙传 凯斯勒空接打成2+1",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEudOxDaiAQV9UjbG7nYsa261107.shtml",
+      "title": "[NBA]阿夫迪亚妙传 利拉德追身三分打停湖人",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDESr8cNSmiNY1N1AS5gHeC261107.shtml",
+      "title": "[NBA]常规赛11月5日：开拓者VS太阳 比赛回顾",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEk3EoA5yas5QOCbZPOgIr261107.shtml",
+      "title": "[NBA]势不可挡！卡马拉单臂隔扣凯斯勒",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/07/VIDEINQtCTYrzbRy1m4IT8Ph261107.shtml",
+      "title": "[NBA]不惧撕咬 东契奇金鸡独立命中两分",
+      "date": "2026-11-07",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/06/VIDEdvIJEXDg5sJbEDAiF9YY261106.shtml",
+      "title": "[NBA]布克连线莱恩·邓恩空接领衔11月6日NBA五佳球",
+      "date": "2026-11-06",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/06/VIDE8uB19CKNkwiXPBcrrS2z261106.shtml",
+      "title": "[NBA]库里砍出29分 勇士取得六连胜",
+      "date": "2026-11-06",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/05/VIDEH3tQX3KraORGLHYCnTh5261105.shtml",
+      "title": "[NBA]克莱·汤普森准绝杀领衔11月5日NBA五佳球",
+      "date": "2026-11-05",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/05/VIDEI3hCOE7i4wkTKopxrne9261105.shtml",
+      "title": "[NBA]文班亚马生涯之夜 马刺一分险胜独行侠",
+      "date": "2026-11-05",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/03/VIDEHb8FdzZRlOUONpjlwy8a261103.shtml",
+      "title": "[NBA]德罗赞写意助攻领衔11月3日NBA十佳球",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/03/VIDEaqmEO0MZCL5JbBHMYjgS261103.shtml",
+      "title": "[NBA]德罗赞写意助攻领衔11月3日NBA五佳球",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/03/VIDEbEzQc856T9fd6Y6rPipH261103.shtml",
+      "title": "[NBA]东契奇轰出42分 湖人取得两连胜",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEFEoD2Il4oTYBkJk0P1lc261103.shtml",
+      "title": "[NBA]常规赛11月3日：热火VS湖人",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "candidate",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEqmZfFRXWss65IBBiZFfJ261103.shtml",
+      "title": "[NBA]常规赛11月3日：热火VS湖人 集锦",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDE210jM0E2oXuynvJNR6Bb261103.shtml",
+      "title": "[NBA]常规赛11月3日：热火VS湖人 字母哥集锦",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEObC7UWkGjTYEV2XM0XUs261103.shtml",
+      "title": "[NBA]常规赛11月3日：热火VS湖人 东契奇集锦",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEstyUZcTgdq3wMzJUDMJK261103.shtml",
+      "title": "[NBA]阿德巴约推反击 杀入篮下打成2+1",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDE82YxwZA3qw6CExNkvkcr261103.shtml",
+      "title": "[NBA]常规赛11月1日：国王VS灰熊 比赛回顾",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEyOdEa54ntJcFSyOmtEJN261103.shtml",
+      "title": "[NBA]常规赛11月1日：骑士VS雄鹿 比赛回顾",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDELabDU6z3xtRzOwGlbPA7261103.shtml",
+      "title": "[NBA]东契奇火力全开 强投三分打停热火",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDE3ZPFEDvhgwTnYIye4uOb261103.shtml",
+      "title": "[NBA]东契奇强行突破 点飞防守打成2+1",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEptYlNXHPfxm8iJonUgY8261103.shtml",
+      "title": "[NBA]常规赛11月1日：雷霆VS火箭 比赛回顾",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEPSx4w4mgW4htTduc9t21261103.shtml",
+      "title": "[NBA]热火抢断反击 字母哥一条龙上篮得手",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDE2RKidOGhqRGcgDJBZCHV261103.shtml",
+      "title": "[NBA]热火耐心传导球 阿德巴约暴扣终结",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEYyn4URskm6SpMYgak97e261103.shtml",
+      "title": "[NBA]凯斯勒篮下强吃得手 克莱追身三分还以颜色",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEF3bm9XXahIVwTb8NC4Bq261103.shtml",
+      "title": "[NBA]东契奇不看人直塞 凯斯勒吃饼暴扣2+1",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEIn3ZI7uLdBgfXubtjhr3261103.shtml",
+      "title": "[NBA]常规赛10月31日：步行者VS热火 比赛回顾",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/11/03/VIDEa80ZAT6J2KA6pj4SCyLZ261103.shtml",
+      "title": "[NBA]东契奇手感火热 转身三分一箭穿心",
+      "date": "2026-11-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/11/01/VIDEhdEvghj23GNiMOnAetwp261101.shtml",
+      "title": "[NBA]开拓者大胜爵士 杨瀚森得到肯定",
+      "date": "2026-11-01",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/10/31/VIDEGTYddaPWI6CAxIly7CKQ261031.shtml",
+      "title": "[NBA]勇士25分逆转湖人",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDExmShQnrd8HOGeYvSqcB8261031.shtml",
+      "title": "[NBA]NBA杯10月31日：湖人VS勇士 东契奇集锦",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEVNALhmB1pODDMjUCsckN261031.shtml",
+      "title": "[NBA]NBA杯10月31日：湖人VS勇士",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "candidate",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEhUuwMN973w5T1lw4mnoz261031.shtml",
+      "title": "[NBA]NBA杯10月31日：湖人VS勇士 库里集锦",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEdBWcHwUwv2alm08pCxrq261031.shtml",
+      "title": "[NBA]NBA杯10月31日：湖人VS勇士 集锦",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEAg8ZznMUtEd39H2eAr1p261031.shtml",
+      "title": "[NBA]勇士打出进攻高潮 库里中距离再中",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEVdehjE2ODx9DtlWn3S1L261031.shtml",
+      "title": "[NBA]常规赛10月29日：尼克斯VS公牛 比赛回顾",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDENyKI7f1BZCMpEMHABsBA261031.shtml",
+      "title": "[NBA]常规赛10月29日：76人VS步行者 比赛回顾",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDECfrIjCJnAJyLViuZIQOC261031.shtml",
+      "title": "[NBA]常规赛10月29日：勇士VS森林狼 比赛回顾",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEgLJYwwAe30B1AesZdy3G261031.shtml",
+      "title": "[NBA]里夫斯一对一单挑 上下步抛投稳稳打进",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDETXVfmO2jKAoFRx8rttcL261031.shtml",
+      "title": "[NBA]库里吸引包夹分外线 波杰姆斯基空位三分追平比分",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEF8Q9dPShoyzeLSja84Ok261031.shtml",
+      "title": "[NBA]常规赛10月29日：湖人VS快船 比赛回顾",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEZoNFg8hKLqFkcjRbJ7Hh261031.shtml",
+      "title": "[NBA]梅尔顿快攻高抛 伦德博格跟进飞身暴扣",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEFz8cS6xepHes038D1oMq261031.shtml",
+      "title": "[NBA]常规赛10月30日：骑士VS老鹰 比赛回顾",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDE4tkHvEWKG6DhJY7BizRs261031.shtml",
+      "title": "[NBA]库里无球跑位 漂移三分追近比分",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDELPeESJbkFzUrBfpwnYAk261031.shtml",
+      "title": "[NBA]东契奇予取予求 后撤步三分手起刀落",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDExwX8drhKlYw3pbubMRYg261031.shtml",
+      "title": "[NBA]常规赛10月30日：灰熊VS开拓者 比赛回顾",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEqDzMDBQFy2DTjEgE1gpV261031.shtml",
+      "title": "[NBA]东契奇火力全开 后撤步三分一箭穿心",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEOqD8Ndcp7kLIhcGZHIWF261031.shtml",
+      "title": "[NBA]常规赛10月30日：国王VS鹈鹕 比赛回顾",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEIPRRLMU5hNDys4U3b3ZH261031.shtml",
+      "title": "[NBA]东契奇推反击 连线凯斯勒空接暴扣",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEsj22GISOy3zGJM1QrVsG261031.shtml",
+      "title": "[NBA]东契奇强行突破 失衡抛投打进加罚",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/10/31/VIDEhTYrOkYLpi70gkowiHsj261031.shtml",
+      "title": "[NBA]勇士快速反击 库里追身三分稳稳命中",
+      "date": "2026-10-31",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/10/30/VIDEjX6yx2a3iaUPQScPhH4a261030.shtml",
+      "title": "[NBA]阿卡夫战斧劈扣领衔10月30日NBA五佳球",
+      "date": "2026-10-30",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/10/30/VIDEJnwhT7s9zyBhl555BLyn261030.shtml",
+      "title": "[NBA]主场一日双赛 鹰队险胜骑士",
+      "date": "2026-10-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/10/30/VIDE3uRLJEyi2cUAKDldYUS9261030.shtml",
+      "title": "[NBA]小布泽尔三双 灰熊保持全胜",
+      "date": "2026-10-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/10/29/VIDEIGO0tyU3yyivqC5sUa34261029.shtml",
+      "title": "[NBA]38岁库里44分 勇士战胜森林狼",
+      "date": "2026-10-29",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/10/29/VIDEt72cK93lYLwEUVT4efFH261029.shtml",
+      "title": "[NBA]布泽利斯空接暴扣领衔10月29日NBA五佳球",
+      "date": "2026-10-29",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/10/29/VIDErhGJovkGSW08sBimA6CB261029.shtml",
+      "title": "[NBA]41岁詹姆斯两双 76人击败步行者",
+      "date": "2026-10-29",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/10/29/VIDEOj7qPHsOz3W22rTnRffZ261029.shtml",
+      "title": "[NBA]七人得分上双 马刺主场大胜国王",
+      "date": "2026-10-29",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/10/29/VIDEN0papcWMOoHovLYaau7l261029.shtml",
+      "title": "[NBA]唐斯大号两双 尼克斯迎来新赛季首胜",
+      "date": "2026-10-29",
+      "image": "",
+      "kind": "other",
       "duration": 0
     }
   ]
