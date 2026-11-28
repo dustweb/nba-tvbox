@@ -24,7 +24,9 @@ DENIALS={401,403,412,429,451}
 # hls.cntv.cdn20.com was returned verbatim by CCTV's public metadata API
 # for the 2026-11-28 Lakers/Spurs match (data/cctv-metadata-audit.json).
 # This is origin recognition only, not a grant of playback permission.
-CDN_EXACT={'hls.cntv.kcdnvip.com','hls.cntv.cdn20.com'}
+# hls.cntv.lxdns.com was observed in the user's actual-device metadata
+# selection error on 2026-11-28, and is documented in public CCTV HLS metadata examples.
+CDN_EXACT={'hls.cntv.kcdnvip.com','hls.cntv.cdn20.com','hls.cntv.lxdns.com'}
 CDN_SUFFIX=('cctv.com','cctv.cn','cntv.cn','cntv.com')
 MIN_SECONDS=4200
 
@@ -56,12 +58,15 @@ class SafeRedirect(HTTPRedirectHandler):
         if not self.allow(newurl):raise ValueError('redirect_origin_not_approved')
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 
-def read_text(url,allow,limit=8*1024*1024):
+def read_text(url,allow,limit=8*1024*1024,with_final_url=False):
     if not allow(url):raise ValueError('origin_not_approved')
     with build_opener(SafeRedirect(allow)).open(Request(url,headers=HEADERS),timeout=12) as r:
         raw=r.read(limit+1)
+        final=r.geturl()
+    if not allow(final):raise ValueError('redirect_origin_not_approved')
     if len(raw)>limit:raise ValueError('response_too_large')
-    return raw.decode('utf-8-sig','replace')
+    text=raw.decode('utf-8-sig','replace')
+    return (final,text) if with_final_url else text
 
 def status(exc):
     if isinstance(exc,HTTPError):return 'http_'+str(exc.code)
@@ -188,11 +193,16 @@ def manifest(url,expected,fetch=None,include_segments=False):
     """Only clear, finite HLS VOD and an original provider variant; no segments
     are stored or forwarded. Return the actual selected manifest, not guessed URLs.
     """
-    fetch=fetch or (lambda u:read_text(u,media_origin))
+    fetch=fetch or (lambda u:read_text(u,media_origin,with_final_url=True))
     if not media_origin(url):raise ValueError('origin_not_approved')
     current=url
     for depth in range(3):
-        body=fetch(current)
+        response=fetch(current)
+        # Resolve relative media URIs against the final allowed manifest URL after redirects.
+        if isinstance(response,tuple):
+            current,body=response
+            if not media_origin(current):raise manifest_origin_error(current)
+        else:body=response
         lines=[s.strip() for s in body.splitlines() if s.strip()]
         if not lines or lines[0].lstrip('\ufeff')!='#EXTM3U':raise ValueError('not_hls')
         for line in lines:

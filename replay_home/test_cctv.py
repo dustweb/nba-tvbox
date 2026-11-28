@@ -67,4 +67,25 @@ class Tests(unittest.TestCase):
         self.assertEqual(got.exception.code,'manifest_origin_not_approved')
         self.assertNotIn('fixture',c.diagnostic_label(got.exception))
         self.assertNotIn('/secret.ts',str(got.exception.description))
+    def test_device_lxdns_exact_host(self):
+        u='https://hls.cntv.lxdns.com/asp/hls/main/original.m3u8?maxbr=2048'
+        self.assertEqual(c.choose_hls({'hls_url':u}),u)
+        self.assertEqual(c.manifest(u,6179,lambda x:vod())['url'],u)
+        self.assertFalse(c.media_origin('https://unknown.lxdns.com/a.m3u8'))
+        self.assertFalse(c.media_origin('https://hls.cntv.lxdns.com.evil.test/a.m3u8'))
+        self.assertFalse(c.media_origin('http://hls.cntv.lxdns.com/a.m3u8'))
+    def test_relative_segments_follow_actual_manifest_redirect(self):
+        final='https://hls.cntv.lxdns.com/actual/path/manifest.m3u8'
+        result=c.manifest(HLS,6179,lambda u:(final,vod()),include_segments=True)
+        self.assertEqual(result['url'],final)
+        self.assertEqual(result['_segment_urls'][0],'https://hls.cntv.lxdns.com/actual/path/seg0.ts')
+        with self.assertRaises(c.HlsSelectionError):
+            c.manifest(HLS,6179,lambda u:('https://unapproved.test/a.m3u8',vod()))
+    def test_lxdns_real_refusal_not_bypassed(self):
+        u='https://hls.cntv.lxdns.com/original.m3u8'
+        s=c.Spider()
+        with patch.object(s,'items',return_value=[X]),patch.object(c,'resolve',return_value=(u,6179)),patch.object(c,'read_text',side_effect=HTTPError(u,403,'refused',None,None)) as read:
+            self.assertIn('http_403',s.playerContent('',URL,[])['msg'])
+            self.assertEqual(s.playerContent('',URL,[])['url'],'')
+            self.assertEqual(read.call_count,1)
 if __name__=='__main__':unittest.main()
