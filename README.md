@@ -73,3 +73,8 @@ P0专项本地检查支持 `--decode` 三位置真实MPEG-TS分片抽样，见 [
 
 
 央视本地验收修复：区分媒体字段缺失、HTTP 协议、CDN 来源未核验及格式问题，兼容明确的嵌套 HLS 字段和外层空白；错误信息只展示协议、域名和原因，不展示临时地址。单次元数据报告见 data/cctv-metadata-audit.json。
+
+
+### 手机实测 HLS 域名修复
+
+最新聚合配置仍是 v1-all-proxy.json。为避免客户端或第三方代理缓存旧配置，新增独立刷新入口： https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/v1-all-r1-proxy.json 。其中央视模块固定到经实际元数据确认的域名修复提交，其余站源不变。实际媒体可达性仍未确认。

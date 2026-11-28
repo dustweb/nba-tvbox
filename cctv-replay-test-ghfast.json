@@ -2,9 +2,9 @@
   "sites": [
     {
       "key": "cctv_replay_home",
-      "name": "NBA｜央视长时比赛（本地测试）",
+      "name": "NBA｜央视长时比赛（域名修复）",
       "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/replay_home/cctv.py",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/7c92c63d3da43ec8ae532007dcf27684c05cd420/replay_home/cctv.py",
       "ext": "{\"index_url\":\"https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\"}",
       "searchable": 1,
       "quickSearch": 1,
