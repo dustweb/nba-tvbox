@@ -1,5 +1,44 @@
 {
-  "status": "awaiting_decode",
-  "verified": 0,
-  "recent": 0
+  "checked_at": "2026-11-28T07:57:32+00:00",
+  "status": "ok",
+  "collections": "ok",
+  "samples": [
+    {
+      "bvid": "BV1xyGc6LEkJ",
+      "date": "2026-07-31",
+      "status": "decode_ok",
+      "frames": 12
+    },
+    {
+      "bvid": "BV1joWv6sE5h",
+      "date": "2026-11-13",
+      "status": "decode_ok",
+      "frames": 12
+    },
+    {
+      "bvid": "BV1XppK6cEX5",
+      "status": "decode_failed"
+    },
+    {
+      "bvid": "BV1r8HZ6WErE",
+      "status": "decode_failed"
+    },
+    {
+      "bvid": "BV1iTHz64ExW",
+      "date": "2026-10-04",
+      "status": "decode_ok",
+      "frames": 12
+    },
+    {
+      "bvid": "BV11EYN63Edg",
+      "date": "2026-10-01",
+      "status": "decode_ok",
+      "frames": 12
+    }
+  ],
+  "verified": 4,
+  "recent": 1,
+  "candidate_count": 60,
+  "long_replay_candidates": 0,
+  "note": "Only original public upload IDs and metadata saved. Decoding sample frames does not verify whole-game playback."
 }

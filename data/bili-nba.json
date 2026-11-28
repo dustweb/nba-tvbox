@@ -1,5 +1,66 @@
 {
-  "updated_at": null,
-  "owner_mid": null,
-  "items": []
+  "updated_at": "2026-11-28T07:57:32+00:00",
+  "owner_mid": 1744580599,
+  "items": [
+    {
+      "id": "BV1joWv6sE5h",
+      "bvid": "BV1joWv6sE5h",
+      "cid": 26034773976,
+      "owner_mid": 1744580599,
+      "title": "38岁生日快乐🎂重温威少职业生涯那些炸裂的瞬间",
+      "date": "2026-11-13",
+      "pubdate": 1794571200,
+      "duration": 144,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1joWv6sE5h/",
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    {
+      "id": "BV1iTHz64ExW",
+      "bvid": "BV1iTHz64ExW",
+      "cid": 42443279331,
+      "owner_mid": 1744580599,
+      "title": "只是略懂隔扣？盘点爱德华兹炸裂隔扣名场面！",
+      "date": "2026-10-04",
+      "pubdate": 1791108000,
+      "duration": 300,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1iTHz64ExW/",
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    {
+      "id": "BV11EYN63Edg",
+      "bvid": "BV11EYN63Edg",
+      "cid": 42356573344,
+      "owner_mid": 1744580599,
+      "title": "普拉姆利，只是略懂背扣",
+      "date": "2026-10-01",
+      "pubdate": 1790856000,
+      "duration": 115,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV11EYN63Edg/",
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    {
+      "id": "BV1xyGc6LEkJ",
+      "bvid": "BV1xyGc6LEkJ",
+      "cid": 40460553198,
+      "owner_mid": 1744580599,
+      "title": "极致腰腹大比拼！NBA赛场精彩拉杆合集",
+      "date": "2026-07-31",
+      "pubdate": 1785495600,
+      "duration": 599,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1xyGc6LEkJ/",
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    }
+  ]
 }
