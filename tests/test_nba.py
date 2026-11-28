@@ -121,13 +121,10 @@ class Tests(unittest.TestCase):
         groups=nba.native_groups(data)
         self.assertEqual([g['key'] for g in groups],['hls','chapters4'])
         playlist=nba.native_playlist(URL,groups)
-        self.assertEqual(len(playlist['vod_play_from'].split('$
-)),2)
-        episodes=playlist['vod_play_url'].split('$
-)[1].split('#')
+        self.assertEqual(len(playlist['vod_play_from'].split('$$$')),2)
+        episodes=playlist['vod_play_url'].split('$$$')[1].split('#')
         self.assertEqual(len(episodes),2)
-        ident=episodes[1].split('
-)[1]
+        ident=episodes[1].split('$')[1]
         self.assertEqual(nba.native_play_id(ident),(URL,'chapters4',1))
         s=nba.Spider();s.init('{"mode":"direct"}')
         with patch.object(nba,'info',return_value=data):
@@ -144,8 +141,7 @@ class Tests(unittest.TestCase):
             detail=s.detailContent([URL])['list'][0]
             self.assertEqual(detail['vod_play_from'],'央视MP4 chapters')
             self.assertNotIn('action',detail)
-            self.assertEqual(s.playerContent('',detail['vod_play_url'].split('
-)[1],[])['url'],'https://example.org/movie.mp4')
+            self.assertEqual(s.playerContent('',detail['vod_play_url'].split('$')[1],[])['url'],'https://example.org/movie.mp4')
     def test_native_does_not_open_web_on_error(self):
         s=nba.Spider();s.init('{"mode":"direct"}')
         with patch.object(s,'items',return_value=[{'url':URL,'title':'[NBA]比赛','date':'2026-11-25','kind':'candidate'}]),patch.object(nba,'info',return_value={'status':'001','hls_url':'https://example.org/watch.html'}):
