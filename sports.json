@@ -1,0 +1,30 @@
+{
+  "sites": [
+    {
+      "key": "nba_cctv",
+      "name": "NBA｜央视体育专用",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/nba.py",
+      "ext": "{\"index_url\": \"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\"}",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.78
+      },
+      "timeout": 40
+    },
+    {
+      "key": "py_cctv",
+      "name": "央视通用搜索｜第三方原版",
+      "type": 3,
+      "api": "py_cctv",
+      "ext": "https://raw.githubusercontent.com/kjxhb/tvbox/main/libs/cctv.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "notice": "NBA V0.2｜录像与集锦｜兼容Python模块；清单探测不代表实际播放。"
+}

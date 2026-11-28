@@ -26,7 +26,7 @@ class Tests(unittest.TestCase):
         with patch.object(nba,'fetch',side_effect=['var guid="'+'a'*32+'"','{"status":"403","hls_url":"https://example.org/master.m3u8"}']):
             with self.assertRaises(ValueError): nba.info(URL)
     def test_spider(self):
-        s=nba.Spider(); s.init(''); self.assertEqual(len(s.homeContent(False)['class']),6)
+        s=nba.Spider(); s.init(''); self.assertEqual(len(s.homeContent(False)['class']),7); s.index_url=''
         with patch.object(nba,'fetch',return_value=FIXTURE):
             self.assertEqual(s.searchContent('独行侠',False)['total'],1)
             self.assertEqual(s.categoryContent('candidate','1',False,{})['total'],1)
@@ -40,4 +40,29 @@ class Tests(unittest.TestCase):
     def test_duration(self):
         self.assertEqual(nba.duration_seconds('01:30:00'),5400)
         self.assertEqual(nba.duration_seconds('bad'),0)
+    def test_nested_duration(self):
+        self.assertEqual(nba.metadata_duration({'video': {'totalLength': '5420.5'}}),5420)
+        self.assertEqual(nba.metadata_duration({'data':{'video':{'duration':'01:10:00'}}}),4200)
+        self.assertEqual(nba.metadata_duration({'duration':-2}),0)
+    def test_long_candidate(self):
+        self.assertEqual(nba.category('NBA杯11月25日：独行侠VS掘金',7200),'long')
+        self.assertEqual(nba.category('NBA杯全场集锦：独行侠VS掘金',7200),'highlight')
+    def test_hls_manifest(self):
+        master='#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1000\nchild.m3u8\n'
+        vod='#EXTM3U\n#EXTINF:10.5,\na.ts\n#EXTINF:5.5,\nb.ts\n#EXT-X-ENDLIST\n'
+        with patch.object(nba,'fetch',side_effect=[master,vod]) as mock:
+            self.assertEqual(nba.check_manifest('https://example.org/master.m3u8')['duration'],16)
+            self.assertEqual(mock.call_args.args[0],'https://example.org/child.m3u8')
+        with patch.object(nba,'fetch',return_value=vod.replace('#EXT-X-ENDLIST','')):
+            self.assertEqual(nba.check_manifest('https://example.org/live.m3u8')['duration'],0)
+        with patch.object(nba,'fetch',return_value='<html>blocked</html>'):
+            with self.assertRaises(ValueError): nba.check_manifest('https://example.org/bad.m3u8')
+    def test_title_image(self):
+        html='<a href="'+URL+'" title="[NBA]常规赛：湖人VS勇士"><img data-original="https://example.org/a.jpg">看视频</a>'
+        self.assertEqual(nba.parse_catalog(html)[0]['image'],'https://example.org/a.jpg')
+    def test_probe_rotation(self):
+        from scripts.update import choose_probes
+        items=[{'kind':'candidate','date':'2026-11-28','checked_at':'2026-11-28T12:00:00'},{'kind':'candidate','date':'2026-11-27'},{'kind':'highlight','date':'2026-11-28'}]
+        selected=choose_probes(items,2)
+        self.assertEqual(selected[0]['date'],'2026-11-27'); self.assertEqual(selected[1]['kind'],'highlight')
 if __name__=='__main__': unittest.main()

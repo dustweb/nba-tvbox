@@ -10,6 +10,9 @@ on:
       - 'spider/**'
       - 'scripts/**'
       - 'tests/**'
+      - 'server.py'
+      - 'Dockerfile'
+      - 'compose.yaml'
 permissions:
   contents: write
 concurrency:
@@ -34,7 +37,7 @@ jobs:
           python scripts/configure.py "$REPO" "$BRANCH"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/index.json tvbox.json tvbox-legacy.json
+          git add data/index.json data/health.json tvbox.json tvbox-legacy.json sports.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public NBA video catalogue'
             git push

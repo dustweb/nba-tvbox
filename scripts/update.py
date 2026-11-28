@@ -1,41 +1,81 @@
 #!/usr/bin/env python3
-"""Refresh public metadata only; never store signed or temporary media URLs."""
+"""Refresh official metadata and sample HLS manifests; never store media URLs."""
 import argparse, json, sys, time
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from spider import nba
 
+def write_json(path, value):
+    tmp = path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    tmp.replace(path)
+
+def choose_probes(items, limit):
+    # Check all untested match candidates first; rotate failed/old probes so they cannot starve newer clips.
+    groups = [
+        [x for x in items if x.get('kind') in ('candidate','long','replay')],
+        [x for x in items if x.get('kind') in ('highlight','top')],
+    ]
+    ordered = []
+    for group in groups:
+        group.sort(key=lambda x: x.get('date',''), reverse=True)
+        group.sort(key=lambda x: x.get('checked_at') or '')
+        ordered.append(group)
+    matches, clips = ordered
+    clip_quota = min(len(clips), max(1, limit//4)) if limit > 1 else 0
+    picked = matches[:max(0,limit-clip_quota)] + clips[:clip_quota]
+    rest = matches[max(0,limit-clip_quota):] + clips[clip_quota:]
+    return (picked + rest)[:limit]
 
 def main():
-    p = argparse.ArgumentParser(); p.add_argument('--probe', type=int, default=8); args = p.parse_args()
-    target = ROOT/'data/index.json'
-    old = json.loads(target.read_text(encoding='utf-8')) if target.exists() else {'items': []}
-    live = nba.parse_catalog(nba.fetch(nba.CATALOG))
-    if not live:
-        raise RuntimeError('NBA catalogue returned no items; preserving previous index')
-    merged = {x['url']:x for x in old['items'] if nba.official_page(x.get('url',''))}
+    p=argparse.ArgumentParser()
+    p.add_argument('--probe', type=int, default=12)
+    args=p.parse_args()
+    target=ROOT/'data/index.json'
+    old=json.loads(target.read_text(encoding='utf-8')) if target.exists() else {'items':[]}
+    live=nba.parse_catalog(nba.fetch(nba.CATALOG))
+    if not live: raise RuntimeError('NBA catalogue returned no items; preserving previous index')
+    merged={x['url']:x for x in old['items'] if nba.official_page(x.get('url',''))}
     for x in live:
-        previous = merged.get(x['url'], {})
-        x['duration'] = previous.get('duration', 0)
-        x['kind'] = nba.category(x['title'], x['duration'])
-        merged[x['url']] = x
-    attempts = 0
-    for x in merged.values():
-        if x['kind'] != 'candidate' or x['duration'] or attempts >= args.probe: continue
-        attempts += 1
-        try:
-            data = nba.info(x['url']); nba.hls(data)
-            x['duration'] = nba.duration_seconds(data.get('totalLength') or data.get('duration'))
-            x['kind'] = nba.category(x['title'], x['duration'])
-        except Exception as exc: print('Probe failed:', x['url'], str(exc), file=sys.stderr)
-        time.sleep(0.6)
-    now = datetime.now(timezone(timedelta(hours=8)))
-    cutoff = (now - timedelta(days=30)).date().isoformat()
-    items = sorted([x for x in merged.values() if x.get('date','') >= cutoff], key=lambda x:x['date'], reverse=True)
+        previous=merged.get(x['url'],{})
+        for key in ('duration','probe_status','checked_at','duration_source','failures','last_error'):
+            if key in previous: x[key]=previous[key]
+        if not x.get('image'): x['image']=previous.get('image','')
+        x['kind']=nba.category(x['title'],x.get('duration',0))
+        merged[x['url']]=x
+    now=datetime.now(timezone(timedelta(hours=8)))
+    stamp=now.isoformat(timespec='seconds')
+    cutoff=(now-timedelta(days=30)).date().isoformat()
+    items=sorted([x for x in merged.values() if x.get('date','')>=cutoff],key=lambda x:x['date'],reverse=True)
     if not items: raise RuntimeError('No recent entries; preserving previous index')
-    result = {'source': nba.CATALOG, 'updated_at': now.isoformat(timespec='seconds'), 'items':items}
-    temp = target.with_suffix('.tmp'); temp.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n',encoding='utf-8'); temp.replace(target)
-    print('Indexed %d official pages; %d duration probes' % (len(items), attempts))
-if __name__ == '__main__': main()
+    attempts=0
+    for x in choose_probes(items,max(0,min(args.probe,20))):
+        attempts+=1; x['checked_at']=stamp
+        try:
+            data=nba.info(x['url'])
+            url=nba.hls(data)
+            duration=nba.metadata_duration(data)
+            if duration:
+                x['duration']=duration; x['duration_source']='official_metadata'
+            if data.get('image') and not x.get('image'): x['image']=data['image']
+            x['probe_status']='url_ok'
+            # HLS checks are independent from the metadata-duration field.
+            probe=nba.check_manifest(url)
+            if not duration and probe['duration']:
+                x['duration']=probe['duration']; x['duration_source']='hls_vod_playlist'
+            x['probe_status']='manifest_ok'; x['failures']=0; x.pop('last_error',None)
+        except Exception as exc:
+            x['probe_status']='manifest_unavailable' if x.get('probe_status')=='url_ok' else 'unavailable'
+            x['failures']=int(x.get('failures',0))+1
+            x['last_error']=nba.failure_code(exc)
+            print('Probe failed:',x['url'],x['last_error'],file=sys.stderr)
+        x['kind']=nba.category(x['title'],x.get('duration',0))
+        time.sleep(0.6)
+    result={'source':nba.CATALOG,'updated_at':stamp,'items':items}
+    health={'updated_at':stamp,'catalogue':'ok','total':len(items),'categories':dict(Counter(x['kind'] for x in items)),'probe_status':dict(Counter(x.get('probe_status','untested') for x in items)),'attempts_this_run':attempts,'known_duration':sum(bool(x.get('duration')) for x in items),'note':'Manifest availability is not device playback confirmation.'}
+    write_json(target,result); write_json(ROOT/'data/health.json',health)
+    print(json.dumps(health,ensure_ascii=False))
+if __name__=='__main__': main()

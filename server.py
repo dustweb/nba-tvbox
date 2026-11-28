@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""LAN-only TVBox type-1 JSON API. Redirects to public official media; no proxy."""
+import hashlib, json, os, re, time
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+from spider import nba
+
+ROOT=Path(__file__).resolve().parent
+INDEX=ROOT/'data/index.json'
+HEALTH=ROOT/'data/health.json'
+CLASSES={str(i+1): (key,name) for i,(key,name) in enumerate(nba.CLASSES)}
+
+def item_id(item):
+    return hashlib.sha256(item['url'].encode()).hexdigest()[:24]
+
+def items():
+    try:
+        data=json.loads(INDEX.read_text(encoding='utf-8'))
+        return [x for x in data.get('items',[]) if isinstance(x,dict) and nba.official_page(x.get('url','')) and isinstance(x.get('title'),str)]
+    except (OSError,ValueError):
+        return []
+
+def valid_base(host):
+    override=os.getenv('NBA_BASE_URL','').rstrip('/')
+    if override:
+        u=urlsplit(override)
+        if u.scheme not in ('http','https') or not u.hostname or u.path or u.query or u.fragment or u.username or u.password:
+            raise ValueError('Invalid NBA_BASE_URL')
+        return override
+    if not re.fullmatch(r'[A-Za-z0-9.-]+(?::[0-9]{1,5})?',host):
+        raise ValueError('Invalid Host')
+    return 'http://'+host
+
+def vod_card(item,base,detail=False):
+    card=nba.card(item)
+    card['vod_id']=item_id(item)
+    card['type_id']=next((int(i) for i,(key,_) in CLASSES.items() if key==item.get('kind')),1)
+    if detail:
+        card.update({'vod_play_from':'央视公开HLS','vod_play_url':'播放$'+base+'/play/'+item_id(item)+'.m3u8',
+                     'vod_content':'央视官方公开视频。清单及播放权限以官方实际返回为准。'})
+    return card
+
+def catalogue(query,base,records):
+    def q(key,default=''): return query.get(key,[default])[0]
+    ids=set(q('ids').split(',')) if q('ids') else set()
+    if ids:
+        return {'list':[vod_card(x,base,True) for x in records if item_id(x) in ids]}
+    kind=CLASSES.get(q('t'),('all',''))[0]
+    terms=q('wd').lower().split()
+    filtered=[x for x in records if (kind=='all' or kind==x.get('kind')) and all(t in (x['title']+' '+x.get('date','')).lower() for t in terms)]
+    try: pg=max(1,min(10000,int(q('pg','1'))))
+    except ValueError: pg=1
+    count=len(filtered)
+    result={'code':1,'msg':'ok','list':[vod_card(x,base) for x in filtered[(pg-1)*nba.PAGE:pg*nba.PAGE]],'page':pg,'pagecount':max(1,(count+nba.PAGE-1)//nba.PAGE),'limit':nba.PAGE,'total':count}
+    if not q('ac') or q('ac')=='list':
+        result['class']=[{'type_id':int(i),'type_name':name} for i,(_,name) in CLASSES.items()]
+    return result
+
+class Handler(BaseHTTPRequestHandler):
+    def send_json(self,obj,status=200):
+        body=json.dumps(obj,ensure_ascii=False).encode('utf-8')
+        self.send_response(status); self.send_header('Content-Type','application/json; charset=utf-8')
+        self.send_header('Cache-Control','no-store'); self.send_header('Content-Length',str(len(body)))
+        self.end_headers(); self.wfile.write(body)
+    def do_GET(self):
+        p=urlsplit(self.path)
+        try: base=valid_base(self.headers.get('Host',''))
+        except ValueError: return self.send_json({'error':'invalid_base'},400)
+        if p.path=='/tvbox.json':
+            return self.send_json({'sites':[{'key':'nba_lan','name':'NBA央视｜局域网','type':1,'api':base+'/api.php/provide/vod/','searchable':1,'quickSearch':1,'filterable':0,'style':{'type':'rect','ratio':1.78}}]})
+        if p.path in ('/api.php/provide/vod','/api.php/provide/vod/'):
+            return self.send_json(catalogue(parse_qs(p.query),base,items()))
+        if p.path=='/health':
+            try: health=json.loads(HEALTH.read_text(encoding='utf-8'))
+            except (OSError,ValueError): health={'catalogue':'unknown'}
+            return self.send_json({'service':'ok','index_items':len(items()),'upstream':health})
+        m=re.fullmatch(r'/play/([a-f0-9]{24})\.m3u8',p.path)
+        if m:
+            record=next((x for x in items() if item_id(x)==m.group(1)),None)
+            if not record: return self.send_json({'error':'unknown_id'},404)
+            try:
+                url=nba.hls(nba.info(record['url']))
+                # Only redirect to the official API's unmodified URL; never act as an open proxy.
+                if any(c in url for c in '\r\n'): raise ValueError('invalid media URL')
+                self.send_response(302); self.send_header('Location',url); self.send_header('Cache-Control','no-store'); self.end_headers()
+            except Exception as exc:
+                self.send_json({'error':nba.failure_code(exc)},502)
+            return
+        return self.send_json({'error':'not_found'},404)
+
+if __name__=='__main__':
+    port=int(os.getenv('PORT','8765'))
+    ThreadingHTTPServer(('0.0.0.0',port),Handler).serve_forever()
