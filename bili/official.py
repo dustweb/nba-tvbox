@@ -13,6 +13,7 @@ except ImportError:
 
 SAMPLE='BV1xyGc6LEkJ'
 OFFICIAL_MID=1744580599
+MAX_PARTS=6
 API='https://api.bilibili.com'
 DEFAULT_INDEX='https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/bili-nba.json'
 AGENT='NBA-TVBox/1.0 public NBA viewer'
@@ -80,6 +81,28 @@ def classify(title,duration):
     if n<=1800 and re.search(r'集锦|回顾|高光|精彩|名场面|盘点|合集|瞬间|扣篮|隔扣|三分|NBA|比赛',title,re.I):return 'highlight'
     return 'other'
 
+def normalized_parts(pages,cid,duration):
+    """Only bounded, ordered ordinary pages. Do not assemble separate media files."""
+    if pages is None:return [{'page':1,'cid':cid,'duration':duration}]
+    if not isinstance(pages,list) or not 1<=len(pages)<=MAX_PARTS:return None
+    out=[];seen=set()
+    for i,p in enumerate(pages,1):
+        if not isinstance(p,dict) or restricted(p):return None
+        c=p.get('cid');d=p.get('duration',duration if len(pages)==1 else None)
+        if type(c) is not int or c<=0 or c in seen or type(d) is not int or not 5<=d<=14400:return None
+        if p.get('page',i)!=i:return None
+        seen.add(c);out.append({'page':i,'cid':c,'duration':d})
+    if out[0]['cid']!=cid or abs(sum(x['duration'] for x in out)-duration)>max(5,int(duration*.05)):return None
+    return out
+
+def parts_for(item):
+    if 'parts' not in item:
+        return normalized_parts(None,item.get('cid'),item.get('duration')) or []
+    return normalized_parts(item['parts'],item.get('cid'),item.get('duration')) or []
+
+def part_signature(item):
+    return [(p['page'],p['cid'],p['duration']) for p in parts_for(item)]
+
 def record(bvid,v,owner_mid=None):
     if not valid_bv(bvid) or not isinstance(v,dict):return None
     if v.get('bvid') not in (None,bvid):return None
@@ -88,16 +111,15 @@ def record(bvid,v,owner_mid=None):
     if owner_mid is not None and mid!=owner_mid:return None
     rights=v.get('rights')
     if not isinstance(rights,dict) or restricted(v) or restricted(rights) or rights.get('no_reprint') or v.get('redirect_url'):return None
-    # This first adapter admits one complete ordinary upload, not partial previews or multi-P content.
     pages=v.get('pages')
-    if isinstance(pages,list) and len(pages)!=1:return None
     cid=v.get('cid');title=v.get('title');duration=v.get('duration');pubdate=v.get('pubdate')
     if not isinstance(cid,int) or cid<=0 or not isinstance(duration,int) or not 5<=duration<=14400 or not isinstance(title,str) or not title or not isinstance(pubdate,int):return None
     try:d=datetime.fromtimestamp(pubdate,timezone.utc).date().isoformat()
     except (ValueError,OverflowError,OSError):return None
-    if isinstance(pages,list) and pages[0].get('cid')!=cid:return None
+    parts=normalized_parts(pages,cid,duration)
+    if not parts:return None
     kind=classify(title,duration)
-    return {'id':bvid,'bvid':bvid,'cid':cid,'owner_mid':mid,'title':title[:200],'date':d,'pubdate':pubdate,'duration':duration,'kind':kind,'source':page_url(bvid)}
+    return {'id':bvid,'bvid':bvid,'cid':cid,'owner_mid':mid,'title':title[:200],'date':d,'pubdate':pubdate,'duration':duration,'kind':kind,'source':page_url(bvid),'parts':parts}
 
 def original_media(bvid,item):
     data=request('/x/player/playurl',{'bvid':bvid,'cid':item['cid'],'qn':16,'fnval':1,'fnver':0,'fourk':0},page_url(bvid))
@@ -175,6 +197,10 @@ def verified(x,now=None):
     if not isinstance(x.get('pubdate'),int):return False
     if not isinstance(x.get('title'),str) or not isinstance(x.get('owner_mid'),int) or x['owner_mid']<=0 or not isinstance(x.get('cid'),int) or x['cid']<=0:return False
     if not isinstance(x.get('duration'),int) or not 5<=x['duration']<=14400 or x.get('kind') not in ('highlight','replay','other','game','top','fragment'):return False
+    parts=parts_for(x)
+    if not parts:return False
+    if 'parts' in x:
+        if any(type(p.get('frames')) is not int or p['frames']<1 for p in x['parts']):return False
     try:
         stamp=datetime.fromisoformat(x['checked_at'].replace('Z','+00:00'))
         d=datetime.fromisoformat(x['date']).date()
@@ -191,6 +217,62 @@ def selected(x,tid):
     kind=classify(x.get('title'),x.get('duration'))
     return kind==tid
 
+TEAM_CODES='ATL BOS BKN CHA CHI CLE DAL DEN DET GSW HOU IND LAC LAL MEM MIA MIL MIN NOP NYK OKC ORL PHI PHX POR SAC SAS TOR UTA WAS'.split()
+TEAM_EXTRA={'DAL':['小牛','mavericks','mavs'],'GSW':['warriors','金州'],'LAL':['lakers'],'LAC':['clippers'],'HOU':['rockets','休斯顿'],'BOS':['celtics','绿军'],'SAS':['spurs'],'OKC':['thunder'],'NYK':['knicks'],'PHI':['sixers','76ers'],'CLE':['cavaliers','cavs']}
+TEAM_EN='hawks celtics nets hornets bulls cavaliers mavericks nuggets pistons warriors rockets pacers clippers lakers grizzlies heat bucks timberwolves pelicans knicks thunder magic 76ers suns blazers kings spurs raptors jazz wizards'.split()
+TEAM_ROWS=list(zip(TEAM_CODES,TEAMS,TEAM_EN))
+
+def team_matches(title,code):
+    name=next(((n,e) for c,n,e in TEAM_ROWS if c==code),None)
+    if not name:return False
+    t=str(title).lower()
+    for alias in [name[0],name[1],code,*TEAM_EXTRA.get(code,[])]:
+        a=alias.lower()
+        if re.search(r'(?<![a-z0-9])'+re.escape(a)+r'(?![a-z0-9])',t) if a.isascii() else a in t:return True
+    return False
+
+def filter_rows():
+    y=datetime.now(timezone.utc).year
+    return [
+      {'key':'team','name':'球队（标题匹配）','value':[{'n':'全部','v':''}]+[{'n':n,'v':c} for c,n,e in TEAM_ROWS]},
+      {'key':'days','name':'投稿时间','value':[{'n':'全部','v':''}]+[{'n':'近%d天'%d,'v':str(d)} for d in (7,30,90,365)]},
+      {'key':'year','name':'投稿年份','value':[{'n':'全部','v':''}]+[{'n':str(a),'v':str(a)} for a in range(y,max(1999,y-4),-1)]},
+      {'key':'season','name':'标题明确赛季','value':[{'n':'全部','v':''}]+[{'n':str(a)+'-'+str(a+1)[-2:],'v':str(a)+'-'+str(a+1)} for a in range(y,y-11,-1)]}
+    ]
+
+def filter_match(item,extend=None):
+    opts=extend if isinstance(extend,dict) else {}
+    team=opts.get('team','')
+    if team and not team_matches(item.get('title',''),team):return False
+    try:d=datetime.fromisoformat(item.get('date','')).date()
+    except (TypeError,ValueError):return False
+    days=opts.get('days','')
+    if days in ('7','30','90','365') and not timedelta(0)<=datetime.now(timezone.utc).date()-d<timedelta(days=int(days)):return False
+    year=opts.get('year','')
+    if year and str(d.year)!=str(year):return False
+    season=opts.get('season','')
+    if season:
+        m=re.fullmatch(r'(20\d{2})-(20\d{2})',str(season))
+        if not m or int(m[2])!=int(m[1])+1:return False
+        # Never infer a game season from an upload date.
+        if not re.search(r'(?<!\d)'+m[1]+r'\s*[-–—/／]\s*(?:'+m[2]+'|'+m[2][-2:]+r')(?!\d)',item.get('title','')):return False
+    return True
+
+def episode_id(bvid,page=1):
+    if not valid_bv(bvid) or type(page) is not int or not 1<=page<=MAX_PARTS:raise ValueError('invalid_episode')
+    return bvid if page==1 else bvid+'|p|'+str(page)
+
+def parse_episode(value):
+    if valid_bv(value):return value,1
+    if not isinstance(value,str):raise ValueError('invalid_episode')
+    bits=value.split('|')
+    if len(bits)!=3 or bits[1]!='p' or not valid_bv(bits[0]) or not re.fullmatch(r'[1-6]',bits[2]):raise ValueError('invalid_episode')
+    return bits[0],int(bits[2])
+
+def episode_playlist(item):
+    parts=parts_for(item)
+    return '#'.join(('播放' if len(parts)==1 else '第%d/%d集'%(p['page'],len(parts)))+'$'+episode_id(item['bvid'],p['page']) for p in parts)
+
 def card(x,spoiler=True):
     title=x['title']
     if spoiler:
@@ -203,7 +285,8 @@ def card(x,spoiler=True):
             players=[p for p in ('扣篮','隔扣','拉杆','三分','助攻','封盖','训练','采访') if p in title]
         title=(' / '.join(teams or players[:2]) if teams or players else 'NBA')+'｜'+label
     n=x['duration']
-    return {'vod_id':x['bvid'],'vod_name':title,'vod_pic':'','vod_remarks':x['date']+'｜%d:%02d'%(n//60,n%60)+'｜B站官方'}
+    p=len(parts_for(x))
+    return {'vod_id':x['bvid'],'vod_name':title,'vod_pic':'','vod_remarks':x['date']+'｜%d:%02d'%(n//60,n%60)+('｜%d集'%p if p>1 else '')+'｜B站官方'}
 
 def paged(items,pg,spoiler=True):
     try:p=max(1,int(pg or 1))
@@ -233,9 +316,12 @@ class Spider(BaseSpider):
             except Exception:pass
             self._ts=time.monotonic()
         return sorted([x for x in self._items if verified(x)],key=lambda x:x['pubdate'],reverse=True)
-    def homeContent(self,filter):return {'class':[{'type_id':k,'type_name':v} for k,v in CLASSES]}
+    def homeContent(self,filter):
+        result={'class':[{'type_id':k,'type_name':v} for k,v in CLASSES]}
+        if filter:result['filters']={k:filter_rows() for k,v in CLASSES}
+        return result
     def homeVideoContent(self):return paged(self.items(),1,self.spoiler)
-    def categoryContent(self,tid,pg,filter,extend):return paged([x for x in self.items() if selected(x,tid)],pg,self.spoiler)
+    def categoryContent(self,tid,pg,filter,extend):return paged([x for x in self.items() if selected(x,tid) and filter_match(x,extend)],pg,self.spoiler)
     def searchContent(self,key,quick,pg='1'):
         terms=str(key).lower().split()
         return paged([x for x in self.items() if all(t in (x['title']+' '+x['date']+' NBA').lower() for t in terms)],pg,self.spoiler)
@@ -244,17 +330,20 @@ class Spider(BaseSpider):
         for x in self.items():
             if x['bvid'] not in ids:continue
             c=card(x,self.spoiler)
-            c.update({'vod_play_from':'B站公开原始MP4','vod_play_url':'播放$'+x['bvid'],'vod_content':'仅普通公开投稿，原平台匿名许可的画质。播放时实时获取原始地址；回放完整性仍须核验。'})
+            c.update({'vod_play_from':'B站公开原始MP4','vod_play_url':episode_playlist(x),'vod_content':'仅普通公开投稿，原平台匿名许可的画质。播放时实时获取原始地址；回放完整性仍须核验。'})
             out.append(c)
         return {'list':out}
     def playerContent(self,flag,id,vipFlags):
-        item=next((x for x in self.items() if x['bvid']==id),None)
-        if not item:return {'parse':0,'jx':0,'url':'','msg':'视频不在已验证目录内'}
+        try:bvid,page=parse_episode(id)
+        except ValueError:return {'parse':0,'jx':0,'url':'','msg':'无效视频选集'}
+        item=next((x for x in self.items() if x['bvid']==bvid),None)
+        if not item or page>len(parts_for(item)):return {'parse':0,'jx':0,'url':'','msg':'视频不在已验证目录内'}
         try:
-            current=record(id,view(id),item['owner_mid'])
-            if not current:raise ValueError('not_public_or_uploader_changed')
-            u=original_media(id,current)
-            return {'parse':0,'jx':0,'url':u,'format':'video/mp4','header':headers(id)}
+            current=record(bvid,view(bvid),item['owner_mid'])
+            if not current or part_signature(item)!=part_signature(current):raise ValueError('not_public_or_pages_changed')
+            part=parts_for(current)[page-1]
+            u=original_media(bvid,part)
+            return {'parse':0,'jx':0,'url':u,'format':'video/mp4','header':headers(bvid)}
         except Exception as exc:
             msg='api_code_'+str(exc.code) if isinstance(exc,ApiError) else '媒体不可用或当前网络受限'
             return {'parse':0,'jx':0,'url':'','msg':msg}

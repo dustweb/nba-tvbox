@@ -23,7 +23,7 @@ class Tests(unittest.TestCase):
         with patch.object(o,'request',return_value={'format':'mp4','durl':[{'url':MEDIA,'length':120000}]}):
             with self.assertRaises(ValueError):o.original_media(BV,x)
     def test_native(self):
-        x=o.record(BV,V);x.update(status='decode_ok',frames=12,checked_at=datetime.now(timezone.utc).isoformat())
+        x=o.record(BV,V);x.update(status='decode_ok',frames=12,checked_at=datetime.now(timezone.utc).isoformat());x['parts'][0]['frames']=12
         self.assertTrue(o.verified(x))
         s=o.Spider()
         with patch.object(s,'items',return_value=[x]),patch.object(o,'view',return_value=V),patch.object(o,'original_media',return_value=MEDIA):
@@ -72,4 +72,49 @@ class Tests(unittest.TestCase):
         with patch.object(u.shutil,'which',return_value='/usr/bin/ffmpeg'),patch.object(u.subprocess,'run',return_value=SimpleNamespace(stdout='',stderr='HTTP error 403 Forbidden',returncode=1)):
             with self.assertRaises(HTTPError) as exc:u.decode(MEDIA,BV)
             self.assertTrue(u.denied(exc.exception))
+    def test_legacy_and_verified_multipart(self):
+        current={**V,'duration':600,'pages':[{'cid':456,'page':1,'duration':300},{'cid':457,'page':2,'duration':300}]}
+        x=o.record(BV,current,123)
+        self.assertEqual(len(x['parts']),2)
+        x.update(status='decode_ok',frames=24,checked_at=datetime.now(timezone.utc).isoformat())
+        self.assertFalse(o.verified(x))
+        for part in x['parts']:part['frames']=12
+        self.assertTrue(o.verified(x))
+        self.assertEqual(len(o.episode_playlist(x).split('#')),2)
+        s=o.Spider()
+        with patch.object(s,'items',return_value=[x]),patch.object(o,'view',return_value=current),patch.object(o,'original_media',return_value=MEDIA) as resolve:
+            self.assertEqual(s.playerContent('',BV+'|p|2',[])['url'],MEDIA)
+            self.assertEqual(resolve.call_args.args[1]['cid'],457)
+            self.assertEqual(s.playerContent('',BV+'|p|3',[])['url'],'')
+        legacy={k:v for k,v in x.items() if k!='parts'}
+        self.assertTrue(o.verified(legacy))
+        self.assertEqual(o.episode_playlist(legacy),'播放$'+BV)
+    def test_multipart_restrictions_and_budget(self):
+        from bili import update as u
+        current={**V,'duration':600,'pages':[{'cid':456,'page':1,'duration':300},{'cid':457,'page':2,'duration':300}]}
+        x=o.record(BV,current,123)
+        with patch.object(o,'original_media',return_value=MEDIA) as media,patch.object(o,'check_header',return_value=True),patch.object(u,'decode',return_value=12):
+            with self.assertRaises(ValueError):u.verify_parts(x,1)
+            self.assertEqual(media.call_count,0)
+            self.assertEqual(len(u.verify_parts(x,2)),2)
+        current['pages'][1]['pay']=1
+        self.assertIsNone(o.record(BV,current,123))
+    def test_filter_team_and_season(self):
+        x={'title':'2015-16赛季勇士VS骑士 比赛集锦','date':'2026-11-25'}
+        self.assertTrue(o.filter_match(x,{'team':'GSW','season':'2015-2016','year':'2026'}))
+        self.assertFalse(o.filter_match(x,{'team':'LAL'}))
+        self.assertFalse(o.filter_match(x,{'season':'2026-2027'}))
+        self.assertTrue(o.team_matches('Lakers vs Warriors','LAL'))
+        self.assertEqual(len(o.TEAM_ROWS),30)
+        self.assertIn('filters',o.Spider().homeContent(True))
+    def test_global_cooldown_migration(self):
+        from bili import update as u
+        from datetime import timedelta
+        now=datetime.now(timezone.utc)
+        stamp=(now-timedelta(hours=1)).isoformat()
+        last={'checked_at':stamp,'status':'upstream_stopped','samples':[{'status':'http_403'}]}
+        d=u.cooldown_deadline(now,{},last)
+        self.assertEqual(d,datetime.fromisoformat(stamp)+timedelta(hours=24))
+        self.assertIsNone(u.cooldown_deadline(now+timedelta(days=2),{},last))
+        self.assertIsNotNone(u.cooldown_deadline(now,{'blocked_until':(now+timedelta(hours=2)).isoformat()},{}))
 if __name__=='__main__':unittest.main()

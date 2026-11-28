@@ -24,7 +24,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s bili -v
+      - name: Check provider cooldown before any media requests
+        id: guard
+        run: echo "refresh=$(python bili/update.py --preflight)" >> "$GITHUB_OUTPUT"
       - name: Prepare video decoder
+        if: steps.guard.outputs.refresh == 'yes'
         run: |
           if ! command -v ffmpeg >/dev/null 2>&1; then
             sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg

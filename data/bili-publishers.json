@@ -1,0 +1,38 @@
+{
+  "note": "Only the confirmed NBA UID is admitted. Pending accounts are metadata-only research, not executable source entries. No change to access restrictions.",
+  "approved": [
+    {
+      "name": "NBA",
+      "mid": 1744580599,
+      "source": "https://www.bilibili.com/video/BV1xyGc6LEkJ/",
+      "status": "verified_public_metadata"
+    }
+  ],
+  "pending": [
+    {
+      "name": "金州勇士",
+      "source": "https://www.bilibili.com/video/BV1iAgY61E9y/",
+      "status": "awaiting_uid_and_rights_review"
+    },
+    {
+      "name": "洛杉矶湖人",
+      "source": "https://www.bilibili.com/video/BV1DsGQ6cEfX/",
+      "status": "awaiting_uid_and_rights_review"
+    },
+    {
+      "name": "休斯顿火箭",
+      "source": "https://www.bilibili.com/video/BV1DsGQ6cEfX/",
+      "status": "awaiting_uid_and_rights_review"
+    },
+    {
+      "name": "哔哩哔哩篮球赛事",
+      "mid": 1980666392,
+      "source": "https://www.bilibili.com/video/BV1pDGy6cE1n/",
+      "status": "sample_no_reprint_not_admitted"
+    },
+    {
+      "name": "克利夫兰骑士",
+      "status": "awaiting_public_provenance"
+    }
+  ]
+}

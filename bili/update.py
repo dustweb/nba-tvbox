@@ -134,14 +134,58 @@ def inspect_classic(report):
     v=o.view(sample);owner=v.get('owner') or {};rights=v.get('rights') or {}
     report['classic_metadata']={'bvid':sample,'title':v.get('title'),'owner':owner.get('name'),'owner_mid':owner.get('mid'),'duration':v.get('duration'),'pages':len(v.get('pages') or []),'no_reprint':bool(rights.get('no_reprint')),'restricted':o.restricted(v) or o.restricted(rights),'status':'metadata_only_not_admitted'}
 
+def parse_stamp(value):
+    try:
+        d=datetime.fromisoformat(value.replace('Z','+00:00'))
+        return d if d.tzinfo is not None else None
+    except (AttributeError,TypeError,ValueError):return None
+
+def denial_status(status):
+    return isinstance(status,str) and (bool(re.search(r'http_(401|403|412|429)(?!\d)',status)) or ('api_code_' in status and status not in ('api_code_-404','api_code_-400')))
+
+def cooldown_deadline(now,state,last):
+    deadline=parse_stamp(state.get('blocked_until'))
+    if deadline and deadline>now:return deadline
+    # Migrate old state (before a persisted global cooldown was introduced).
+    statuses=[last.get('status'),last.get('collections'),*[x.get('status') for x in last.get('samples',[]) if isinstance(x,dict)]]
+    checked=parse_stamp(last.get('checked_at'))
+    if checked and (last.get('status')=='upstream_stopped' or any(denial_status(x) for x in statuses)):
+        candidate=checked+timedelta(hours=24)
+        if candidate>now:return candidate
+    return None
+
+def verify_parts(item,remaining):
+    parts=o.parts_for(item)
+    if not parts:raise ValueError('invalid_parts')
+    if len(parts)>remaining:raise ValueError('part_budget')
+    validated=[]
+    for part in parts:
+        url=o.original_media(item['bvid'],part)
+        if not o.check_header(url,item['bvid']):raise ValueError('invalid_mp4_header')
+        n=decode(url,item['bvid'])
+        if not n:raise ValueError('decode_failed')
+        validated.append({**part,'frames':n})
+    return validated
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--limit',type=int,default=12);args=p.parse_args()
-    if not shutil.which('ffmpeg'):raise RuntimeError('FFmpeg required; preserve old catalogue')
+    p=argparse.ArgumentParser();p.add_argument('--limit',type=int,default=12);p.add_argument('--preflight',action='store_true');args=p.parse_args()
     now=datetime.now(timezone.utc);stamp=now.isoformat(timespec='seconds')
     limit=max(1,min(args.limit,12))
     path=ROOT/'data/bili-nba.json';state_path=ROOT/'data/bili-state.json'
     old=load(path,{});last=load(ROOT/'data/bili-health.json',{})
     previous_state=load(state_path,{})
+    deadline=cooldown_deadline(now,previous_state,last)
+    if args.preflight:
+        print('no' if deadline else 'yes');return
+    if deadline:
+        # Do not issue any Bilibili metadata or media requests during this interval.
+        previous_state['blocked_until']=deadline.isoformat(timespec='seconds')
+        report=dict(last)
+        report.update(status='cooldown',previous_status=last.get('previous_status',last.get('status')),last_run_at=stamp,cooldown_until=previous_state['blocked_until'],added=0)
+        atomic(state_path,previous_state)
+        atomic(ROOT/'data/bili-health.json',report)
+        print(json.dumps(report,ensure_ascii=False));return
+    if not shutil.which('ffmpeg'):raise RuntimeError('FFmpeg required; preserve old catalogue')
     states=previous_state.get('checks',{})
     progress=previous_state.get('archive_progress',{})
     if not isinstance(progress,dict):progress={}
@@ -153,7 +197,7 @@ def main():
     for bv,x in items.items():states.setdefault(bv,{'status':'decode_ok','checked_at':x['checked_at']})
     before=set(items);mid=o.OFFICIAL_MID
     report={'checked_at':stamp,'status':'unknown','collections':'not_checked','samples':[],'verified':0,'recent':0}
-    stopped=False
+    stopped=False; remaining=limit
     try:
         report['collections']='ok'
         candidates,stopped=discover(mid,report,progress)
@@ -166,11 +210,17 @@ def main():
                 v=o.view(bv);item=o.record(bv,v,mid)
                 if not item:raise ValueError('not_public_or_not_official')
                 entry.update(date=item['date'],kind=item['kind'],duration=item['duration'])
-                url=o.original_media(bv,item)
-                if not o.check_header(url,bv):raise ValueError('invalid_mp4_header')
-                n=decode(url,bv)
-                if not n:raise ValueError('decode_failed')
-                items[bv]={**item,'status':'decode_ok','frames':n,'checked_at':stamp}
+                parts=o.parts_for(item)
+                entry['parts']=len(parts)
+                if len(parts)>remaining:
+                    # Do not mark as a failed video; retry in a later budget.
+                    entry['status']='part_budget'
+                    report['samples'].append(entry)
+                    continue
+                remaining-=len(parts)
+                validated=verify_parts(item,len(parts))
+                n=sum(p['frames'] for p in validated)
+                items[bv]={**item,'parts':validated,'status':'decode_ok','frames':n,'checked_at':stamp}
                 entry.update(status='decode_ok',frames=n)
             except Exception as exc:
                 entry['status']=error(exc)
@@ -179,8 +229,8 @@ def main():
                 if denied(exc):stopped=True
             states[bv]={'status':entry['status'],'checked_at':stamp}
             report['samples'].append(entry)
-            if stopped:break
-        if not stopped:
+            if stopped or remaining<=0:break
+        if not stopped and remaining>0:
             # Preserve the known classic rights audit; separately check a team sample once.
             report['classic_metadata']=last.get('classic_metadata',{'status':'not_checked'})
             team=last.get('team_metadata',{})
@@ -189,11 +239,14 @@ def main():
                     bv='BV1iAgY61E9y'
                     v=o.view(bv);owner=v.get('owner') or {};rights=v.get('rights') or {}
                     team={'bvid':bv,'owner':owner.get('name'),'owner_mid':owner.get('mid'),'title':v.get('title'),'duration':v.get('duration'),'no_reprint':bool(rights.get('no_reprint')),'restricted':o.restricted(v) or o.restricted(rights),'checked_at':stamp,'status':'metadata_only_identity_review'}
-                except Exception as exc:team={'bvid':'BV1iAgY61E9y','status':error(exc),'checked_at':stamp}
+                except Exception as exc:
+                    team={'bvid':'BV1iAgY61E9y','status':error(exc),'checked_at':stamp}
+                    if denied(exc):stopped=True
             report['team_metadata']=team
         report['status']='upstream_stopped' if stopped else 'ok' if items else 'no_verified_media'
     except Exception as exc:
         report['status']=error(exc);report['collections']=error(exc)
+        if denied(exc):stopped=True
     rows=sorted(items.values(),key=lambda x:x['pubdate'],reverse=True)[:150]
     for x in rows:x['kind']=o.classify(x['title'],x['duration'])
     report['verified']=len(rows);report['added']=len(set(x['bvid'] for x in rows)-before)
@@ -203,10 +256,14 @@ def main():
     report['game_fragments']=sum(x['kind']=='fragment' for x in rows)
     report['archive_cursor_count']=len(progress)
     report['previously_verified']=len(before)
+    report['verified_multipart']=sum(len(o.parts_for(x))>1 for x in rows)
+    report['verified_parts']=sum(len(o.parts_for(x)) for x in rows)
+    report['media_budget_used']=limit-remaining
+    if stopped:report['cooldown_until']=(now+timedelta(hours=24)).isoformat(timespec='seconds')
     report['note']='Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.'
     states={k:v for k,v in states.items() if o.valid_bv(k) and elapsed(now,v.get('checked_at'))<timedelta(days=60)}
     atomic(path,{'updated_at':stamp,'owner_mid':mid,'items':rows})
-    atomic(state_path,{'updated_at':stamp,'checks':states,'archive_progress':progress})
+    atomic(state_path,{'updated_at':stamp,'checks':states,'archive_progress':progress,'blocked_until':report.get('cooldown_until')})
     atomic(ROOT/'data/bili-health.json',report)
     print(json.dumps(report,ensure_ascii=False))
 if __name__=='__main__':main()
