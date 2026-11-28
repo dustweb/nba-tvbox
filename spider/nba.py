@@ -27,7 +27,9 @@ OFFICIAL_LINKS = [
     ('cctv', '央视网 NBA 视频目录', 'https://sports.cctv.com/nba/videos/', '中文录像和集锦'),
     ('nba', 'NBA 官方经典比赛', 'https://www.nba.com/watch/list/collection/classic-games', '需按平台要求登录 NBA ID'),
     ('nba_watch', 'NBA 官方视频首页', 'https://www.nba.com/watch/featured', '完整回放依观看权益'),
-    ('youtube', 'YouTube NBA 官方频道', 'https://www.youtube.com/channel/' + YOUTUBE_CHANNEL, '官方集锦；依网络与区域权限'),
+    ('yangshipin', '央视频官方首页', 'https://www.yangshipin.cn/index.html', '搜索NBA或打开赛事栏目'),
+    ('yangshipin_replay', '央视频 NBA 总决赛回看选集', 'https://w.yangshipin.cn/video?type=0&vid=a0000864v3d', '2025/26赛季总决赛G5页面；含G1至G5选集，播放权益待验证'),
+    ('yangshipin_tv', '央视频TV官方安装入口', 'https://www.chinaott.com/cpzx/xstphone.html', '官方电视客户端；NBA资源以实际节目为准'),
     ('bili', 'B站 NBA 账号搜索', 'https://search.bilibili.com/upuser?keyword=NBA', '请选择平台认证的NBA官方账号'),
 ]
 TEAMS = [
@@ -332,21 +334,21 @@ def youtube_card(item, spoiler=True):
     return result
 
 
-def portal_cards():
-    return [{'vod_id':'portal:'+ident,'vod_name':name,'vod_remarks':remark,'action':'portal:'+ident,'style':{'type':'list'}} for ident,name,url,remark in OFFICIAL_LINKS]
+def portal_cards(yangshipin=False):
+    return [{'vod_id':'portal:'+ident,'vod_name':name,'vod_remarks':remark,'action':'portal:'+ident,'style':{'type':'list'}} for ident,name,url,remark in OFFICIAL_LINKS if not yangshipin or ident.startswith('yangshipin')]
 
 
 class Spider(BaseSpider):
     def __init__(self):
         super().__init__(); self._items = []; self._ts = 0; self.index_url = DEFAULT_INDEX; self.offline_only = False
         self.mode='direct'; self.spoiler=True; self.youtube_index=DEFAULT_YOUTUBE_INDEX; self._youtube=[]; self._youtube_ts=0
-    def getName(self): return 'NBA官方网页' if self.mode=='web' else 'NBA央视体育'
+    def getName(self): return '央视频官方回看' if self.mode=='yangshipin' else ('NBA官方网页' if self.mode=='web' else 'NBA央视体育')
     def init(self, extend=''):
         try:
             cfg = json.loads(extend) if isinstance(extend, str) else (extend or {})
             self.index_url = str(cfg.get('index_url') or DEFAULT_INDEX)
             self.offline_only = bool(cfg.get('offline_only', False))
-            self.mode = 'web' if cfg.get('mode')=='web' else 'direct'
+            self.mode = cfg.get('mode') if cfg.get('mode') in ('web','yangshipin') else 'direct'
             self.spoiler = cfg.get('spoiler',True) is not False
             self.youtube_index = str(cfg.get('youtube_index') or DEFAULT_YOUTUBE_INDEX)
         except (ValueError, TypeError, AttributeError):
@@ -392,37 +394,34 @@ class Spider(BaseSpider):
         self._youtube_ts=time.monotonic()
         return self._youtube
     def homeContent(self, filter):
+        if self.mode=='yangshipin': return {'class':[{'type_id':'portals','type_name':'央视频官方回看入口','type_flag':'1'}]}
         classes=[{'type_id':k,'type_name':n} for k,n in CLASSES]
         if self.mode=='web':
             for c in classes: c['type_flag']='1'
-            classes=[{'type_id':'portals','type_name':'官方观看入口','type_flag':'1'},*classes,{'type_id':'youtube','type_name':'NBA官方英文集锦','type_flag':'1'}]
+            classes=[{'type_id':'portals','type_name':'官方观看入口','type_flag':'1'},*classes]
         if filter:
             return {'class':classes,'filters':{c['type_id']:filter_rows() for c in classes if c['type_id']!='portals'}}
         return {'class':classes}
     def homeVideoContent(self):
-        if self.mode=='web': return {'list':portal_cards()}
+        if self.mode in ('web','yangshipin'): return {'list':portal_cards(self.mode=='yangshipin')}
         return page_cards([card(x,self.spoiler) for x in self.items()],1)
     def categoryContent(self, tid, pg, filter, extend):
         extend=extend if isinstance(extend,dict) else {}
         team,days=extend.get('team',''),extend.get('days','')
+        if self.mode=='yangshipin': return page_cards(portal_cards(True),pg)
         if self.mode=='web' and tid=='portals': return page_cards(portal_cards(),pg)
-        if self.mode=='web' and tid=='youtube':
-            return page_cards([youtube_card(x,self.spoiler) for x in self.youtube() if matches(x,team,days)],pg)
         selected=[x for x in self.items() if (tid=='all' or x.get('kind')==tid) and matches(x,team,days)]
         return page_cards([(web_card if self.mode=='web' else card)(x,self.spoiler) for x in selected],pg)
     def searchContent(self, key, quick, pg='1'):
+        if self.mode=='yangshipin': return page_cards([x for x in portal_cards(True) if str(key).lower() in (x['vod_name']+' '+x['vod_remarks']).lower()],pg)
         cards=[(web_card if self.mode=='web' else card)(x,self.spoiler) for x in self.items() if matches(x,query=key)]
-        if self.mode=='web':
-            cards.extend(youtube_card(x,self.spoiler) for x in self.youtube() if matches(x,query=key))
         return page_cards(cards,pg)
     def action(self, action):
-        if self.mode!='web' or not isinstance(action,str): return {'msg':'当前站源不支持网页操作'}
+        if self.mode not in ('web','yangshipin') or not isinstance(action,str): return {'msg':'当前站源不支持网页操作'}
         if action.startswith('portal:'):
-            url=next((url for ident,name,url,remark in OFFICIAL_LINKS if ident==action[7:]),'')
-        elif action.startswith('cctv:') and official_page(action[5:]):
+            url=next((url for ident,name,url,remark in OFFICIAL_LINKS if ident==action[7:] and (self.mode!='yangshipin' or ident.startswith('yangshipin'))),'')
+        elif self.mode=='web' and action.startswith('cctv:') and official_page(action[5:]):
             url=action[5:]
-        elif action.startswith('yt:') and re.fullmatch(r'[A-Za-z0-9_-]{11}',action[3:]) and any(x['id']==action[3:] for x in self.youtube()):
-            url='https://www.youtube.com/watch?v='+action[3:]
         else: url=''
         return {'web':{'url':url,'mode':'browser'}} if url else {'msg':'未找到官方观看入口'}
     def detailContent(self, ids):

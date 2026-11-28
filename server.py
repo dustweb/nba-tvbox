@@ -84,9 +84,7 @@ class Handler(BaseHTTPRequestHandler):
         if p.path=='/health':
             try: health=json.loads(HEALTH.read_text(encoding='utf-8'))
             except (OSError,ValueError): health={'catalogue':'unknown'}
-            try: yt=json.loads(YOUTUBE.read_text(encoding='utf-8')); yt_summary={k:yt.get(k) for k in ('status','updated_at','checked_at')}; yt_summary['total']=len(yt.get('items',[]))
-            except (OSError,ValueError): yt_summary={'status':'unknown'}
-            return self.send_json({'service':'ok','index_items':len(items()),'upstream':health,'youtube':yt_summary})
+            return self.send_json({'service':'ok','index_items':len(items()),'upstream':health,'youtube':{'status':'disabled'},'yangshipin':{'status':'official_web_only','direct_play':'unverified'}})
         m=re.fullmatch(r'/play/([a-f0-9]{24})\.m3u8',p.path)
         if m:
             record=next((x for x in items() if item_id(x)==m.group(1)),None)

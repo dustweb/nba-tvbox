@@ -34,8 +34,6 @@ jobs:
         id: cctv
         continue-on-error: true
         run: python scripts/update.py
-      - name: Refresh public NBA channel feed
-        run: python scripts/update_youtube.py
       - name: Configure published URLs and commit metadata
         env:
           REPO: ${{ github.repository }}
@@ -44,7 +42,7 @@ jobs:
           python scripts/configure.py "$REPO" "$BRANCH"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/index.json data/health.json data/youtube.json tvbox.json tvbox-legacy.json sports.json
+          git add data/index.json data/health.json tvbox.json tvbox-legacy.json sports.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public NBA video catalogue'
             git push

@@ -1,4 +1,4 @@
-# NBA-TVBox 1.0.0-rc.1
+# NBA-TVBox 1.0.0-rc.2
 
 面向安卓电视的 NBA 比赛录像与集锦聚合仓库。此版本为**完整部署候选版，电视端验收尚未完成**；不把目录、视频地址或云端清单可用等同于真机可播。
 
@@ -8,12 +8,14 @@
 
     https://raw.githubusercontent.com/dustweb/nba-tvbox/main/sports.json
 
-两个内置来源：
+三个内置来源：
 
-- NBA｜官方网页观看：可用遥控器选央视具体比赛、官方 NBA YouTube 目录，点击卡片打开官方网页；也包含 NBA 官方经典赛事、B站账号搜索入口。要求客户端支持 Spider action/web。网页内播放、登录和地区权限由原平台决定。B站尚未自动采集账号视频，不是独立直连线路。
+- NBA｜央视频官方回看：官方首页、已确认的2025/26赛季总决赛G5回看（含选集）及央视频TV官方安装入口。仅官方网页导航，非内置播放器直连；未获得可验证的公开第三方点播接口，不调用未公开鉴权接口。
+
+- NBA｜官方网页观看：可用遥控器选央视具体比赛，点击卡片打开官方网页；也包含 NBA 官方经典赛事、B站账号搜索入口。要求客户端支持 Spider action/web。网页内播放、登录和地区权限由原平台决定。B站尚未自动采集账号视频，不是独立直连线路。
 - NBA｜央视直连点播：返回央视公开接口原始 HLS 地址，不修改地址、不转发媒体、不代理绕过地区或会员限制。GitHub 云端实测曾返回 HTTP 403，请在家庭网络验证；失败时选择官方网页源。
 
-默认按球队/日期及类型展示视频；30队中文、英文与缩写搜索。默认隐藏比分及结果相关原标题和封面，不能保证官方网页、实际视频或其他来源无剧透。日期是网页发布时间，不一定是比赛日期。完整录像须题名明确且时长至少70分钟；长时比赛仍标记待核验。YouTube 的 FULL GAME HIGHLIGHTS 始终归集锦，不当作全场录像。
+默认按球队/日期及类型展示视频；30队中文、英文与缩写搜索。默认隐藏比分及结果相关原标题和封面，不能保证官方网页、实际视频或其他来源无剧透。日期是网页发布时间，不一定是比赛日期。完整录像须题名明确且时长至少70分钟；长时比赛仍标记待核验。
 
 原有接口继续保留：
 
@@ -39,11 +41,12 @@ Type-1 API 只提供央视直连，在播放时返回官方 URL 的302跳转，�
 
 ## 更新和诊断
 
-Actions 每两小时更新央视30天视频索引和独立NBA官方YouTube公开频道Feed；Feed失败时保留已有合法目录、保留官方频道入口。不绕过 HTTP 403/412、登录及付费限制。对于反复403的云端播放清单，降低探测频率，不把失败视为可播放。官方页面、元数据、HLS清单可达及实际播放分别判断。
+Actions 每两小时更新央视30天视频索引。YouTube 自动采集已停止，生产界面不再加载。央视频当前仅维护已核实的官方网页入口，不对其平台执行定时采集。不绕过 HTTP 403/412、登录及付费限制。对于反复403的云端播放清单，降低探测频率，不把失败视为可播放。官方页面、元数据、HLS清单可达及实际播放分别判断。
 
 - https://github.com/dustweb/nba-tvbox/actions
 - https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/health.json
-- https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/youtube.json
+- https://www.yangshipin.cn/index.html
+- https://w.yangshipin.cn/video?type=0&vid=a0000864v3d
 
 单元测试：python -m unittest discover -s tests -v 。发布工作流包含 Docker 构建、HTTP smoke test；通过后发布预发行版和源码压缩包。真机验收通过后再决定转正式稳定版。
 
@@ -51,7 +54,7 @@ Actions 每两小时更新央视30天视频索引和独立NBA官方YouTube公开
 
 1. 导入 sports.json，打开“NBA｜官方网页观看”→“长时比赛（待核验）”，选一场比赛；检查能否进入对应央视官方页面并播放。
 2. 切换“NBA｜央视直连点播”试同一场；若失败，记录错误码与网络，官方页面若也不可播，应使用授权官方应用。
-3. 测试 NBA 官方频道、经典比赛入口；若要求登录，在平台自己的页面登录。不得向本仓库提交 Cookie、账号或令牌。
+3. 测试央视频官方回看及经典比赛入口；若要求登录，在平台自己的页面登录。不得向本仓库提交 Cookie、账号或令牌。
 4. 旧客户端使用 Docker Type-1 配置；若仅能浏览目录且不能直连，电视浏览器打开局域网大屏目录。
 5. 对照官方时长和实际视频，检查完整录像、集锦分类及防剧透。
 
@@ -60,7 +63,8 @@ Actions 每两小时更新央视30天视频索引和独立NBA官方YouTube公开
 - https://github.com/FongMi/CatVodSpider — Python action/web 示例
 - https://www.nba.com/watch/list/collection/classic-games
 - https://support.watch.nba.com/hc/en-us/articles/28006218859415-Classic-Games-and-Original-NBA-Content
-- https://www.youtube.com/channel/UCWJ2lWNubArHWmf3FIHbfcQ
+- https://passport.yangshipin.cn/html/user_agreement.html
+- https://www.chinaott.com/cpzx/xstphone.html
 - https://sports.cctv.com/nba/videos/
 
 本项目仅提供公开索引及官方观看入口，不保存媒体文件或登录凭据。

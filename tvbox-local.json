@@ -5,7 +5,7 @@
       "name": "NBA｜央视直连点播",
       "type": 3,
       "api": "./spider/nba.py",
-      "ext": "{\"index_url\":\"\",\"youtube_index\":\"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/youtube.json\",\"spoiler\":true,\"mode\":\"direct\"}",
+      "ext": "{\"index_url\":\"\",\"spoiler\":true,\"mode\":\"direct\"}",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

@@ -94,7 +94,7 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValueError): nba.youtube_items(xml.replace(channel,'not-nba'))
         s=nba.Spider(); s.init('{"mode":"web"}')
         with patch.object(s,'youtube',return_value=[item]):
-            self.assertEqual(s.action('yt:abcdefghijk')['web']['url'],item['url'])
+            self.assertNotIn('web',s.action('yt:abcdefghijk'))
             self.assertNotIn('web',s.action('yt:zzzzzzzzzzz'))
     def test_official_url_restrictions(self):
         self.assertTrue(nba.official_page(URL))
@@ -103,4 +103,14 @@ class Tests(unittest.TestCase):
         self.assertFalse(nba.official_page(None))
     def test_paging_invalid(self):
         self.assertEqual(nba.page_cards([], 'invalid')['page'],1)
+    def test_yangshipin_portals(self):
+        s=nba.Spider(); s.init('{"mode":"yangshipin"}')
+        self.assertEqual(s.homeContent(False)['class'][0]['type_id'],'portals')
+        cards=s.homeVideoContent()['list']
+        self.assertEqual(len(cards),3)
+        self.assertEqual(s.action('portal:yangshipin_replay')['web']['url'],'https://w.yangshipin.cn/video?type=0&vid=a0000864v3d')
+        self.assertNotIn('web',s.action('portal:nba'))
+        self.assertNotIn('web',s.action('cctv:'+URL))
+        s.init('{"mode":"web"}')
+        self.assertNotIn('youtube',[c['type_id'] for c in s.homeContent(False)['class']])
 if __name__=='__main__': unittest.main()

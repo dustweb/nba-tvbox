@@ -16,6 +16,6 @@ for name in ('tvbox.json','sports.json','tvbox-legacy.json'):
             site['api']=base+'spider/nba.py'
             opts=json.loads(site.get('ext','{}'))
             opts['index_url']=base+'data/index.json'
-            opts['youtube_index']=base+'data/youtube.json'
+            opts.pop('youtube_index',None)
             site['ext']=json.dumps(opts,ensure_ascii=False)
     p.write_text(json.dumps(c,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
