@@ -1,0 +1,41 @@
+name: Verify Bilibili official NBA videos
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'bili/**'
+      - '.github/workflows/bili-public.yml'
+permissions:
+  contents: write
+concurrency:
+  group: nba-index
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s bili -v
+      - name: Prepare video decoder
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+      - name: Verify official public uploads and decode frames
+        run: python bili/update.py
+      - name: Publish verified metadata only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/bili-nba.json data/bili-health.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh verified public Bilibili NBA uploads'
+            git push
+          fi

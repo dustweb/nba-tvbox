@@ -1,0 +1,19 @@
+{
+  "sites": [
+    {
+      "key": "nba_bili_official",
+      "name": "NBA｜B站官方公开视频",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/bili/official.py",
+      "ext": "{\"index_url\":\"https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/bili-nba.json\",\"spoiler\":true}",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.78
+      },
+      "timeout": 40
+    }
+  ]
+}

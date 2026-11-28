@@ -150,3 +150,14 @@ ESPN 逐日赛事查询已成功，但rc.6未筛出可验证媒体。本版记�
     python diagnostics/probe_public.py
 
 FFmpeg 可选；缺少解码器时不能将 Stats 媒体认定为已解码。请不要把包含个人账号的诊断数据提交到公开仓库。任何媒体访问仍受原平台权限约束。
+
+## B站 NBA 官方投稿（独立原生点播）
+
+已核实官方样本 BV1xyGc6LEkJ 的普通匿名播放接口返回MP4并通过文件头检查。独立站源采用原始MP4动态解析，默认仅收录经过实际视频帧解码的普通公开投稿；不使用账号、Cookie、签名接口、VIP权限或临时视频地址仓库存储。以样本的官方账号ID核对合集中的每一条投稿。每次播放重新获取原平台地址；任何拒绝访问不重试规避。首版不支持多P或分段视频。
+
+- https://raw.githubusercontent.com/dustweb/nba-tvbox/main/bili.json
+- https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/bili-proxy.json
+- https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/bili-ghfast.json
+- 数据报告：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/bili-health.json
+
+每日定时复核公开投稿。近期视频与长时回放候选分别分类；合集接口覆盖有限，不保证每场比赛或全部官方投稿。完整比赛仍须时长和实际内容确认。当前保持独立入口，已验证资源数量以最新报告为准。
