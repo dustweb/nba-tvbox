@@ -61,8 +61,22 @@ def restricted(x):
 def bili_media(u):
     try:
         p=urlsplit(u);host=p.hostname or ''
-        return https_host(u,{host}) and (host.endswith('.bilivideo.com') or host.endswith('.bilivideo.cn')) and p.path.lower().endswith(('.mp4','.flv'))
+        return https_host(u,{host}) and (host.endswith('.bilivideo.com') or host.endswith('.bilivideo.cn') or host=='upos-hz-mirrorakam.akamaized.net') and p.path.lower().endswith(('.mp4','.flv'))
     except (TypeError,ValueError):return False
+
+def media_description(u):
+    # No paths, query values, signed URL or identifiers in the public report.
+    try:
+        p=urlsplit(u)
+        suffix=Path(p.path).suffix.lower()
+        return {'scheme':p.scheme,'host':p.hostname,'port':p.port,'extension':suffix if suffix in ('.mp4','.flv','.m4s','.m3u8') else 'other','has_query':bool(p.query),'accepted':bili_media(u)}
+    except (TypeError,ValueError):return {'accepted':False}
+
+def original_choices(part):
+    if not isinstance(part,dict):return []
+    backup=part.get('backup_url')
+    if not isinstance(backup,list):backup=[]
+    return list(dict.fromkeys(u for u in [part.get('url'),*backup[:5]] if isinstance(u,str) and u))
 
 def nba_media(u):
     try:
@@ -115,8 +129,11 @@ def probe_bili():
         if not isinstance(durl,list) or not durl:
             report['status']='no_public_combined_media';return report
         report['segments']=len(durl)
-        u=durl[0].get('url','') if isinstance(durl[0],dict) else ''
-        report['media']=probe_header(u,bili_media,REF)
+        choices=original_choices(durl[0])
+        report['advertised_media']=[media_description(u) for u in choices]
+        report['returned_format']=media.get('format') if isinstance(media.get('format'),str) else None
+        u=next((u for u in choices if bili_media(u)),'')
+        report['media']=probe_header(u,bili_media,REF) if u else 'unapproved_media'
         report['status']='anonymous_header_ok' if report['media'] in ('mp4_header_ok','flv_header_ok') else 'media_unverified'
         # Do not persist or publish the transient URL, and do not infer recent catalogue coverage.
     except Exception as exc:report['status']=code(exc)
@@ -219,7 +236,12 @@ def probe_stats():
 
 def main():
     bili=probe_bili()
-    stats,verified=probe_stats()
+    if '--bili-only' in sys.argv:
+        previous=json.loads((ROOT/'data/upstream-health.json').read_text(encoding='utf-8'))
+        stats=previous.get('nba_stats',{'status':'not_checked','decoded_count':0})
+        verified=json.loads((ROOT/'data/stats-plays.json').read_text(encoding='utf-8')).get('items',[])
+    else:
+        stats,verified=probe_stats()
     stamp=datetime.now(timezone.utc).isoformat(timespec='seconds')
     for item in verified:item['checked_at']=stamp
     report={'checked_at':stamp,'bilibili':bili,'nba_stats':stats,'note':'Single public-source feasibility run. No transient Bilibili URLs. Stats clips are individual plays, not full games.'}

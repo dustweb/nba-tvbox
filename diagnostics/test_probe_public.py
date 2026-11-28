@@ -27,4 +27,12 @@ class TestProbe(unittest.TestCase):
     def test_plays_made_and_available(self):
         x={'actionNumber':4,'videoAvailable':1,'isFieldGoal':1,'shotResult':'Made','subType':'Dunk'}
         self.assertEqual(p.plays({'game':{'actions':[x,{**x,'actionNumber':5,'videoAvailable':0}]}})[0]['event_id'],4)
+    def test_provider_original_backups(self):
+        main='https://unapproved.test/file.mp4?secret=test'
+        backup='https://upos-hz-mirrorakam.akamaized.net/file.mp4?token=test'
+        self.assertEqual(p.original_choices({'url':main,'backup_url':[backup,backup]}),[main,backup])
+        self.assertFalse(p.bili_media(main));self.assertTrue(p.bili_media(backup))
+        self.assertNotIn('test',str(p.media_description(backup)))
+        self.assertNotIn('path',p.media_description(backup))
+        self.assertFalse(p.bili_media('https://upos-hz-mirrorakam.akamaized.net.evil.test/a.mp4'))
 if __name__=='__main__':unittest.main()
