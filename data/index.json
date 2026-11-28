@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-11-28T15:23:50+08:00",
+  "updated_at": "2026-11-28T19:41:34+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDErZMIEfkTLc9qUSzFWAEc261128.shtml",
@@ -99,9 +99,9 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/9fab21f0810143738a46d579672d2625-65411577-1.jpg",
       "kind": "long",
       "duration": 6179,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-11-28T15:23:50+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -112,9 +112,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/28/5e62804d509c40808914cd076ec8a158-65411445-1.jpg",
       "kind": "highlight",
       "duration": 228,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-11-28T15:23:50+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -133,9 +133,9 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/4de5fbc34b6b4c6f91ad34b9b7d82bd1-65410131-1.jpg",
       "kind": "highlight",
       "duration": 102,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-11-28T15:23:50+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -806,9 +806,11 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/21/66f474515d2c4d539e33474a3d54d762-65218267-1.jpg",
       "kind": "highlight",
       "duration": 117,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:01:46+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-11-28T19:41:34+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/21/VIDEQWDHqo7ZHQ3R5jgV2Ecd261121.shtml",
@@ -817,9 +819,11 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/11/21/e4fae99e9d0242959144b27b9183443d-65218277-1.jpg",
       "kind": "highlight",
       "duration": 60,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:01:46+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-11-28T19:41:34+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/21/VIDE7YWXEIaUEOMkmlD7Jso0261121.shtml",
@@ -900,9 +904,11 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/20/9d551c6549d9411da87c59c1362377fa-65205019-1.jpg",
       "kind": "top",
       "duration": 58,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:01:46+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-11-28T19:41:34+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/11/20/VIDE97HREBzeHnMLlLP1H4bI261120.shtml",
@@ -928,7 +934,7 @@
       "kind": "top",
       "duration": 137,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:01:46+08:00",
+      "checked_at": "2026-11-28T19:41:34+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1082,7 +1088,7 @@
       "kind": "top",
       "duration": 66,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:21:00+08:00",
+      "checked_at": "2026-11-28T19:41:34+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1141,7 +1147,7 @@
       "kind": "top",
       "duration": 68,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:21:00+08:00",
+      "checked_at": "2026-11-28T19:41:34+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1168,7 +1174,7 @@
       "kind": "top",
       "duration": 90,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:21:00+08:00",
+      "checked_at": "2026-11-28T19:41:34+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1211,7 +1217,7 @@
       "kind": "top",
       "duration": 75,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:21:00+08:00",
+      "checked_at": "2026-11-28T19:41:34+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1259,7 +1265,7 @@
       "kind": "highlight",
       "duration": 96,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:21:00+08:00",
+      "checked_at": "2026-11-28T19:41:34+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1270,7 +1276,7 @@
       "kind": "highlight",
       "duration": 205,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:21:00+08:00",
+      "checked_at": "2026-11-28T19:41:34+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1281,7 +1287,7 @@
       "kind": "highlight",
       "duration": 59,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:21:00+08:00",
+      "checked_at": "2026-11-28T19:41:34+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1292,7 +1298,7 @@
       "kind": "highlight",
       "duration": 192,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:21:00+08:00",
+      "checked_at": "2026-11-28T19:41:34+08:00",
       "duration_source": "official_metadata"
     },
     {
