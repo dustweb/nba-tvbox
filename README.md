@@ -78,3 +78,8 @@ P0专项本地检查支持 `--decode` 三位置真实MPEG-TS分片抽样，见 [
 ### 手机实测 HLS 域名修复
 
 最新聚合配置仍是 v1-all-proxy.json。为避免客户端或第三方代理缓存旧配置，新增独立刷新入口： https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/v1-all-r1-proxy.json 。其中央视模块固定到经实际元数据确认的域名修复提交，其余站源不变。实际媒体可达性仍未确认。
+
+
+### R2 手机实测修复入口
+
+新增手机实际返回的央视 CDN 精确域名 hls.cntv.lxdns.com，并修复清单重定向相对路径。聚合入口：https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/v1-all-r2-proxy.json 。不替换上游地址或尝试规避访问限制。R2 仍需设备实际媒体验收，B站和官网站源不变。

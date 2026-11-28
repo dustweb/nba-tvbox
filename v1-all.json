@@ -17,9 +17,9 @@
     },
     {
       "key": "cctv_replay_home",
-      "name": "NBA｜央视长时比赛（域名修复）",
+      "name": "NBA｜央视长时比赛（R2修复）",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/7c92c63d3da43ec8ae532007dcf27684c05cd420/replay_home/cctv.py",
+      "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/b7b6c8e9233afadbf598d5d1d9be6441f71d668d/replay_home/cctv.py",
       "ext": "{\"index_url\":\"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\"}",
       "searchable": 1,
       "quickSearch": 1,
