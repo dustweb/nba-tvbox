@@ -56,6 +56,9 @@ def generate(repo, branch, root=ROOT):
     outputs['native.json'] = copy.deepcopy(direct['sports.json'])
     for name, (source, prefix) in PROXY_CONFIGS.items():
         outputs[name] = rewrite(direct[source], base, prefix)
+    # Separate no-Python diagnostics. Native playback still depends on client M3U support.
+    for name,prefix in (('mp4-test.json',''),('mp4-test-proxy.json','https://gh-proxy.com/'),('mp4-test-ghfast.json','https://ghfast.top/')):
+        outputs[name]={'sites':[],'lives':[{'name':'NBA已解码历史短片（点播测试）','type':0,'url':prefix+base+'data/verified-clips.m3u','playerType':1}]}
     for name, config in outputs.items():
         (root / name).write_text(json.dumps(config, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     return outputs

@@ -28,7 +28,7 @@ def main():
     cutoff=(now-timedelta(days=14)).date().isoformat()
     kept={x['id']:x for x in old.get('items',[]) if espn.verified(x,now) and x['date']>=cutoff}
     states={k:v for k,v in old.get('events',{}).items() if isinstance(v,dict) and v.get('date','')>=cutoff}
-    counts=Counter();status='ok';stop=False;probe_count=0
+    counts=Counter();reasons=Counter();schema=[];status='ok';stop=False;probe_count=0
     # Single-date scoreboard is more portable than a date range.
     # A refusal (401/403/429) stops requests; a malformed-date 400 is recorded.
     event_map={};day_results={}
@@ -48,17 +48,22 @@ def main():
     counts['scoreboard_days_ok']=sum(v=='ok' for v in day_results.values())
     if not counts['scoreboard_days_ok'] and status=='ok':
         status='scoreboard_unavailable'
-    # Revalidate recently kept events after 24h; avoid repeated fetches for empty/denied events.
+    # A schema revision is a one-time metadata recheck; never retry a recorded access denial.
     due=[]
     for e in events:
         checked=espn.date_value(states.get(e['event_id'],{}).get('checked_at'))
-        if not checked or now-checked>=timedelta(hours=24):due.append(e)
+        state=states.get(e['event_id'],{})
+        if state.get('denied') and checked and now-checked<timedelta(hours=24):continue
+        if not checked or now-checked>=timedelta(hours=24) or state.get('schema_revision')!=2:due.append(e)
     for e in due[:max(1,min(args.events,15))]:
         if stop or probe_count>=max(1,min(args.probe,24)):break
         ident=e['event_id']; counts['summaries_attempted']+=1
         try:
             data=espn.get_json(espn.API+'summary?event='+ident,api=True)
-            clips=espn.candidates(e,data)
+            clips=espn.candidates(e,data,reasons)
+            if len(schema)<4 and isinstance(data,dict):
+                videos=data.get('videos')
+                schema.append({'event_id':ident,'summary_fields':sorted(data.keys())[:60],'videos_type':type(videos).__name__,'videos_count':len(videos) if isinstance(videos,list) else None,'first_video_fields':sorted(videos[0].keys())[:60] if isinstance(videos,list) and videos and isinstance(videos[0],dict) else []})
             counts['eligible_candidates']+=len(clips)
             # Drop no-longer-published records for a successfully refreshed event.
             valid_ids={x['id'] for x in clips}
@@ -75,15 +80,17 @@ def main():
                     kept.pop(clip['id'],None);counts[nba.failure_code(exc)]+=1
                     if denied(exc):stop=True;status='media_'+nba.failure_code(exc);break
                 time.sleep(0.3)
-            states[ident]={'date':e['date'],'checked_at':stamp}
+            states[ident]={'date':e['date'],'checked_at':stamp,'schema_revision':2,'denied':stop}
         except Exception as exc:
             counts[nba.failure_code(exc)]+=1
-            if denied(exc):stop=True;status='summary_'+nba.failure_code(exc)
+            if denied(exc):
+                stop=True;status='summary_'+nba.failure_code(exc)
+                states[ident]={'date':e['date'],'checked_at':stamp,'schema_revision':2,'denied':True}
         time.sleep(0.5)
     items=sorted(kept.values(),key=lambda x:(x['date'],x['kind']=='recap',x['duration']),reverse=True)[:300]
     if status=='ok' and not items:status='no_verified_media'
     result={'source':'ESPN public NBA game summaries','status':status,'updated_at':stamp,'items':items,'events':states}
-    health={'checked_at':stamp,'status':status,'verified_mp4':len(items),'categories':dict(Counter(x['kind'] for x in items)),'counts':dict(counts),'scoreboard_days':day_results,'decode_sample':'not_requested','note':'MP4 header and optional short decode are cloud checks, not TV acceptance.'}
+    health={'checked_at':stamp,'status':status,'verified_mp4':len(items),'categories':dict(Counter(x['kind'] for x in items)),'counts':dict(counts),'scoreboard_days':day_results,'filter_reasons':dict(reasons),'summary_schema':schema,'decode_sample':'not_requested','note':'MP4 header and optional short decode are cloud checks, not TV acceptance.'}
     if args.decode and items:
         health['decode_sample']=decode_sample(items[0]['url'])
     write_json(path,result);write_json(ROOT/'data/espn-health.json',health)

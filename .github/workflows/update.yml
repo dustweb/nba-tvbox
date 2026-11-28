@@ -32,6 +32,9 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: Refresh ESPN public highlights
         run: python scripts/update_espn.py --decode
+      - name: Decode official NBA MP4 and generate test playlist
+        if: github.event_name != 'schedule'
+        run: python scripts/verify_clips.py
       - name: Refresh CCTV index
         id: cctv
         continue-on-error: true
@@ -50,7 +53,7 @@ jobs:
           python scripts/configure.py "$REPO" "$BRANCH"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/index.json data/health.json data/native-health.json data/clips-health.json data/espn.json data/espn-health.json tvbox.json tvbox-legacy.json sports.json sports-proxy.json sports-ghfast.json tvbox-proxy.json tvbox-ghfast.json native.json native-proxy.json native-ghfast.json
+          git add data/index.json data/health.json data/native-health.json data/clips-health.json data/espn.json data/espn-health.json data/decode-health.json data/verified-clips.m3u mp4-test.json mp4-test-proxy.json mp4-test-ghfast.json tvbox.json tvbox-legacy.json sports.json sports-proxy.json sports-ghfast.json tvbox-proxy.json tvbox-ghfast.json native.json native-proxy.json native-ghfast.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public NBA video catalogue'
             git push

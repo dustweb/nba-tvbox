@@ -1,0 +1,65 @@
+"""Verify public NBA newsroom media by decoding real frames. Build a static test M3U.
+No media downloads saved, no bypass, no user credentials; stop on access denial.
+"""
+import json,re,shutil,subprocess,sys
+from datetime import datetime,timezone
+from pathlib import Path
+from urllib.parse import urlsplit
+from urllib.request import Request,build_opener
+from urllib.error import HTTPError
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
+from spider import official_clips,espn,nba
+from scripts.update import write_json
+
+def allowed(url):
+    try:
+        p=urlsplit(url)
+        return p.scheme=='https' and p.hostname=='cdn.nba.com' and p.port in (None,443) and not p.username and not p.password and not p.query and not p.fragment and bool(re.fullmatch(r'/manage/\d{4}/\d{2}/[^/]+\.mp4',p.path,re.I))
+    except (ValueError,TypeError):return False
+
+def check_header(url):
+    if not allowed(url):raise ValueError('Unexpected newsroom MP4 URL')
+    req=Request(url,headers={'User-Agent':'NBA-TVBox/1.0 public video test','Range':'bytes=0-4095'})
+    with build_opener(espn.SafeRedirect(allowed)).open(req,timeout=12) as response:
+        if response.status not in (200,206):return False
+        if response.headers.get_content_type() not in ('video/mp4','application/octet-stream','video/quicktime'):return False
+        b=response.read(4096)
+        return len(b)>=12 and b[4:8]==b'ftyp'
+
+def decode(url):
+    if not allowed(url):raise ValueError('Unexpected newsroom MP4 URL')
+    if not shutil.which('ffmpeg'):return {'status':'ffmpeg_missing','frames':0}
+    try:
+        r=subprocess.run(['ffmpeg','-nostdin','-v','error','-rw_timeout','8000000','-protocol_whitelist','https,tls,tcp,crypto','-i',url,'-map','0:v:0','-frames:v','12','-progress','pipe:1','-f','null','-'],capture_output=True,text=True,timeout=25)
+        frames=max([int(x) for x in re.findall(r'^frame=\s*(\d+)',r.stdout,re.M)]+[0])
+        return {'status':'decode_ok' if r.returncode==0 and frames>0 else 'decode_failed','frames':frames}
+    except subprocess.TimeoutExpired:return {'status':'decode_timeout','frames':0}
+
+def playlist(items):
+    lines=['#EXTM3U']
+    for item in items:
+        if item.get('status')!='decode_ok' or not allowed(item.get('url','')):continue
+        title=str(item['title']).replace('\r',' ').replace('\n',' ').replace(',','，')
+        lines.extend(['#EXTINF:-1 group-title="NBA官网历史短片（非直播）",'+title,item['url']])
+    return '\n'.join(lines)+'\n'
+
+def main():
+    rows=[];verified=[]
+    for item in official_clips.CLIPS:
+        row={'id':item['id'],'title':item['title'],'status':'unknown','frames':0}
+        try:
+            if check_header(item['url']):
+                row.update(decode(item['url']))
+                if row['status']=='decode_ok':verified.append({**row,'url':item['url']})
+            else:row['status']='invalid_mp4_header'
+        except Exception as exc:
+            row['status']=nba.failure_code(exc)
+        rows.append(row)
+        if row['status'] in ('http_401','http_403','http_429'):break
+    report={'checked_at':datetime.now(timezone.utc).isoformat(timespec='seconds'),'decoded_count':len(verified),'items':rows,'note':'Decoded first 12 frames or fewer if clip ends; not complete video or TV acceptance.'}
+    write_json(ROOT/'data/decode-health.json',report)
+    path=ROOT/'data/verified-clips.m3u'
+    tmp=path.with_suffix('.tmp');tmp.write_text(playlist(verified),encoding='utf-8');tmp.replace(path)
+    print(json.dumps(report,ensure_ascii=False))
+if __name__=='__main__':main()

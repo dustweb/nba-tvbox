@@ -1,4 +1,4 @@
-# NBA-TVBox 1.0.0-rc.6
+# NBA-TVBox 1.0.0-rc.7
 
 面向安卓电视的 NBA 比赛录像与集锦聚合仓库。此版本为**完整部署候选版，电视端验收尚未完成**；不把目录、视频地址或云端清单可用等同于真机可播。
 
@@ -111,3 +111,14 @@ Actions 每两小时更新央视30天视频索引。YouTube 自动采集已停�
 央视、央视频的未通过的直连仍保持原有状态，不添加未经确认的完整录像来源。ESPN 接入的目的为近期集锦，不提供完整赛事回放。
 
 rc.6：ESPN 首轮日期范围查询返回400，改用逐日查询并记录各日期状态，若被拒绝则停止访问；不填入未经验证的媒体。
+
+## rc.7：原生播放器的实际解码验收及ESPN排查
+
+ESPN 逐日赛事查询已成功，但rc.6未筛出可验证媒体。本版记录原始视频字段类型、数量和淘汰原因，不降低登录、版权、地域及DRM限制筛选标准，也不尝试绕过拒绝。仅非定时更新时对历史短片执行短时解码检查（至少1帧，最多12帧），无视频文件持久化。
+
+- 解码报告：https://github.com/dustweb/nba-tvbox/blob/main/data/decode-health.json
+- 独立M3U（VLC或支持M3U网络播放列表的电视客户端）：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/verified-clips.m3u
+- TVBox无Python模块测试配置：https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/mp4-test-proxy.json
+- 备用：https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/mp4-test-ghfast.json
+
+测试配置是TVBox直播列表兼容性测试，实际内容均为历史点播短片，不是直播，更不是全场录像。只将云端解码成功的媒体写入M3U；真实电视是否支持M3U中的MP4仍需验收。原生点播三站源保持不变。央视和ESPN近期媒体若无有效地址则不宣称已突破。

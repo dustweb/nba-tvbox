@@ -1,0 +1,11 @@
+{
+  "sites": [],
+  "lives": [
+    {
+      "name": "NBA已解码历史短片（点播测试）",
+      "type": 0,
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/verified-clips.m3u",
+      "playerType": 1
+    }
+  ]
+}

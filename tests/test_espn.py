@@ -52,4 +52,18 @@ class TestESPN(unittest.TestCase):
             with patch.object(espn,'build_opener') as o:
                 o.return_value.open.return_value=Response(body)
                 self.assertEqual(espn.mp4_header(URL),expect)
+    def test_filter_diagnostics(self):
+        reasons={}
+        self.assertEqual(espn.candidates(EVENT,{},reasons),[])
+        self.assertEqual(reasons['videos_missing_or_not_list'],1)
+        espn.candidates(EVENT,{'videos':[]},reasons)
+        self.assertEqual(reasons['videos_empty'],1)
+        x=espn.candidates(EVENT,{'videos':[video(premium=True),video(duration=0),video(links={}),video(links={'source':{'href':'https://example.org/not.mp4'}}),video()]},reasons)
+        self.assertEqual(len(x),1)
+        self.assertEqual(reasons['videos_seen'],5)
+        self.assertEqual(reasons['explicit_access_restriction'],1)
+        self.assertEqual(reasons['duration_outside_short_clip_range'],1)
+        self.assertEqual(reasons['missing_source'],1)
+        self.assertEqual(reasons['no_unrestricted_https_mp4'],1)
+        self.assertEqual(reasons['accepted_candidate'],1)
 if __name__=='__main__':unittest.main()

@@ -105,26 +105,49 @@ def completed_events(payload):
     return sorted(events,key=lambda e:e['date'],reverse=True)
 
 
-def candidates(event,payload):
+def candidates(event,payload,diagnostics=None):
+    # Diagnostics expose field names and rejection counts only, not media or auth data.
+    counts=diagnostics if diagnostics is not None else {}
+    def count(key):
+        counts[key]=counts.get(key,0)+1
     out=[]
-    for v in payload.get('videos',[]):
-        if not isinstance(v,dict) or not unrestricted(v): continue
+    if not isinstance(payload,dict):
+        count('summary_not_object');return out
+    videos=payload.get('videos')
+    if not isinstance(videos,list):
+        count('videos_missing_or_not_list');return out
+    if not videos:count('videos_empty')
+    for v in videos:
+        count('videos_seen')
+        if not isinstance(v,dict):
+            count('video_not_object');continue
+        if not unrestricted(v):
+            count('explicit_access_restriction');continue
         ident=str(v.get('id','')); headline=v.get('headline') or ''
-        if not re.fullmatch(r'\d{5,15}',ident) or not isinstance(headline,str) or not headline: continue
+        if not re.fullmatch(r'\d{5,15}',ident) or not isinstance(headline,str) or not headline:
+            count('missing_id_or_title');continue
         try: duration=int(v.get('duration',0))
-        except (TypeError,ValueError): continue
+        except (TypeError,ValueError):
+            count('invalid_duration');continue
         # This site is for short highlights, never full games or live streams.
-        if not 5<=duration<=1800: continue
+        if not 5<=duration<=1800:
+            count('duration_outside_short_clip_range');continue
         published=date_value(v.get('originalPublishDate') or v.get('lastModified'))
         expiry=date_value(v.get('expirationDate') or v.get('expires'))
-        if expiry and expiry<=datetime.now(timezone.utc): continue
-        if published and abs((published.date()-datetime.fromisoformat(event['date']).date()).days)>3: continue
-        source=(v.get('links') or {}).get('source') or {}
-        if not isinstance(source,dict): continue
+        if expiry and expiry<=datetime.now(timezone.utc):
+            count('expired');continue
+        if published and abs((published.date()-datetime.fromisoformat(event['date']).date()).days)>3:
+            count('outside_event_date_window');continue
+        links=v.get('links') or {}
+        source=links.get('source') if isinstance(links,dict) else None
+        if not isinstance(source,dict):
+            count('missing_source');continue
         hd=source.get('HD') or {}
         urls=[hd.get('href') if isinstance(hd,dict) else None,source.get('href')]
         media=next((u for u in urls if valid_media(u)),None)
-        if not media: continue
+        if not media:
+            count('no_unrestricted_https_mp4');continue
+        count('accepted_candidate')
         kind='recap' if re.search(r'\b(?:game highlights|game recap|full highlights|full game highlights)\b',headline,re.I) else 'clip'
         out.append({'id':ident,'event_id':event['event_id'],'date':event['date'],'teams':event['teams'],
                     'title':headline[:240],'kind':kind,'duration':duration,'url':media,
