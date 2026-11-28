@@ -75,8 +75,13 @@ def restricted(data):
         if data.get(k):return True
     return False
 
+def metadata_objects(data):
+    if not isinstance(data,dict):return []
+    payload=data.get('data') if isinstance(data.get('data'),dict) else {}
+    return [obj for obj in (data,data.get('video'),payload,payload.get('video')) if isinstance(obj,dict)]
+
 def duration(data):
-    for obj in (data,data.get('video'),data.get('data')):
+    for obj in metadata_objects(data):
         if not isinstance(obj,dict):continue
         for k in ('totalLength','duration','total_length'):
             try:
@@ -99,7 +104,58 @@ def candidates(payload):
         out[x['url']]={'url':x['url'],'title':x['title'][:200],'duration':n,'date':d}
     return sorted(out.values(),key=lambda x:x['date'],reverse=True)
 
-def resolve(item):
+def hls_fields(data):
+    return [('root' if i==0 else name,obj.get('hls_url')) for i,(name,obj) in enumerate(
+        [('root',data),('video',data.get('video')),('data',data.get('data')),('data.video',(data.get('data') or {}).get('video') if isinstance(data.get('data'),dict) else None)])
+        if isinstance(obj,dict) and 'hls_url' in obj]
+
+def hls_description(value):
+    # No path, signed query, credentials or complete URL in diagnostics.
+    if not isinstance(value,str):return {'state':'invalid_type'}
+    u=value.strip()
+    if not u:return {'state':'empty'}
+    try:
+        p=urlsplit(u)
+        host=p.hostname or ''
+        if not re.fullmatch(r'[a-z0-9.-]{1,253}',host):host='unknown'
+        scheme=p.scheme if p.scheme in ('https','http','') else 'other'
+        ext='m3u8' if p.path.lower().endswith('.m3u8') else 'other'
+        state='approved' if media_origin(u) and ext=='m3u8' else 'invalid_format' if ext!='m3u8' else 'origin_not_approved'
+        return {'state':state,'scheme':scheme or 'relative','host':host,'format':ext,'has_query':bool(p.query),'had_outer_whitespace':u!=value}
+    except ValueError:return {'state':'invalid_url'}
+
+def hls_diagnostics(data):
+    return [{'field':name,**hls_description(value)} for name,value in hls_fields(data)]
+
+class HlsSelectionError(ValueError):
+    def __init__(self,code,description):
+        self.code=code;self.description=description
+        super().__init__(code)
+
+def choose_hls(data):
+    fields=hls_fields(data)
+    for name,value in fields:
+        if isinstance(value,str):
+            u=value.strip()
+            if media_origin(u) and urlsplit(u).path.lower().endswith('.m3u8'):
+                return u
+    reports=hls_diagnostics(data)
+    if not reports or all(x['state'] in ('empty','invalid_type') for x in reports):
+        raise HlsSelectionError('hls_missing',{})
+    # Explain the actual failed validation, without trying a different host or protocol.
+    d=next((x for x in reports if x['state'] not in ('empty','invalid_type')),reports[0])
+    code='hls_'+d['state']
+    if d.get('scheme')=='http' and d.get('format')=='m3u8':code='hls_http_not_supported'
+    raise HlsSelectionError(code,d)
+
+def diagnostic_label(exc):
+    if isinstance(exc,HlsSelectionError):
+        d=exc.description
+        reason={'hls_missing':'未返回HLS地址','hls_http_not_supported':'返回HTTP地址，未获当前安全策略许可','hls_origin_not_approved':'CDN地址未核验','hls_invalid_format':'返回格式非M3U8','hls_invalid_url':'媒体地址无效'}.get(exc.code,exc.code)
+        return reason+('｜'+d.get('scheme','')+' '+d.get('host','') if d.get('host') else '')
+    return status(exc)
+
+def fetch_metadata(item):
     page=item['url']
     if not official_page(page):raise ValueError('invalid_page')
     html=read_text(page,metadata_origin)
@@ -109,14 +165,14 @@ def resolve(item):
     if not m:raise ValueError('missing_guid')
     data=json.loads(read_text(API+'?'+urlencode({'pid':m.group(1)}),metadata_origin))
     if not isinstance(data,dict) or str(data.get('status'))!='001':raise ValueError('provider_metadata_unavailable')
-    video=data.get('video') if isinstance(data.get('video'),dict) else {}
-    payload=data.get('data') if isinstance(data.get('data'),dict) else {}
-    if any(restricted(x) for x in (data,video,payload)):raise ValueError('provider_restricted')
+    if any(restricted(x) for x in metadata_objects(data)):raise ValueError('provider_restricted')
     n=duration(data)
     if n<MIN_SECONDS or abs(n-item['duration'])>max(120,item['duration']*.10):raise ValueError('duration_changed_or_short')
-    u=data.get('hls_url') or video.get('hls_url') or payload.get('hls_url')
-    if not media_origin(u) or not urlsplit(u).path.lower().endswith('.m3u8'):raise ValueError('no_approved_public_hls')
-    return u,n
+    return data,n
+
+def resolve(item):
+    data,n=fetch_metadata(item)
+    return choose_hls(data),n
 
 def manifest(url,expected,fetch=None,include_segments=False):
     """Only clear, finite HLS VOD and an original provider variant; no segments
@@ -215,7 +271,7 @@ class Spider(BaseSpider):
             return {'parse':0,'jx':0,'url':result['url'],'format':'application/x-mpegURL','header':dict(HEADERS)}
         except Exception as exc:
             if refused(exc) or status(exc) in ('page_region_restricted','provider_restricted','encrypted_or_restricted_hls'):self._blocked=True
-            return {'parse':0,'jx':0,'url':'','msg':'央视本地验收失败：'+status(exc)}
+            return {'parse':0,'jx':0,'url':'','msg':'央视本地验收失败：'+diagnostic_label(exc)}
     def action(self,action):return {'msg':'本源无网页操作'}
     def isVideoFormat(self,url):return bool(media_origin(url) and urlsplit(url).path.lower().endswith('.m3u8'))
     def manualVideoCheck(self):return False

@@ -34,4 +34,23 @@ class Tests(unittest.TestCase):
             self.assertIn('本地',s.detailContent([URL])['list'][0]['vod_play_from'])
             self.assertEqual(s.playerContent('',URL,[])['url'],HLS)
             self.assertEqual(s.playerContent('','unknown',[])['url'],'')
+    def test_hls_field_shapes_and_whitespace(self):
+        self.assertEqual(c.choose_hls({'hls_url':' \n'+HLS+' \r\n'}),HLS)
+        self.assertEqual(c.choose_hls({'data':{'video':{'hls_url':HLS}}}),HLS)
+        self.assertEqual(c.choose_hls({'hls_url':'','video':{'hls_url':HLS}}),HLS)
+    def test_diagnostic_no_signed_url(self):
+        with self.assertRaises(c.HlsSelectionError) as got:
+            c.choose_hls({'hls_url':'https://unknown.example/video.m3u8?token=secret'})
+        e=got.exception
+        self.assertEqual(e.code,'hls_origin_not_approved')
+        self.assertEqual(e.description['host'],'unknown.example')
+        self.assertNotIn('secret',c.diagnostic_label(e))
+        self.assertNotIn('/video.m3u8',str(e.description))
+        with self.assertRaises(c.HlsSelectionError) as got:c.choose_hls({'hls_url':'http://hls.cntv.kcdnvip.com/video.m3u8'})
+        self.assertEqual(got.exception.code,'hls_http_not_supported')
+    def test_nested_restrictions(self):
+        data={'status':'001','duration':6179,'data':{'video':{'hls_url':HLS,'drm':True}}}
+        import json
+        with patch.object(c,'read_text',side_effect=['var guid = "'+'a'*32+'";',json.dumps(data)]):
+            with self.assertRaisesRegex(ValueError,'provider_restricted'):c.fetch_metadata(X)
 if __name__=='__main__':unittest.main()

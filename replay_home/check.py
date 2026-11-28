@@ -28,6 +28,7 @@ def main():
                 row['status']='three_segment_decode_ok'
         except Exception as e:
             row['status']=cctv.status(e)
+            if isinstance(e,cctv.HlsSelectionError):row['media_description']=e.description
             result['samples'].append(row)
             if cctv.refused(e) or row['status'] in ('page_region_restricted','provider_restricted','encrypted_or_restricted_hls'):break
             continue
