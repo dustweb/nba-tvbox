@@ -57,4 +57,19 @@ class Tests(unittest.TestCase):
         old={BV:{'status':'decode_failed','checked_at':now.isoformat()}}
         self.assertEqual(u.plan({x['bvid']:x for x in (a,b,c)},old,{},now,2),[b['bvid'],c['bvid']])
         self.assertNotIn(BV,u.plan({BV:a},old,{},now,2))
+    def test_fragment_not_game(self):
+        self.assertEqual(o.classify('尼克斯逆转马刺 绝命封盖',61),'fragment')
+        self.assertEqual(o.classify('湖人VS勇士 比赛集锦',180),'game')
+    def test_archive_cursor(self):
+        from bili import update as u
+        g={'type':'seasons_list','id':77,'name':'十佳球','total':49}
+        self.assertEqual(u.archive_plan([g],{},1)[0][1],2)
+        self.assertEqual(u.archive_plan([g],{'seasons_list:77':{'next_page':3,'last_read':'2026-11-28'}},1)[0][1],3)
+    def test_decode_denial_stop(self):
+        from bili import update as u
+        from types import SimpleNamespace
+        from urllib.error import HTTPError
+        with patch.object(u.shutil,'which',return_value='/usr/bin/ffmpeg'),patch.object(u.subprocess,'run',return_value=SimpleNamespace(stdout='',stderr='HTTP error 403 Forbidden',returncode=1)):
+            with self.assertRaises(HTTPError) as exc:u.decode(MEDIA,BV)
+            self.assertTrue(u.denied(exc.exception))
 if __name__=='__main__':unittest.main()

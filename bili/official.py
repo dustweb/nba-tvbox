@@ -17,7 +17,7 @@ API='https://api.bilibili.com'
 DEFAULT_INDEX='https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/bili-nba.json'
 AGENT='NBA-TVBox/1.0 public NBA viewer'
 TEAMS=['老鹰','凯尔特人','篮网','黄蜂','公牛','骑士','独行侠','掘金','活塞','勇士','火箭','步行者','快船','湖人','灰熊','热火','雄鹿','森林狼','鹈鹕','尼克斯','雷霆','魔术','76人','太阳','开拓者','国王','马刺','猛龙','爵士','奇才']
-CLASSES=[('recent','近30天官方视频'),('game','单场比赛集锦'),('replay','长时比赛回放候选'),('top','十佳球与五佳球'),('highlight','球星及其他集锦'),('all','全部公开NBA视频')]
+CLASSES=[('recent','近30天官方视频'),('game','比赛集锦候选'),('fragment','单场比赛片段'),('replay','长时比赛回放候选'),('top','十佳球与五佳球'),('highlight','球星及其他集锦'),('all','全部公开NBA视频')]
 
 class ApiError(Exception):
     def __init__(self,code):
@@ -74,7 +74,9 @@ def classify(title,duration):
     if re.search(r'十佳球|五佳球|10佳球|5佳球|TOP\s*10|TOP\s*5',title,re.I):return 'top'
     if n>=4200 and re.search(r'全场|整场|完整|经典比赛|经典回放|比赛回放',title) and not re.search(r'集锦|高光|速看|解说|混剪',title):return 'replay'
     teams=[t for t in TEAMS if t in title]
-    if 60<=n<=1800 and len(teams)>=2 and re.search(r'集锦|回顾|战胜|逆转|绝杀|力克|大胜|险胜|VS|对阵|击败',title,re.I):return 'game'
+    if 60<=n<=1800 and len(teams)>=2:
+        if re.search(r'全场集锦|比赛集锦|赛事集锦|比赛回顾|赛事回顾|全场回顾',title) and not re.search(r'个人|单节|名场面|慢镜|绝杀片段|单回合',title):return 'game'
+        if re.search(r'集锦|回顾|战胜|逆转|绝杀|力克|大胜|险胜|VS|对阵|击败',title,re.I):return 'fragment'
     if n<=1800 and re.search(r'集锦|回顾|高光|精彩|名场面|盘点|合集|瞬间|扣篮|隔扣|三分|NBA|比赛',title,re.I):return 'highlight'
     return 'other'
 
@@ -170,8 +172,9 @@ def collection_archive(mid,group,page=1):
 def verified(x,now=None):
     if not isinstance(x,dict) or x.get('status')!='decode_ok' or not isinstance(x.get('frames'),int) or x['frames']<1:return False
     if not valid_bv(x.get('bvid')) or x.get('id')!=x['bvid'] or x.get('source')!=page_url(x['bvid']):return False
+    if not isinstance(x.get('pubdate'),int):return False
     if not isinstance(x.get('title'),str) or not isinstance(x.get('owner_mid'),int) or x['owner_mid']<=0 or not isinstance(x.get('cid'),int) or x['cid']<=0:return False
-    if not isinstance(x.get('duration'),int) or not 5<=x['duration']<=14400 or x.get('kind') not in ('highlight','replay','other','game','top'):return False
+    if not isinstance(x.get('duration'),int) or not 5<=x['duration']<=14400 or x.get('kind') not in ('highlight','replay','other','game','top','fragment'):return False
     try:
         stamp=datetime.fromisoformat(x['checked_at'].replace('Z','+00:00'))
         d=datetime.fromisoformat(x['date']).date()
@@ -193,7 +196,7 @@ def card(x,spoiler=True):
     if spoiler:
         teams=[t for t in TEAMS if t in title]
         kind=classify(title,x['duration'])
-        label={'highlight':'官方集锦','replay':'长时比赛回放候选','game':'单场比赛集锦','top':'精彩进球排行','other':'官方NBA视频'}[kind]
+        label={'highlight':'官方集锦','replay':'长时比赛回放候选','game':'比赛集锦候选','fragment':'单场比赛片段','top':'精彩进球排行','other':'官方NBA视频'}[kind]
         players=[p for p in ('库里','詹姆斯','东契奇','约基奇','文班亚马','文班','威少','爱德华兹','杜兰特','哈登','字母哥','恩比德','塔图姆','亚历山大','普拉姆利') if p in title]
         if not teams and not players:
             # Keep the topic when there is no identifiable matchup; hide scores/results.

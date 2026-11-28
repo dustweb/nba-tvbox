@@ -22,9 +22,14 @@ def decode(url,bvid):
     if not shutil.which('ffmpeg'):raise RuntimeError('FFmpeg required')
     try:
         r=subprocess.run(['ffmpeg','-nostdin','-v','error','-rw_timeout','8000000','-protocol_whitelist','https,tls,tcp,crypto','-user_agent',o.AGENT,'-headers','Referer: '+o.page_url(bvid)+'\r\n','-i',url,'-map','0:v:0','-frames:v','12','-progress','pipe:1','-f','null','-'],capture_output=True,text=True,timeout=25)
+        # Do not log ffmpeg output: stderr can contain temporary media URLs.
+        if re.search(r'(?:HTTP error|Server returned)\s+(401|403|412|429)\b',r.stderr or '',re.I):
+            m=re.search(r'(?:HTTP error|Server returned)\s+(401|403|412|429)\b',r.stderr,re.I)
+            raise HTTPError('',int(m.group(1)),'media access refused',None,None)
         n=max([int(s) for s in re.findall(r'^frame=\s*(\d+)',r.stdout,re.M)]+[0])
-        return n if r.returncode==0 else 0
-    except subprocess.TimeoutExpired:return 0
+        if r.returncode!=0 or n<=0:raise ValueError('decode_failed')
+        return n
+    except subprocess.TimeoutExpired:raise ValueError('decode_timeout')
 
 def atomic(path,obj):
     tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');tmp.replace(path)
@@ -61,7 +66,24 @@ def plan(candidates,states,items,now,limit):
     recheck=due[:min(2,limit)]
     return recheck+selected[:max(0,limit-len(recheck))]
 
-def discover(mid,report):
+def archive_plan(groups,progress,budget):
+    def key(g):return g['type']+':'+str(g['id'])
+    def order(g):
+        state=progress.get(key(g),{})
+        return (state.get('last_read',''),0 if re.search(r'回放|经典|全场|整场|十佳|五佳|比赛',g['name']) else 1)
+    selected=[]
+    for g in sorted(groups,key=order)[:budget]:
+        state=progress.get(key(g),{})
+        limit=max(1,min(10,(int(g['total'] or 0)+19)//20))
+        p=state.get('next_page',1)
+        if not isinstance(p,int) or not 1<=p<=limit:p=1
+        # Use page 2 first for large collections, because list discovery already returns the newest entries.
+        if not state and limit>1:p=2
+        selected.append((g,p))
+    return selected
+
+def discover(mid,report,progress=None):
+    progress=progress if progress is not None else {}
     candidates={};groups=[]
     first=o.collection_list(mid)
     candidates.update(o.collection_records(mid,first))
@@ -78,18 +100,29 @@ def discover(mid,report):
     def priority(g):
         return (0 if re.search(r'回放|经典|全场|整场',g['name']) else 1 if re.search(r'赛后|比赛|集锦|十佳|五佳',g['name']) else 2,-len(g['archives']))
     valid_groups=[g for g in groups if isinstance(g['id'],int) and g['id']>0]
+    valid_groups=list({g['type']+':'+str(g['id']):g for g in valid_groups}.values())
     valid_groups.sort(key=priority)
     report['collections_found']=[{'type':g['type'],'id':g['id'],'name':g['name'],'total':g['total']} for g in valid_groups[:24]]
     report['archive_pages']=[]
-    # Bounded additional archive reads. Do not retry any refusal or switch to another endpoint.
-    for g in valid_groups[:3]:
+    # Always refresh the daily Top 10 first page if present; rotate deeper pages across the remaining budget.
+    daily=next((g for g in valid_groups if re.search(r'十佳球|五佳球',g['name'])),None)
+    tasks=[]
+    if daily:tasks.append((daily,1,False))
+    for g,page in archive_plan(valid_groups,progress,3):
+        if not any(x['id']==g['id'] and p==page for x,p,_ in tasks):tasks.append((g,page,True))
+    for g,page,advance in tasks[:4]:
+        key=g['type']+':'+str(g['id'])
         try:
             time.sleep(.6)
-            data=o.collection_archive(mid,g,1)
-            candidates.update(o.archive_records(data.get('archives')))
-            report['archive_pages'].append({'name':g['name'],'page':1,'status':'ok','count':len(data.get('archives') or [])})
+            data=o.collection_archive(mid,g,page)
+            archives=data.get('archives') or []
+            candidates.update(o.archive_records(archives))
+            report['archive_pages'].append({'name':g['name'],'page':page,'status':'ok','count':len(archives)})
+            if advance:
+                max_page=max(1,min(10,(int(g['total'] or 0)+19)//20))
+                progress[key]={'next_page':page+1 if page<max_page and len(archives)>=20 else 1,'last_read':datetime.now(timezone.utc).isoformat(timespec='seconds')}
         except Exception as exc:
-            report['archive_pages'].append({'name':g['name'],'page':1,'status':error(exc)})
+            report['archive_pages'].append({'name':g['name'],'page':page,'status':error(exc)})
             if denied(exc):
                 report['collections']='partial_'+error(exc)
                 return candidates,True
@@ -108,7 +141,10 @@ def main():
     limit=max(1,min(args.limit,12))
     path=ROOT/'data/bili-nba.json';state_path=ROOT/'data/bili-state.json'
     old=load(path,{});last=load(ROOT/'data/bili-health.json',{})
-    states=load(state_path,{}).get('checks',{})
+    previous_state=load(state_path,{})
+    states=previous_state.get('checks',{})
+    progress=previous_state.get('archive_progress',{})
+    if not isinstance(progress,dict):progress={}
     if not isinstance(states,dict):states={}
     items={x['bvid']:x for x in old.get('items',[]) if o.verified(x) and x['owner_mid']==o.OFFICIAL_MID}
     if not states:
@@ -120,9 +156,9 @@ def main():
     stopped=False
     try:
         report['collections']='ok'
-        candidates,stopped=discover(mid,report)
+        candidates,stopped=discover(mid,report,progress)
         report['candidate_count']=len(candidates)
-        report['candidate_kinds']={k:sum(x['kind']==k for x in candidates.values()) for k in ('replay','game','top','highlight','other')}
+        report['candidate_kinds']={k:sum(x['kind']==k for x in candidates.values()) for k in ('replay','game','fragment','top','highlight','other')}
         for bv in ([] if stopped else plan(candidates,states,items,now,limit)):
             time.sleep(.6)
             entry={'bvid':bv,'status':'unknown'}
@@ -145,21 +181,32 @@ def main():
             report['samples'].append(entry)
             if stopped:break
         if not stopped:
-            try:inspect_classic(report)
-            except Exception as exc:report['classic_metadata']={'bvid':'BV1pDGy6cE1n','status':error(exc)}
+            # Preserve the known classic rights audit; separately check a team sample once.
+            report['classic_metadata']=last.get('classic_metadata',{'status':'not_checked'})
+            team=last.get('team_metadata',{})
+            if not team or elapsed(now,team.get('checked_at'))>=timedelta(days=7):
+                try:
+                    bv='BV1iAgY61E9y'
+                    v=o.view(bv);owner=v.get('owner') or {};rights=v.get('rights') or {}
+                    team={'bvid':bv,'owner':owner.get('name'),'owner_mid':owner.get('mid'),'title':v.get('title'),'duration':v.get('duration'),'no_reprint':bool(rights.get('no_reprint')),'restricted':o.restricted(v) or o.restricted(rights),'checked_at':stamp,'status':'metadata_only_identity_review'}
+                except Exception as exc:team={'bvid':'BV1iAgY61E9y','status':error(exc),'checked_at':stamp}
+            report['team_metadata']=team
         report['status']='upstream_stopped' if stopped else 'ok' if items else 'no_verified_media'
     except Exception as exc:
         report['status']=error(exc);report['collections']=error(exc)
     rows=sorted(items.values(),key=lambda x:x['pubdate'],reverse=True)[:150]
+    for x in rows:x['kind']=o.classify(x['title'],x['duration'])
     report['verified']=len(rows);report['added']=len(set(x['bvid'] for x in rows)-before)
     report['recent']=sum(o.recent(x) for x in rows)
     report['long_replay_candidates']=sum(o.classify(x['title'],x['duration'])=='replay' for x in rows)
-    report['game_highlights']=sum(o.classify(x['title'],x['duration'])=='game' for x in rows)
+    report['game_highlights']=sum(x['kind']=='game' for x in rows)
+    report['game_fragments']=sum(x['kind']=='fragment' for x in rows)
+    report['archive_cursor_count']=len(progress)
     report['previously_verified']=len(before)
     report['note']='Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.'
     states={k:v for k,v in states.items() if o.valid_bv(k) and elapsed(now,v.get('checked_at'))<timedelta(days=60)}
     atomic(path,{'updated_at':stamp,'owner_mid':mid,'items':rows})
-    atomic(state_path,{'updated_at':stamp,'checks':states})
+    atomic(state_path,{'updated_at':stamp,'checks':states,'archive_progress':progress})
     atomic(ROOT/'data/bili-health.json',report)
     print(json.dumps(report,ensure_ascii=False))
 if __name__=='__main__':main()

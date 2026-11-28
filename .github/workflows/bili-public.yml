@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '20 4 * * *'
+    - cron: '20 16 * * *'
   push:
     branches: [main]
     paths:
