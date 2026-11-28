@@ -1,15 +1,34 @@
 {
-  "checked_at": "2026-11-28T07:54:36+00:00",
+  "checked_at": "2026-11-28T07:55:24+00:00",
   "bilibili": {
     "sample_bvid": "BV1xyGc6LEkJ",
     "source": "https://www.bilibili.com/video/BV1xyGc6LEkJ/",
-    "status": "media_unverified",
+    "status": "anonymous_header_ok",
     "metadata": "ok",
-    "media": "unapproved_media",
+    "media": "mp4_header_ok",
     "owner_name": "NBA",
     "duration": 599,
     "published_at": 1785495600,
-    "segments": 1
+    "segments": 1,
+    "advertised_media": [
+      {
+        "scheme": "https",
+        "host": "upos-hz-mirrorakam.akamaized.net",
+        "port": null,
+        "extension": ".mp4",
+        "has_query": true,
+        "accepted": true
+      },
+      {
+        "scheme": "https",
+        "host": "upos-sz-mirrorcosov.bilivideo.com",
+        "port": null,
+        "extension": ".mp4",
+        "has_query": true,
+        "accepted": true
+      }
+    ],
+    "returned_format": "mp4"
   },
   "nba_stats": {
     "status": "http_403",
