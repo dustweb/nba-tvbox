@@ -1,7 +1,7 @@
 {
   "source": "ESPN public NBA game summaries",
-  "status": "awaiting_probe",
-  "updated_at": null,
+  "status": "http_400",
+  "updated_at": "2026-11-28T05:41:52+00:00",
   "items": [],
   "events": {}
 }
