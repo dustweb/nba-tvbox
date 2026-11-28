@@ -1,6 +1,7 @@
 {
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWJ2lWNubArHWmf3FIHbfcQ",
-  "status": "not_checked",
+  "status": "unavailable",
   "updated_at": null,
+  "checked_at": "2026-11-28T04:47:25+00:00",
   "items": []
 }
