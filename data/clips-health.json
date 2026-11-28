@@ -1,4 +1,31 @@
 {
-  "status": "awaiting_probe",
-  "note": "Historical official MP4 clips, not current NBA full game replays."
+  "cctv": [],
+  "official_clips": [
+    {
+      "id": "klay",
+      "title": "汤普森比赛三分片段",
+      "status": "head_ok"
+    },
+    {
+      "id": "hawks_challenge",
+      "title": "湖人对老鹰比赛片段（一）",
+      "status": "head_ok"
+    },
+    {
+      "id": "luka",
+      "title": "东契奇比赛片段",
+      "status": "head_ok"
+    },
+    {
+      "id": "stew_queta",
+      "title": "斯图尔特对凯尔特人防守片段",
+      "status": "head_ok"
+    },
+    {
+      "id": "stew_hawks",
+      "title": "斯图尔特对老鹰防守片段",
+      "status": "head_ok"
+    }
+  ],
+  "note": "HEAD or manifest reachability is not decoded video playback; no media URLs or credentials in report."
 }

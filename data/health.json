@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T13:25:54+08:00",
+  "updated_at": "2026-11-28T13:28:30+08:00",
   "catalogue": "ok",
   "total": 318,
   "categories": {
@@ -9,11 +9,11 @@
     "long": 9
   },
   "probe_status": {
-    "untested": 258,
-    "manifest_unavailable": 24,
-    "not_rechecked": 36
+    "untested": 246,
+    "manifest_unavailable": 27,
+    "not_rechecked": 45
   },
   "attempts_this_run": 12,
-  "known_duration": 60,
+  "known_duration": 72,
   "note": "Manifest availability is not device playback confirmation."
 }
