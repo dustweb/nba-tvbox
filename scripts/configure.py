@@ -1,21 +1,54 @@
-"""Rewrite the repository URLs after a fork, preserving source modes."""
-import json,re,sys
+"""Generate direct and full GitHub-proxy TVBox configurations."""
+import copy
+import json
+import re
+import sys
 from pathlib import Path
-repo,branch=sys.argv[1:3]
-if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',repo): raise ValueError('Invalid repository')
-if not re.fullmatch(r'[A-Za-z0-9_./-]+',branch): raise ValueError('Invalid branch')
-root=Path(__file__).resolve().parents[1]
-base=f'https://raw.githubusercontent.com/{repo}/{branch}/'
-for name in ('tvbox.json','sports.json','tvbox-legacy.json'):
-    p=root/name
-    c=json.loads(p.read_text(encoding='utf-8'))
-    for site in c['sites']:
-        if name=='tvbox-legacy.json':
-            site['ext']=base+'spider/nba.py'
-        else:
-            site['api']=base+'spider/nba.py'
-            opts=json.loads(site.get('ext','{}'))
-            opts['index_url']=base+'data/index.json'
-            opts.pop('youtube_index',None)
-            site['ext']=json.dumps(opts,ensure_ascii=False)
-    p.write_text(json.dumps(c,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+
+ROOT = Path(__file__).resolve().parents[1]
+PROXY_CONFIGS = {
+    'sports-proxy.json': ('sports.json', 'https://gh-proxy.com/'),
+    'sports-ghfast.json': ('sports.json', 'https://ghfast.top/'),
+    'tvbox-proxy.json': ('tvbox.json', 'https://gh-proxy.com/'),
+    'tvbox-ghfast.json': ('tvbox.json', 'https://ghfast.top/'),
+}
+
+
+def raw_base(repo, branch):
+    if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
+        raise ValueError('Invalid repository')
+    if not re.fullmatch(r'[A-Za-z0-9_./-]+', branch):
+        raise ValueError('Invalid branch')
+    return f'https://raw.githubusercontent.com/{repo}/{branch}/'
+
+
+def rewrite(config, base, prefix='', legacy=False):
+    result = copy.deepcopy(config)
+    for site in result['sites']:
+        if legacy:
+            site['ext'] = base + 'spider/nba.py'
+            continue
+        site['api'] = prefix + base + 'spider/nba.py'
+        opts = json.loads(site.get('ext', '{}'))
+        opts['index_url'] = prefix + base + 'data/index.json'
+        opts.pop('youtube_index', None)
+        site['ext'] = json.dumps(opts, ensure_ascii=False)
+    return result
+
+
+def generate(repo, branch, root=ROOT):
+    base = raw_base(repo, branch)
+    direct = {}
+    for name in ('sports.json', 'tvbox.json', 'tvbox-legacy.json'):
+        config = json.loads((root / name).read_text(encoding='utf-8'))
+        direct[name] = rewrite(config, base, legacy=name=='tvbox-legacy.json')
+    outputs = dict(direct)
+    for name, (source, prefix) in PROXY_CONFIGS.items():
+        outputs[name] = rewrite(direct[source], base, prefix)
+    for name, config in outputs.items():
+        (root / name).write_text(json.dumps(config, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    return outputs
+
+
+if __name__ == '__main__':
+    generate(*sys.argv[1:3])

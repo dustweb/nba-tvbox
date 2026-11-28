@@ -25,6 +25,17 @@
 
 第三方原版央视源仅供单独对照测试，未安全审计，已从默认聚合入口移除。若电视不支持 action/web 或 Python，请使用局域网版。
 
+## GitHub 全代理配置（网络访问异常时使用）
+
+以下接口同时代理外层 JSON、Python 爬虫脚本和 GitHub 赛事索引；两组代理相互独立。央视、央视频官方网页及媒体请求仍由家庭网络直接访问，不经过 GitHub 代理。
+
+- GH-Proxy 聚合： https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/sports-proxy.json
+- GHFast 聚合： https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/sports-ghfast.json
+- GH-Proxy 仅央视直连： https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/tvbox-proxy.json
+- GHFast 仅央视直连： https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/tvbox-ghfast.json
+
+原版 sports.json 等直连地址不变。代理配置由 scripts/configure.py 与自动更新工作流同步生成。第三方代理可能失效、缓存旧内容或修改响应；由于 Python 爬虫是可执行代码，只有信任代理时才使用，不输入或传递账号凭据。优先使用原始 GitHub 地址或自行可信托管。上述代理不解决央视 CDN 403 或 TVBox Python 模块缺失问题，电视端实际访问仍需验证。
+
 ## 无 Python 模块：Docker 局域网版
 
     git clone https://github.com/dustweb/nba-tvbox.git
