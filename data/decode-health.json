@@ -1,36 +1,36 @@
 {
-  "checked_at": "2026-11-28T05:59:00+00:00",
-  "decoded_count": 0,
+  "checked_at": "2026-11-28T06:00:41+00:00",
+  "decoded_count": 5,
   "items": [
     {
       "id": "klay",
       "title": "汤普森比赛三分片段",
-      "status": "ffmpeg_missing",
-      "frames": 0
+      "status": "decode_ok",
+      "frames": 12
     },
     {
       "id": "hawks_challenge",
       "title": "湖人对老鹰比赛片段（一）",
-      "status": "ffmpeg_missing",
-      "frames": 0
+      "status": "decode_ok",
+      "frames": 12
     },
     {
       "id": "luka",
       "title": "东契奇比赛片段",
-      "status": "ffmpeg_missing",
-      "frames": 0
+      "status": "decode_ok",
+      "frames": 12
     },
     {
       "id": "stew_queta",
       "title": "斯图尔特对凯尔特人防守片段",
-      "status": "ffmpeg_missing",
-      "frames": 0
+      "status": "decode_ok",
+      "frames": 12
     },
     {
       "id": "stew_hawks",
       "title": "斯图尔特对老鹰防守片段",
-      "status": "ffmpeg_missing",
-      "frames": 0
+      "status": "decode_ok",
+      "frames": 12
     }
   ],
   "note": "Decoded first 12 frames or fewer if clip ends; not complete video or TV acceptance."
