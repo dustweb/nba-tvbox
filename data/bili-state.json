@@ -1,0 +1,77 @@
+{
+  "updated_at": "2026-11-28T10:33:41+00:00",
+  "checks": {
+    "BV1xyGc6LEkJ": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    "BV1joWv6sE5h": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    "BV1XppK6cEX5": {
+      "status": "decode_failed",
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    "BV1r8HZ6WErE": {
+      "status": "decode_failed",
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    "BV1iTHz64ExW": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    "BV11EYN63Edg": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    "BV1AkN76KEAT": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV16WEY66Eug": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV14SEY6XEkQ": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV12e7z6PEST": {
+      "status": "not_public_or_not_official",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV1bG4F6EEqx": {
+      "status": "decode_failed",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV19Jxs6dEaw": {
+      "status": "decode_failed",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV1TMxY6TEgs": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV1CQso6cE7x": {
+      "status": "decode_failed",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV1MVHG6BEd4": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV16RHP6qEd4": {
+      "status": "decode_ok",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV17Bnb6aENR": {
+      "status": "decode_failed",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    "BV1nhJe6UEUF": {
+      "status": "decode_failed",
+      "checked_at": "2026-11-28T10:33:41+00:00"
+    }
+  }
+}

@@ -1,44 +1,275 @@
 {
-  "checked_at": "2026-11-28T07:57:32+00:00",
+  "checked_at": "2026-11-28T10:33:41+00:00",
   "status": "ok",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV1xyGc6LEkJ",
-      "date": "2026-07-31",
+      "bvid": "BV1AkN76KEAT",
       "status": "decode_ok",
+      "date": "2026-07-10",
+      "kind": "game",
+      "duration": 1394,
       "frames": 12
     },
     {
-      "bvid": "BV1joWv6sE5h",
-      "date": "2026-11-13",
+      "bvid": "BV16WEY66Eug",
       "status": "decode_ok",
+      "date": "2026-06-11",
+      "kind": "game",
+      "duration": 143,
       "frames": 12
     },
     {
-      "bvid": "BV1XppK6cEX5",
-      "status": "decode_failed"
-    },
-    {
-      "bvid": "BV1r8HZ6WErE",
-      "status": "decode_failed"
-    },
-    {
-      "bvid": "BV1iTHz64ExW",
-      "date": "2026-10-04",
+      "bvid": "BV14SEY6XEkQ",
       "status": "decode_ok",
+      "date": "2026-06-11",
+      "kind": "game",
+      "duration": 61,
       "frames": 12
     },
     {
-      "bvid": "BV11EYN63Edg",
-      "date": "2026-10-01",
+      "bvid": "BV12e7z6PEST",
+      "status": "not_public_or_not_official"
+    },
+    {
+      "bvid": "BV1bG4F6EEqx",
+      "status": "decode_failed",
+      "date": "2026-11-02",
+      "kind": "top",
+      "duration": 61
+    },
+    {
+      "bvid": "BV19Jxs6dEaw",
+      "status": "decode_failed",
+      "date": "2026-11-01",
+      "kind": "top",
+      "duration": 146
+    },
+    {
+      "bvid": "BV1TMxY6TEgs",
       "status": "decode_ok",
+      "date": "2026-10-30",
+      "kind": "top",
+      "duration": 172,
       "frames": 12
+    },
+    {
+      "bvid": "BV1CQso6cE7x",
+      "status": "decode_failed",
+      "date": "2026-10-29",
+      "kind": "top",
+      "duration": 164
+    },
+    {
+      "bvid": "BV1MVHG6BEd4",
+      "status": "decode_ok",
+      "date": "2026-10-25",
+      "kind": "top",
+      "duration": 148,
+      "frames": 12
+    },
+    {
+      "bvid": "BV16RHP6qEd4",
+      "status": "decode_ok",
+      "date": "2026-10-24",
+      "kind": "top",
+      "duration": 151,
+      "frames": 12
+    },
+    {
+      "bvid": "BV17Bnb6aENR",
+      "status": "decode_failed",
+      "date": "2026-10-23",
+      "kind": "top",
+      "duration": 91
+    },
+    {
+      "bvid": "BV1nhJe6UEUF",
+      "status": "decode_failed",
+      "date": "2026-10-17",
+      "kind": "top",
+      "duration": 154
     }
   ],
-  "verified": 4,
-  "recent": 1,
-  "candidate_count": 60,
+  "verified": 10,
+  "recent": 2,
+  "collection_pages": 2,
+  "collections_found": [
+    {
+      "type": "seasons_list",
+      "id": 8218969,
+      "name": "合集·十佳球",
+      "total": 49
+    },
+    {
+      "type": "seasons_list",
+      "id": 9115100,
+      "name": "合集·略懂点球",
+      "total": 7
+    },
+    {
+      "type": "seasons_list",
+      "id": 8908023,
+      "name": "合集·关键球特辑",
+      "total": 6
+    },
+    {
+      "type": "seasons_list",
+      "id": 8821373,
+      "name": "合集·威少专属频道",
+      "total": 6
+    },
+    {
+      "type": "seasons_list",
+      "id": 8779257,
+      "name": "合集·控球特辑",
+      "total": 7
+    },
+    {
+      "type": "seasons_list",
+      "id": 8720173,
+      "name": "合集·助攻特辑",
+      "total": 9
+    },
+    {
+      "type": "seasons_list",
+      "id": 8720167,
+      "name": "合集·NBA赛场特笑",
+      "total": 14
+    },
+    {
+      "type": "seasons_list",
+      "id": 8687010,
+      "name": "合集·“心脏受不了”系列",
+      "total": 96
+    },
+    {
+      "type": "seasons_list",
+      "id": 8686996,
+      "name": "合集·扣篮特辑",
+      "total": 35
+    },
+    {
+      "type": "seasons_list",
+      "id": 8704187,
+      "name": "合集·库里专属频道",
+      "total": 15
+    },
+    {
+      "type": "seasons_list",
+      "id": 8704179,
+      "name": "合集·乔丹专属频道",
+      "total": 7
+    },
+    {
+      "type": "seasons_list",
+      "id": 8687692,
+      "name": "合集·名场面研究所",
+      "total": 46
+    },
+    {
+      "type": "seasons_list",
+      "id": 8704166,
+      "name": "合集·杜兰特专属频道",
+      "total": 10
+    },
+    {
+      "type": "seasons_list",
+      "id": 8686920,
+      "name": "合集·詹姆斯专属频道",
+      "total": 27
+    },
+    {
+      "type": "seasons_list",
+      "id": 8687274,
+      "name": "合集·科比专属频道",
+      "total": 11
+    },
+    {
+      "type": "seasons_list",
+      "id": 8475926,
+      "name": "合集·75大专题片",
+      "total": 77
+    },
+    {
+      "type": "series_list",
+      "id": 5146282,
+      "name": "0基础篮球教学",
+      "total": 9
+    },
+    {
+      "type": "seasons_list",
+      "id": 8319570,
+      "name": "合集·慢调美学",
+      "total": 5
+    },
+    {
+      "type": "seasons_list",
+      "id": 8856217,
+      "name": "合集·防守特辑",
+      "total": 4
+    },
+    {
+      "type": "seasons_list",
+      "id": 8848940,
+      "name": "合集·姚明专属频道",
+      "total": 4
+    },
+    {
+      "type": "seasons_list",
+      "id": 9256947,
+      "name": "合集·NBA漫游记",
+      "total": 2
+    },
+    {
+      "type": "seasons_list",
+      "id": 8839294,
+      "name": "合集·2026名人堂",
+      "total": 2
+    }
+  ],
+  "archive_pages": [
+    {
+      "name": "合集·十佳球",
+      "page": 1,
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "name": "合集·略懂点球",
+      "page": 1,
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "name": "合集·关键球特辑",
+      "page": 1,
+      "status": "ok",
+      "count": 6
+    }
+  ],
+  "candidate_count": 134,
+  "candidate_kinds": {
+    "replay": 0,
+    "game": 4,
+    "top": 23,
+    "highlight": 63,
+    "other": 44
+  },
+  "classic_metadata": {
+    "bvid": "BV1pDGy6cE1n",
+    "title": "【NBA经典回放】2009年季后赛首轮G6 凯尔特人VS公牛",
+    "owner": "哔哩哔哩篮球赛事",
+    "owner_mid": 1980666392,
+    "duration": 5470,
+    "pages": 1,
+    "no_reprint": true,
+    "restricted": false,
+    "status": "metadata_only_not_admitted"
+  },
+  "added": 6,
   "long_replay_candidates": 0,
-  "note": "Only original public upload IDs and metadata saved. Decoding sample frames does not verify whole-game playback."
+  "game_highlights": 3,
+  "previously_verified": 4,
+  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }
