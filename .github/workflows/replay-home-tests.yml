@@ -1,0 +1,22 @@
+name: Test local replay acceptance (offline)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'replay_home/**'
+      - 'cctv-replay-test*.json'
+      - '.github/workflows/replay-home-tests.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline tests only (no provider calls)
+        run: python -m unittest discover -s replay_home -v

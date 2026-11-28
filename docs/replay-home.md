@@ -1,0 +1,25 @@
+# 央视近期比赛本地验收（独立测试，不是正式已验证录像源）
+
+云端目前不能验证央视近期长时比赛：媒体返回 HTTP 403，央视官网也明确存在地区播放限制。只在用户本人具有正常观看权限的网络进行普通请求，不部署代理、不转发媒体、不改变地区或认证条件，不尝试绕过拒绝。V1.0正式配置与B站24小时冷却保持不变。
+
+## 电视端直接测试
+
+- GitHub原始配置：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/cctv-replay-test.json
+- GH-Proxy：https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/cctv-replay-test-proxy.json
+- GHFast：https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/cctv-replay-test-ghfast.json
+
+先备份当前配置。在支持Python Spider的TVBox中导入，选择“央视长时比赛（本地测试）”，进入视频详情后点击“本地验证并播放”。只列目录中具有赛事题名、时长至少70分钟的候选，点击后检查原平台元数据及有限、非加密HLS点播清单，总时长与媒体元数据应在10%（或120秒）内一致。仅使用原平台返回的HTTPS地址及其明确列出的子清单，限定央视官方源和已知央视HLS CDN。未认可的CDN不自动放行。仅清单通过时交给原生播放器；没有下载、代理或网页回退。实际播放需用户确认声音、进度拖动、节目开头与结尾内容。遇到HTTP拒绝或明确受限，停止该次会话继续请求。
+
+优先测试11月28日湖人VS马刺（元数据6179秒）。其余候选见 data/replay-candidates.json。
+
+## 电脑诊断
+
+已有本仓库代码的电脑上执行：
+
+    python replay_home/check.py --team 湖人 --date 2026-11-28 --limit 1
+
+在实际观看网络、原平台正常许可前提下运行。不使用不同地区节点或代理试探权限。输出 replay-local-report.json，只含标题、日期、时长、清单状态和片段数量；不保存媒体地址。清单可达不等于实际解码或完整比赛，电视播放器仍需验收。如果失败，优先使用央视官方客户端或网页正常观看，不能保证第三方播放器支持。
+
+## 其他官方录像路线
+
+NBA官方帮助中心确认近期全场回放需要League Pass，经典比赛通过免费NBA ID观看，均遵守原平台权益。B站球队经典录像专项仍等待已设置冷却期结束。暂不发布没有实际验证资源的正式录像站源。

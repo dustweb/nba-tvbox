@@ -1,0 +1,19 @@
+{
+  "sites": [
+    {
+      "key": "cctv_replay_home",
+      "name": "NBA｜央视长时比赛（本地测试）",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/replay_home/cctv.py",
+      "ext": "{\"index_url\":\"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\"}",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "style": {
+        "type": "rect",
+        "ratio": 1.78
+      }
+    }
+  ]
+}

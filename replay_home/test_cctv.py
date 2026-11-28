@@ -1,0 +1,37 @@
+import unittest
+from unittest.mock import patch
+from urllib.error import HTTPError
+from replay_home import cctv as c
+URL='https://sports.cctv.com/2026/11/28/VIDE4gfSi3AWPxXZUypYYqgO261128.shtml'
+HLS='https://hls.cntv.kcdnvip.com/asp/main.m3u8?maxbr=2048'
+X={'url':URL,'title':'[NBA]NBA杯11月28日：湖人VS马刺','date':'2026-11-28','duration':6179,'kind':'long'}
+def vod(seconds=6179,end=True):
+    n=seconds//10
+    return '#EXTM3U\n'+''.join('#EXTINF:10,\nseg%d.ts\n'%i for i in range(n))+('#EXTINF:%d,\nlast.ts\n'%(seconds%10) if seconds%10 else '')+('#EXT-X-ENDLIST\n' if end else '')
+class Tests(unittest.TestCase):
+    def test_only_long_game_candidates(self):
+        self.assertEqual(len(c.candidates({'items':[X,X,{**X,'title':X['title']+' 集锦'}, {**X,'duration':100}]})),1)
+        self.assertEqual(c.candidates({'items':None}),[])
+    def test_finite_duration(self):
+        self.assertEqual(c.manifest(HLS,6179,lambda u:vod())['duration'],6179)
+        for body in [vod(120),vod(end=False),vod().replace('#EXTM3U','#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI="key"'),vod().replace('seg0.ts','https://evil.test/seg.ts')]:
+            with self.assertRaises(ValueError):c.manifest(HLS,6179,lambda u:body)
+    def test_advertised_variant(self):
+        bodies={HLS:'#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=800000\noriginal.m3u8\n','https://hls.cntv.kcdnvip.com/asp/original.m3u8':vod()}
+        self.assertEqual(c.manifest(HLS,6179,bodies.__getitem__)['url'],'https://hls.cntv.kcdnvip.com/asp/original.m3u8')
+    def test_origin(self):
+        for u in ('https://hls.cntv.kcdnvip.com.evil.test/x.m3u8','http://hls.cntv.kcdnvip.com/x.m3u8','https://127.0.0.1/x.m3u8'):
+            self.assertFalse(c.media_origin(u))
+    def test_refusal_stops(self):
+        s=c.Spider()
+        with patch.object(s,'items',return_value=[X]),patch.object(c,'validate',side_effect=HTTPError(HLS,403,'denied',None,None)) as v:
+            self.assertEqual(s.playerContent('',URL,[])['url'],'')
+            self.assertEqual(s.playerContent('',URL,[])['url'],'')
+            self.assertEqual(v.call_count,1)
+    def test_no_web(self):
+        s=c.Spider()
+        with patch.object(s,'items',return_value=[X]),patch.object(c,'validate',return_value={'url':HLS,'duration':6179}):
+            self.assertIn('本地',s.detailContent([URL])['list'][0]['vod_play_from'])
+            self.assertEqual(s.playerContent('',URL,[])['url'],HLS)
+            self.assertEqual(s.playerContent('','unknown',[])['url'],'')
+if __name__=='__main__':unittest.main()
