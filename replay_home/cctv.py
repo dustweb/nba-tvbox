@@ -118,7 +118,7 @@ def resolve(item):
     if not media_origin(u) or not urlsplit(u).path.lower().endswith('.m3u8'):raise ValueError('no_approved_public_hls')
     return u,n
 
-def manifest(url,expected,fetch=None):
+def manifest(url,expected,fetch=None,include_segments=False):
     """Only clear, finite HLS VOD and an original provider variant; no segments
     are stored or forwarded. Return the actual selected manifest, not guessed URLs.
     """
@@ -151,15 +151,20 @@ def manifest(url,expected,fetch=None):
             if count!=len(durations):raise ValueError('segment_count_mismatch')
             total=int(sum(durations))
             if total<MIN_SECONDS or abs(total-expected)>max(120,expected*.10):raise ValueError('manifest_duration_mismatch')
-            return {'url':current,'duration':total,'segments':count}
+            result={'url':current,'duration':total,'segments':count}
+            if include_segments:
+                # Internal local diagnostic use only. Never include these URLs in a saved report.
+                result['_segment_urls']=[urljoin(current,line) for line in lines if not line.startswith('#')]
+                result['_simple_ts']=not any(line.startswith(('#EXT-X-MAP:','#EXT-X-BYTERANGE:','#EXT-X-GAP','#EXT-X-PART:')) for line in lines)
+            return result
         variant=next((lines[i+1] for i,s in enumerate(lines[:-1]) if s.startswith('#EXT-X-STREAM-INF:') and not lines[i+1].startswith('#')),'')
         if not variant:raise ValueError('no_variant')
         current=urljoin(current,variant)
     raise ValueError('playlist_depth_limit')
 
-def validate(item):
+def validate(item,include_segments=False):
     url,n=resolve(item)
-    return manifest(url,n)
+    return manifest(url,n,include_segments=include_segments)
 
 def card(item):
     title=re.sub(r'^\[NBA\]\s*','',item['title'])

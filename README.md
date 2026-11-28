@@ -58,3 +58,6 @@ V1.0.0 标签不变。B 站主账号之外，发现多伦多猛龙发布的2019�
 ## 央视完整比赛专项：本地验收测试
 
 新增独立的[央视近期长时比赛本地验收说明](docs/replay-home.md)及测试配置 cctv-replay-test.json / cctv-replay-test-proxy.json / cctv-replay-test-ghfast.json。仅在原平台允许的实际观看网络检查有限未加密HLS及其时长，不绕过地区或访问权限。候选不等于已验证录像。V1.0集锦和B站冷却保持不变。
+
+
+P0专项本地检查支持 `--decode` 三位置真实MPEG-TS分片抽样，见 [本地验收说明](docs/replay-home.md)。B站候选新增未核验的球队录像记录，冷却机制不变。

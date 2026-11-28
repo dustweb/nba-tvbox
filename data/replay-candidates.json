@@ -116,5 +116,21 @@
       "status": "manifest_unavailable",
       "last_error": "http_403"
     }
+  ],
+  "additional_discovery": [
+    {
+      "owner": "克利夫兰骑士",
+      "match": "2018东决G6 骑士对凯尔特人",
+      "duration": 6097,
+      "source": "https://search.bilibili.com/zh-Hans/all?keyword=NBA%E5%BD%95%E5%83%8F%2F%2F%2F%2F",
+      "status": "search_listing_only_bvid_not_verified_no_admission"
+    },
+    {
+      "owner": "费城76人",
+      "match": "2019东部半决赛G3 76人对猛龙",
+      "duration": 5677,
+      "source": "https://www.bilibili.com/video/BV1YpKU6VE8x/",
+      "status": "related_collection_metadata_only_bvid_not_verified_no_admission"
+    }
   ]
 }
