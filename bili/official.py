@@ -6,6 +6,7 @@ import json,re,time
 from datetime import datetime,timezone,timedelta
 from urllib.parse import urlencode,urlsplit
 from urllib.request import Request,build_opener,HTTPRedirectHandler
+from urllib.error import HTTPError
 try:
     from base.spider import Spider as BaseSpider
 except ImportError:
@@ -83,6 +84,7 @@ def classify(title,duration):
 
 def normalized_parts(pages,cid,duration):
     """Only bounded, ordered ordinary pages. Do not assemble separate media files."""
+    if type(cid) is not int or cid<=0 or type(duration) is not int or not 5<=duration<=14400:return None
     if pages is None:return [{'page':1,'cid':cid,'duration':duration}]
     if not isinstance(pages,list) or not 1<=len(pages)<=MAX_PARTS:return None
     out=[];seen=set()
@@ -98,6 +100,7 @@ def normalized_parts(pages,cid,duration):
 def parts_for(item):
     if 'parts' not in item:
         return normalized_parts(None,item.get('cid'),item.get('duration')) or []
+    if not isinstance(item['parts'],list):return []
     return normalized_parts(item['parts'],item.get('cid'),item.get('duration')) or []
 
 def part_signature(item):
@@ -106,7 +109,9 @@ def part_signature(item):
 def record(bvid,v,owner_mid=None):
     if not valid_bv(bvid) or not isinstance(v,dict):return None
     if v.get('bvid') not in (None,bvid):return None
-    owner=v.get('owner') or {};mid=owner.get('mid')
+    owner=v.get('owner') or {}
+    if not isinstance(owner,dict):return None
+    mid=owner.get('mid')
     if owner.get('name')!='NBA' or not isinstance(mid,int) or mid<=0:return None
     if owner_mid is not None and mid!=owner_mid:return None
     rights=v.get('rights')
@@ -207,6 +212,17 @@ def verified(x,now=None):
         return timedelta(0)<=(now or datetime.now(timezone.utc))-stamp<=timedelta(days=14)
     except (KeyError,TypeError,ValueError,AttributeError):return False
 
+def public_index(data,now=None):
+    if not isinstance(data,dict) or data.get('owner_mid')!=OFFICIAL_MID:return []
+    rows=data.get('items')
+    if not isinstance(rows,list):return []
+    result={}
+    for x in rows:
+        if verified(x,now) and x['owner_mid']==OFFICIAL_MID:
+            old=result.get(x['bvid'])
+            if old is None or x['checked_at']>old['checked_at']:result[x['bvid']]=x
+    return sorted(result.values(),key=lambda x:x['pubdate'],reverse=True)
+
 def recent(x):
     try:return timedelta(0)<=datetime.now(timezone.utc).date()-datetime.fromisoformat(x['date']).date()<=timedelta(days=30)
     except (KeyError,TypeError,ValueError):return False
@@ -247,7 +263,7 @@ def filter_match(item,extend=None):
     try:d=datetime.fromisoformat(item.get('date','')).date()
     except (TypeError,ValueError):return False
     days=opts.get('days','')
-    if days in ('7','30','90','365') and not timedelta(0)<=datetime.now(timezone.utc).date()-d<timedelta(days=int(days)):return False
+    if days in ('7','30','90','365') and not timedelta(0)<=datetime.now(timezone.utc).date()-d<=timedelta(days=int(days)):return False
     year=opts.get('year','')
     if year and str(d.year)!=str(year):return False
     season=opts.get('season','')
@@ -311,8 +327,7 @@ class Spider(BaseSpider):
                     b=r.read(2*1024*1024+1)
                 if len(b)>2*1024*1024:raise ValueError('index_too_large')
                 data=json.loads(b)
-                mid=data.get('owner_mid')
-                self._items=[x for x in data.get('items',[]) if verified(x) and x['owner_mid']==mid==OFFICIAL_MID]
+                self._items=public_index(data)
             except Exception:pass
             self._ts=time.monotonic()
         return sorted([x for x in self._items if verified(x)],key=lambda x:x['pubdate'],reverse=True)
@@ -345,7 +360,10 @@ class Spider(BaseSpider):
             u=original_media(bvid,part)
             return {'parse':0,'jx':0,'url':u,'format':'video/mp4','header':headers(bvid)}
         except Exception as exc:
-            msg='api_code_'+str(exc.code) if isinstance(exc,ApiError) else '媒体不可用或当前网络受限'
+            if isinstance(exc,HTTPError):msg='上游HTTP '+str(exc.code)
+            elif isinstance(exc,ApiError):msg='B站接口错误 '+str(exc.code)
+            elif isinstance(exc,ValueError) and str(exc)=='not_public_or_pages_changed':msg='投稿权限或分P信息已变化，等待复查'
+            else:msg='原始媒体不可用或当前网络受限'
             return {'parse':0,'jx':0,'url':'','msg':msg}
     def action(self,action):return {'msg':'本源仅使用内置播放器'}
     def isVideoFormat(self,url):return url_ok(url,True)

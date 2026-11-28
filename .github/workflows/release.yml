@@ -1,4 +1,4 @@
-name: Build NBA-TVBox release candidate
+name: Build and publish NBA-TVBox
 on:
   workflow_dispatch:
   push:
@@ -7,6 +7,8 @@ on:
       - VERSION
       - 'spider/**'
       - 'tests/**'
+      - 'bili/**'
+      - 'scripts/release_configs.py'
       - '.github/workflows/release.yml'
 permissions:
   contents: write
@@ -19,8 +21,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Test source and API
-        run: python -m unittest discover -s tests -v
+      - name: Test source, Bilibili adapter and diagnostics
+        run: |
+          python -m unittest discover -s tests -v
+          python -m unittest discover -s bili -v
+          python -m unittest discover -s diagnostics -v
+      - name: Verify versioned stable configurations
+        run: python scripts/release_configs.py "$GITHUB_REPOSITORY" main "$(tr -d '\r\n' < VERSION)" --check
       - name: Build Docker image
         run: docker build -t nba-tvbox:rc .
       - name: Smoke test container
@@ -31,13 +38,19 @@ jobs:
           python -c "import json; assert json.load(open('/tmp/nba-health.json'))['service']=='ok'"
           curl -fsS http://127.0.0.1:8765/tvbox.json | python -c "import json,sys; assert json.load(sys.stdin)['sites'][0]['type']==1"
           curl -fsS http://127.0.0.1:8765/ | grep -q 'NBA 体育点播'
-      - name: Package tested snapshot
+      - name: Package tested snapshot and publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           version="$(tr -d '\r\n' < VERSION)"
           tag="v$version"
-          git archive --format=zip --prefix=nba-tvbox/ -o "nba-tvbox-$version.zip" "$GITHUB_SHA"
-          if gh release view "$tag" >/dev/null 2>&1; then echo "Release already exists; increment VERSION for a new snapshot."; else
-            gh release create "$tag" "nba-tvbox-$version.zip" --target "$GITHUB_SHA" --title "NBA-TVBox $version | TV acceptance pending" --prerelease --notes "Code and container smoke tests passed. Official web navigation requires compatible FongMi; direct media may be blocked by the provider. TV playback is not yet validated."
+          archive="nba-tvbox-$version.zip"
+          git archive --format=zip --prefix=nba-tvbox/ -o "$archive" "$GITHUB_SHA"
+          sha256sum "$archive" > SHA256SUMS.txt
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release already exists; immutable snapshot retained."
+          elif [[ "$version" == *-* ]]; then
+            gh release create "$tag" "$archive" SHA256SUMS.txt --target "$GITHUB_SHA" --title "NBA-TVBox $version" --prerelease --notes-file RELEASE_NOTES.md
+          else
+            gh release create "$tag" "$archive" SHA256SUMS.txt --target "$GITHUB_SHA" --title "NBA-TVBox $version" --latest --notes-file RELEASE_NOTES.md
           fi

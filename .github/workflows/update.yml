@@ -10,12 +10,10 @@ on:
       - '.github/workflows/update.yml'
       - 'spider/**'
       - 'scripts/**'
-      - 'tests/**'
       - 'server.py'
       - 'web/**'
       - 'Dockerfile'
       - 'compose.yaml'
-      - 'VERSION'
 permissions:
   contents: write
 concurrency:

@@ -259,7 +259,7 @@ def main():
     report['verified_multipart']=sum(len(o.parts_for(x))>1 for x in rows)
     report['verified_parts']=sum(len(o.parts_for(x)) for x in rows)
     report['media_budget_used']=limit-remaining
-    if stopped:report['cooldown_until']=(now+timedelta(hours=24)).isoformat(timespec='seconds')
+    if stopped:report['cooldown_until']=(datetime.now(timezone.utc)+timedelta(hours=24)).isoformat(timespec='seconds')
     report['note']='Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.'
     states={k:v for k,v in states.items() if o.valid_bv(k) and elapsed(now,v.get('checked_at'))<timedelta(days=60)}
     atomic(path,{'updated_at':stamp,'owner_mid':mid,'items':rows})
