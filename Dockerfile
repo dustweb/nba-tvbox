@@ -5,5 +5,6 @@ COPY spider/ spider/
 COPY scripts/ scripts/
 COPY data/ data/
 COPY server.py .
+COPY web/ web/
 EXPOSE 8765
 CMD ["python", "server.py"]

@@ -3,6 +3,7 @@
 import json
 import re
 import time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit, urlencode
@@ -19,13 +20,112 @@ CATALOG = 'https://sports.cctv.com/nba/videos/'
 VIDEO_API = 'https://vdn.apps.cntv.cn/api/getHttpVideoInfo.do'
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36', 'Referer': CATALOG}
 DEFAULT_INDEX = 'https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json'
+DEFAULT_YOUTUBE_INDEX = 'https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/youtube.json'
+YOUTUBE_CHANNEL = 'UCWJ2lWNubArHWmf3FIHbfcQ'
+YOUTUBE_FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + YOUTUBE_CHANNEL
+OFFICIAL_LINKS = [
+    ('cctv', '央视网 NBA 视频目录', 'https://sports.cctv.com/nba/videos/', '中文录像和集锦'),
+    ('nba', 'NBA 官方经典比赛', 'https://www.nba.com/watch/list/collection/classic-games', '需按平台要求登录 NBA ID'),
+    ('nba_watch', 'NBA 官方视频首页', 'https://www.nba.com/watch/featured', '完整回放依观看权益'),
+    ('youtube', 'YouTube NBA 官方频道', 'https://www.youtube.com/channel/' + YOUTUBE_CHANNEL, '官方集锦；依网络与区域权限'),
+    ('bili', 'B站 NBA 账号搜索', 'https://search.bilibili.com/upuser?keyword=NBA', '请选择平台认证的NBA官方账号'),
+]
+TEAMS = [
+    ('ATL','老鹰','亚特兰大','hawks','atlanta'), ('BOS','凯尔特人','绿军','celtics','boston'),
+    ('BKN','篮网','布鲁克林','nets','brooklyn'), ('CHA','黄蜂','夏洛特','hornets','charlotte'),
+    ('CHI','公牛','芝加哥','bulls','chicago'), ('CLE','骑士','克利夫兰','cavaliers','cavs','cleveland'),
+    ('DAL','独行侠','小牛','达拉斯','mavericks','mavs','dallas'), ('DEN','掘金','丹佛','nuggets','denver'),
+    ('DET','活塞','底特律','pistons','detroit'), ('GSW','勇士','金州','warriors','golden state'),
+    ('HOU','火箭','休斯敦','休斯顿','rockets','houston'), ('IND','步行者','印第安纳','pacers','indiana'),
+    ('LAC','快船','洛杉矶快船','clippers'), ('LAL','湖人','洛杉矶湖人','lakers'),
+    ('MEM','灰熊','孟菲斯','grizzlies','memphis'), ('MIA','热火','迈阿密','heat','miami'),
+    ('MIL','雄鹿','密尔沃基','bucks','milwaukee'), ('MIN','森林狼','明尼苏达','timberwolves','wolves','minnesota'),
+    ('NOP','鹈鹕','新奥尔良','pelicans','new orleans'), ('NYK','尼克斯','纽约','knicks','new york'),
+    ('OKC','雷霆','俄克拉荷马','thunder','oklahoma city'), ('ORL','魔术','奥兰多','magic','orlando'),
+    ('PHI','76人','费城','76ers','sixers','philadelphia'), ('PHX','太阳','菲尼克斯','凤凰城','suns','phoenix'),
+    ('POR','开拓者','波特兰','trail blazers','blazers','portland'), ('SAC','国王','萨克拉门托','kings','sacramento'),
+    ('SAS','马刺','圣安东尼奥','spurs','san antonio'), ('TOR','猛龙','多伦多','raptors','toronto'),
+    ('UTA','爵士','犹他','jazz','utah'), ('WAS','奇才','华盛顿','wizards','washington'),
+]
 PAGE = 24
 CLASSES = [('all', '最新NBA视频'), ('replay', '完整录像'), ('long', '长时比赛（待核验）'), ('candidate', '比赛录像（待核验）'), ('highlight', '集锦与比赛回顾'), ('top', '五佳球／十佳球'), ('other', '其他NBA视频')]
 
 
 def official_page(url):
-    p = urlsplit(url)
-    return p.scheme == 'https' and p.hostname in ('sports.cctv.com', 'tv.cctv.com', 'sports.cctv.cn', 'tv.cctv.cn') and bool(re.search(r'/20\d{2}/\d{2}/\d{2}/VIDE[^/]+\.shtml$', p.path))
+    if not isinstance(url, str):
+        return False
+    try:
+        p = urlsplit(url)
+        return p.scheme == 'https' and not p.username and not p.password and p.port in (None,443) and p.hostname in ('sports.cctv.com', 'tv.cctv.com', 'sports.cctv.cn', 'tv.cctv.cn') and bool(re.fullmatch(r'/20\d{2}/\d{2}/\d{2}/VIDE[A-Za-z0-9]+\.shtml', p.path)) and not p.query and not p.fragment
+    except ValueError:
+        return False
+
+
+def team_ids(title):
+    result = []
+    title = str(title).lower()
+    for row in TEAMS:
+        for alias in row:
+            a = alias.lower()
+            if (re.search(r'(?<![a-z0-9])'+re.escape(a)+r'(?![a-z0-9])', title) if a.isascii() else a in title):
+                result.append(row[0]); break
+    return result
+
+
+def matches(item, team='', days='', query=''):
+    title = item.get('title','')
+    ids = team_ids(title)
+    if team and team not in ids:
+        return False
+    if days in ('1','3','7','14','30'):
+        today = datetime.now(timezone(timedelta(hours=8))).date()
+        cutoff = (today - timedelta(days=int(days)-1)).isoformat()
+        if not cutoff <= item.get('date','') <= today.isoformat():
+            return False
+    haystack = (title + ' ' + item.get('date','') + ' ' + ' '.join(' '.join(row) for row in TEAMS if row[0] in ids)).lower()
+    return all(term in haystack for term in str(query).lower().split())
+
+
+def filter_rows():
+    return [
+        {'key':'days','name':'发布时间','value':[{'n':'全部','v':''}]+[{'n':('今天' if d==1 else '近%d天'%d),'v':str(d)} for d in (1,3,7,14,30)]},
+        {'key':'team','name':'球队','value':[{'n':'全部','v':''}]+[{'n':row[1],'v':row[0]} for row in TEAMS]},
+    ]
+
+
+def youtube_items(xml):
+    """Parse NBA's public channel feed; only the verified channel is accepted."""
+    ns = {'a':'http://www.w3.org/2005/Atom','yt':'http://www.youtube.com/xml/schemas/2015','media':'http://search.yahoo.com/mrss/'}
+    root = ET.fromstring(xml)
+    if root.findtext('yt:channelId', namespaces=ns) != YOUTUBE_CHANNEL:
+        raise ValueError('Unexpected YouTube channel')
+    out = []
+    for entry in root.findall('a:entry', ns):
+        ident = entry.findtext('yt:videoId', namespaces=ns) or ''
+        channel = entry.findtext('yt:channelId', namespaces=ns)
+        title = entry.findtext('a:title', namespaces=ns) or ''
+        date = (entry.findtext('a:published', namespaces=ns) or '')[:10]
+        if channel != YOUTUBE_CHANNEL or not re.fullmatch(r'[A-Za-z0-9_-]{11}',ident) or not title or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',date):
+            continue
+        if re.search(r'FULL GAME HIGHLIGHTS|GAME RECAP|EXTENDED|NIGHTLY RECAP',title,re.I): kind='highlight'
+        elif re.search(r'TOP \d+ PLAYS|TOP PLAYS|TOP DUNKS',title,re.I): kind='top'
+        else: kind='other'
+        out.append({'id':ident,'url':'https://www.youtube.com/watch?v='+ident,'title':title,'date':date,'kind':kind,'source':'youtube','duration':0})
+    return out
+
+
+def safe_title(item, spoiler=True):
+    title = item.get('title','')
+    if not spoiler: return title
+    ids = team_ids(title)
+    teams = [next(row[1] for row in TEAMS if row[0]==ident) for ident in ids]
+    kind = item.get('kind')
+    if kind in ('replay','long','candidate','highlight','top'):
+        label = {'replay':'完整录像','long':'长时比赛','candidate':'比赛录像候选','highlight':'比赛集锦／回顾','top':'精彩进球合集'}[kind]
+        if teams: return ' / '.join(teams)+'｜'+label
+        return item.get('date','')+' NBA '+label
+    if teams: return ' / '.join(teams)+'｜NBA视频'
+    return item.get('date','')+' NBA视频（隐藏原标题）'
 
 
 def fetch(url):
@@ -152,7 +252,7 @@ def hls(data):
     payload = data.get('data') if isinstance(data.get('data'), dict) else {}
     url = str(data.get('hls_url') or video.get('hls_url') or payload.get('hls_url') or '').strip()
     p = urlsplit(url)
-    if p.scheme not in ('https', 'http') or not p.hostname or not re.search(r'\.m3u8(?:$|\?)', url, re.I):
+    if p.scheme not in ('https', 'http') or not p.hostname or p.username or p.password or any(c in url for c in '\r\n') or not re.search(r'\.m3u8(?:$|\?)', url, re.I):
         raise ValueError('未返回官方HLS清单')
     return url
 
@@ -199,28 +299,56 @@ def failure_code(exc):
     return 'unavailable'
 
 
-def card(item):
+def card(item, spoiler=True):
     kind = dict(CLASSES).get(item.get('kind'), 'NBA视频')
     remarks = (item.get('date', '') + ' ' + kind).strip()
     if item.get('duration', 0): remarks += '｜%d分钟' % (item['duration']//60)
-    if item.get('probe_status') == 'manifest_ok': remarks += '｜清单正常'
-    return {'vod_id': item['url'], 'vod_name': display_name(item['title']), 'vod_pic': item.get('image', ''), 'vod_remarks': remarks}
+    if item.get('probe_status') == 'manifest_ok': remarks += '｜云端清单可达'
+    elif item.get('last_error') == 'http_403': remarks += '｜云端403'
+    return {'vod_id': item['url'], 'vod_name': safe_title(item,spoiler), 'vod_pic': '' if spoiler else item.get('image', ''), 'vod_remarks': remarks}
+
+
+def page_cards(cards, pg):
+    try: p = max(1, int(pg or 1))
+    except (TypeError,ValueError): p = 1
+    count = len(cards)
+    return {'list': cards[(p-1)*PAGE:p*PAGE], 'page': p, 'pagecount': max(1, (count+PAGE-1)//PAGE), 'limit': PAGE, 'total': count}
 
 
 def paged(items, pg):
-    p = max(1, int(pg or 1)); count = len(items)
-    return {'list': [card(i) for i in items[(p-1)*PAGE:p*PAGE]], 'page': p, 'pagecount': max(1, (count+PAGE-1)//PAGE), 'limit': PAGE, 'total': count}
+    return page_cards([card(i) for i in items],pg)
+
+
+def web_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result['action']='cctv:'+item['url']
+    result['vod_remarks']+='｜官方网页'
+    return result
+
+
+def youtube_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result.update({'vod_id':'yt:'+item['id'],'action':'yt:'+item['id'],'vod_remarks':item['date']+'｜NBA官方YouTube网页'})
+    return result
+
+
+def portal_cards():
+    return [{'vod_id':'portal:'+ident,'vod_name':name,'vod_remarks':remark,'action':'portal:'+ident,'style':{'type':'list'}} for ident,name,url,remark in OFFICIAL_LINKS]
 
 
 class Spider(BaseSpider):
     def __init__(self):
         super().__init__(); self._items = []; self._ts = 0; self.index_url = DEFAULT_INDEX; self.offline_only = False
-    def getName(self): return 'NBA央视体育'
+        self.mode='direct'; self.spoiler=True; self.youtube_index=DEFAULT_YOUTUBE_INDEX; self._youtube=[]; self._youtube_ts=0
+    def getName(self): return 'NBA官方网页' if self.mode=='web' else 'NBA央视体育'
     def init(self, extend=''):
         try:
             cfg = json.loads(extend) if isinstance(extend, str) else (extend or {})
             self.index_url = str(cfg.get('index_url') or DEFAULT_INDEX)
             self.offline_only = bool(cfg.get('offline_only', False))
+            self.mode = 'web' if cfg.get('mode')=='web' else 'direct'
+            self.spoiler = cfg.get('spoiler',True) is not False
+            self.youtube_index = str(cfg.get('youtube_index') or DEFAULT_YOUTUBE_INDEX)
         except (ValueError, TypeError, AttributeError):
             self.index_url = DEFAULT_INDEX
             self.offline_only = False
@@ -236,7 +364,8 @@ class Spider(BaseSpider):
             except Exception as exc:
                 print('NBA index:', str(exc))
         try:
-            if not self.offline_only:
+            # Avoid blocking the TV on two requests when the periodically refreshed index is already present.
+            if not self.offline_only and not saved:
                 live = parse_catalog(fetch(CATALOG))
         except Exception as exc:
             print('NBA catalogue:', str(exc))
@@ -253,33 +382,68 @@ class Spider(BaseSpider):
             self._items = sorted(merged.values(), key=lambda x: x.get('date',''), reverse=True)
             self._ts = time.monotonic()
         return self._items
+    def youtube(self):
+        if self._youtube_ts and time.monotonic()-self._youtube_ts<300: return self._youtube
+        try:
+            data=json.loads(fetch(self.youtube_index))
+            self._youtube=[x for x in data.get('items',[]) if isinstance(x,dict) and re.fullmatch(r'[A-Za-z0-9_-]{11}',str(x.get('id',''))) and x.get('url')=='https://www.youtube.com/watch?v='+x['id'] and isinstance(x.get('title'),str) and isinstance(x.get('date'),str)]
+        except Exception:
+            pass
+        self._youtube_ts=time.monotonic()
+        return self._youtube
     def homeContent(self, filter):
-        return {'class': [{'type_id': k, 'type_name': n} for k,n in CLASSES]}
-    def homeVideoContent(self): return paged(self.items(), 1)
+        classes=[{'type_id':k,'type_name':n} for k,n in CLASSES]
+        if self.mode=='web':
+            for c in classes: c['type_flag']='1'
+            classes=[{'type_id':'portals','type_name':'官方观看入口','type_flag':'1'},*classes,{'type_id':'youtube','type_name':'NBA官方英文集锦','type_flag':'1'}]
+        if filter:
+            return {'class':classes,'filters':{c['type_id']:filter_rows() for c in classes if c['type_id']!='portals'}}
+        return {'class':classes}
+    def homeVideoContent(self):
+        if self.mode=='web': return {'list':portal_cards()}
+        return page_cards([card(x,self.spoiler) for x in self.items()],1)
     def categoryContent(self, tid, pg, filter, extend):
-        return paged([x for x in self.items() if tid == 'all' or x.get('kind') == tid], pg)
+        extend=extend if isinstance(extend,dict) else {}
+        team,days=extend.get('team',''),extend.get('days','')
+        if self.mode=='web' and tid=='portals': return page_cards(portal_cards(),pg)
+        if self.mode=='web' and tid=='youtube':
+            return page_cards([youtube_card(x,self.spoiler) for x in self.youtube() if matches(x,team,days)],pg)
+        selected=[x for x in self.items() if (tid=='all' or x.get('kind')==tid) and matches(x,team,days)]
+        return page_cards([(web_card if self.mode=='web' else card)(x,self.spoiler) for x in selected],pg)
     def searchContent(self, key, quick, pg='1'):
-        query = str(key).strip().lower().split()
-        return paged([x for x in self.items() if all(q in (x['title']+' '+x.get('date','')).lower() for q in query)], pg)
+        cards=[(web_card if self.mode=='web' else card)(x,self.spoiler) for x in self.items() if matches(x,query=key)]
+        if self.mode=='web':
+            cards.extend(youtube_card(x,self.spoiler) for x in self.youtube() if matches(x,query=key))
+        return page_cards(cards,pg)
+    def action(self, action):
+        if self.mode!='web' or not isinstance(action,str): return {'msg':'当前站源不支持网页操作'}
+        if action.startswith('portal:'):
+            url=next((url for ident,name,url,remark in OFFICIAL_LINKS if ident==action[7:]),'')
+        elif action.startswith('cctv:') and official_page(action[5:]):
+            url=action[5:]
+        elif action.startswith('yt:') and re.fullmatch(r'[A-Za-z0-9_-]{11}',action[3:]) and any(x['id']==action[3:] for x in self.youtube()):
+            url='https://www.youtube.com/watch?v='+action[3:]
+        else: url=''
+        return {'web':{'url':url,'mode':'browser'}} if url else {'msg':'未找到官方观看入口'}
     def detailContent(self, ids):
         results = []
         for url in ids:
             if not official_page(url): continue
             item = next((x for x in self.items() if x['url'] == url), None)
             if not item: continue
-            result = card(item)
+            result = card(item,self.spoiler)
             try:
                 data = info(url)
                 duration = metadata_duration(data)
                 if duration:
                     item['duration'] = duration; item['kind'] = category(item['title'], duration)
-                    result = card(item)
-                if data.get('image'): result['vod_pic'] = data['image']
+                    result = card(item,self.spoiler)
+                if data.get('image') and not self.spoiler: result['vod_pic'] = data['image']
                 hls(data)
-                result.update({'vod_play_from':'央视官方HLS', 'vod_play_url':'播放$'+url, 'vod_content':'央视网公开节目；比赛时长以实际播放为准。'})
+                result.update({'vod_play_from':'央视官方HLS', 'vod_play_url':'播放$'+url, 'vod_content':'央视网公开节目；云端清单检测不代表家庭网络可播。如直连失败，请在“NBA官方网页”源打开同一比赛。'})
             except Exception as exc:
                 print('NBA detail:', str(exc))
-                result.update({'vod_content':'暂未取得官方播放地址；请检查网络或在官方网页观看。','vod_play_from':'','vod_play_url':''})
+                result.update({'vod_content':'暂未取得官方播放地址；请在NBA官方网页源打开相应比赛。','vod_play_from':'','vod_play_url':''})
             results.append(result)
         return {'list': results}
     def playerContent(self, flag, id, vipFlags):

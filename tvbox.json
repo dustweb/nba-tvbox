@@ -2,13 +2,18 @@
   "sites": [
     {
       "key": "nba_cctv",
-      "name": "NBA｜央视体育专用",
+      "name": "NBA｜央视直连点播",
       "type": 3,
       "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/nba.py",
-      "ext": "{\"index_url\": \"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\"}",
+      "ext": "{\"index_url\":\"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\",\"youtube_index\":\"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/youtube.json\",\"spoiler\":true,\"mode\":\"direct\"}",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.78
+      },
+      "timeout": 40
     }
   ]
 }

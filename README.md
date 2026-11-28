@@ -1,58 +1,66 @@
-# NBA-TVBox V0.2.0 测试版
+# NBA-TVBox 1.0.0-rc.1
 
-仅聚合央视网公开NBA视频目录，不提供直播破解、不绕过会员或地区限制、不下载或代理视频文件。完整录像仅在题名明确为完整回放且公开时长达到70分钟时列入；有比赛类型且时长达到70分钟的疑似整场比赛进入“长时比赛（待核验）”，其余保留待核验分类。防剧透仅针对显示标题做规则过滤，无法保证所有标题、封面和实际画面无剧透。
+面向安卓电视的 NBA 比赛录像与集锦聚合仓库。此版本为**完整部署候选版，电视端验收尚未完成**；不把目录、视频地址或云端清单可用等同于真机可播。
 
-## 接口
+## 电视直接使用（优先）
 
-适用于支持 Python 爬虫的 FongMi 等客户端。备份原配置后，分别导入测试：
+支持最新版 FongMi TV/影视 + 对应 ABI 的 Python 模块。备份现有接口后导入：
 
-- A 现成央视测试：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/existing-cctv.json
-- B 自建央视体育：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/tvbox.json
-- B 旧入口兼容测试：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/tvbox-legacy.json
+    https://raw.githubusercontent.com/dustweb/nba-tvbox/main/sports.json
 
-A 源码由 https://github.com/kjxhb/tvbox 提供，未经过本项目安全审计。使用不含私人账号的测试客户端。B 仅使用央视公开目录、节目网页、官方接口返回的HLS地址，不修改码率、不使用外部解析站。B 可按日期、球队和视频分类搜索。
+两个内置来源：
 
-## 局域网试用
+- NBA｜官方网页观看：可用遥控器选央视具体比赛、官方 NBA YouTube 目录，点击卡片打开官方网页；也包含 NBA 官方经典赛事、B站账号搜索入口。要求客户端支持 Spider action/web。网页内播放、登录和地区权限由原平台决定。B站尚未自动采集账号视频，不是独立直连线路。
+- NBA｜央视直连点播：返回央视公开接口原始 HLS 地址，不修改地址、不转发媒体、不代理绕过地区或会员限制。GitHub 云端实测曾返回 HTTP 403，请在家庭网络验证；失败时选择官方网页源。
 
-下载仓库，进入根目录运行：
+默认按球队/日期及类型展示视频；30队中文、英文与缩写搜索。默认隐藏比分及结果相关原标题和封面，不能保证官方网页、实际视频或其他来源无剧透。日期是网页发布时间，不一定是比赛日期。完整录像须题名明确且时长至少70分钟；长时比赛仍标记待核验。YouTube 的 FULL GAME HIGHLIGHTS 始终归集锦，不当作全场录像。
 
-    python3 -m http.server 8765 --bind 0.0.0.0
+原有接口继续保留：
 
-电视与电脑连接同一个局域网。填入 http://电脑局域网IP:8765/existing-cctv.json 或 http://电脑局域网IP:8765/tvbox-local.json，旧版尝试 tvbox-legacy-local.json。不要将服务暴露至公网。A 搜索 NBA 或球队；B 尝试最新NBA视频和比赛录像（待核验）。候选比赛不保证完整。
+    https://raw.githubusercontent.com/dustweb/nba-tvbox/main/tvbox.json
+    https://raw.githubusercontent.com/dustweb/nba-tvbox/main/tvbox-legacy.json
+    https://raw.githubusercontent.com/dustweb/nba-tvbox/main/existing-cctv.json
 
-## 自动更新与测试
+第三方原版央视源仅供单独对照测试，未安全审计，已从默认聚合入口移除。若电视不支持 action/web 或 Python，请使用局域网版。
 
-    python3 -m unittest discover -s tests -v
-    python3 scripts/update.py
+## 无 Python 模块：Docker 局域网版
 
-在 Actions 手动运行 Refresh official NBA catalogue，之后每两小时尝试更新最近30天目录。请求失败时保留原索引。必要时运行 python scripts/configure.py owner/repo branch 调整配置。GitHub Actions 需要 contents: write 权限。
+    git clone https://github.com/dustweb/nba-tvbox.git
+    cd nba-tvbox
+    NBA_BIND_IP=192.168.31.100 docker compose up -d --build
 
-单元测试使用模拟网页及模拟HLS，不代表真实视频可播放。赛事索引由 Actions 更新，HLS 清单可访问不等于实际播放成功。若目录结构变化、接口要求授权或地区限制，应停止解析或使用官方网页观看。当前仅接入央视，B站、NBA官网尚未接入。
+替换为服务器实际局域网 IP；Windows PowerShell 可先运行 $env:NBA_BIND_IP="192.168.31.100"。默认仅监听127.0.0.1。电视、服务器应连接同一局域网，不向公网开放端口。
 
-参考：https://sports.cctv.com/nba/videos/ 、https://github.com/FongMi/CatVodSpider 、https://github.com/kjxhb/tvbox
+- TVBox Type-1 接口：http://服务器IP:8765/tvbox.json
+- 浏览器大屏目录：http://服务器IP:8765/
+- 健康报告：http://服务器IP:8765/health
 
-## V0.2 新入口及诊断
+Type-1 API 只提供央视直连，在播放时返回官方 URL 的302跳转，电视仍需可访问央视 CDN。浏览器大屏目录则提供官方网页观看、搜索及日期分类。Docker 包含自动更新容器，间隔两小时刷新本地数据。没有Docker也可执行 python server.py 和 python scripts/refresh_loop.py（分别启动；需Python 3.10+）。
 
-- 统一配置（含自建及原版央视）：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/sports.json
-- 旧接口继续保留。FongMi 较新版本需在模块页安装与 ABI 匹配的 Python 模块（Chaquopy），然后重启。
-- 诊断：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/health.json 。区分目录采集、元数据时长、HLS 清单、尚未探测与失败；不保存临时媒体链接。
-- 时长优先使用央视接口公开的 totalLength/duration（含 video/data 嵌套），若未知则仅从完整 VOD 媒体清单的 EXTINF 合计时长推断。
-- 目前只有央视上游。B站官方内容可从 https://www.bilibili.com/video/BV1DsGQ6cEfX/ 查看；平台页面若拒绝自动访问则停止，不使用规避方法。尚未接入B站 TVBox 播放线路。
+## 更新和诊断
 
-## 不支持 Python 模块的电视：局域网 Type-1 API（实验版）
+Actions 每两小时更新央视30天视频索引和独立NBA官方YouTube公开频道Feed；Feed失败时保留已有合法目录、保留官方频道入口。不绕过 HTTP 403/412、登录及付费限制。对于反复403的云端播放清单，降低探测频率，不把失败视为可播放。官方页面、元数据、HLS清单可达及实际播放分别判断。
 
-在已安装 Python 3.12 的电脑或家庭服务器上：
+- https://github.com/dustweb/nba-tvbox/actions
+- https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/health.json
+- https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/youtube.json
 
-    python scripts/update.py --probe 12
-    python server.py
+单元测试：python -m unittest discover -s tests -v 。发布工作流包含 Docker 构建、HTTP smoke test；通过后发布预发行版和源码压缩包。真机验收通过后再决定转正式稳定版。
 
-电视与服务器位于同一局域网，导入 http://电脑局域网IP:8765/tvbox.json ，如 192.168.1.2 则填 http://192.168.1.2:8765/tvbox.json。服务器读取本地 data/index.json，播放时重新请求央视公开接口并返回 302 跳转，不代理媒体内容。播放器仍需能直接连接央视 CDN。
+## 验收
 
-也可以用 Docker Compose：
+1. 导入 sports.json，打开“NBA｜官方网页观看”→“长时比赛（待核验）”，选一场比赛；检查能否进入对应央视官方页面并播放。
+2. 切换“NBA｜央视直连点播”试同一场；若失败，记录错误码与网络，官方页面若也不可播，应使用授权官方应用。
+3. 测试 NBA 官方频道、经典比赛入口；若要求登录，在平台自己的页面登录。不得向本仓库提交 Cookie、账号或令牌。
+4. 旧客户端使用 Docker Type-1 配置；若仅能浏览目录且不能直连，电视浏览器打开局域网大屏目录。
+5. 对照官方时长和实际视频，检查完整录像、集锦分类及防剧透。
 
-    NBA_BIND_IP=192.168.1.2 docker compose up -d --build
-    python scripts/update.py
+## 参考
 
-替换为实际服务器局域网 IP。Windows PowerShell 先设置 $env:NBA_BIND_IP="192.168.1.2" 再运行 docker compose up -d --build。Docker 默认仅绑定 127.0.0.1，明确设置 LAN IP 才能供电视使用。宿主机更新 data/ 后容器读取新索引；可定时执行 git pull 或 scripts/update.py。不要向公网开放端口。服务诊断 http://电脑局域网IP:8765/health 。
+- https://github.com/FongMi/CatVodSpider — Python action/web 示例
+- https://www.nba.com/watch/list/collection/classic-games
+- https://support.watch.nba.com/hc/en-us/articles/28006218859415-Classic-Games-and-Original-NBA-Content
+- https://www.youtube.com/channel/UCWJ2lWNubArHWmf3FIHbfcQ
+- https://sports.cctv.com/nba/videos/
 
-单元测试覆盖分类、时长、清单读取、探测轮换及 HTTP API 数据构造。电视真机、Docker 与实际媒体播放仍需验证。
+本项目仅提供公开索引及官方观看入口，不保存媒体文件或登录凭据。

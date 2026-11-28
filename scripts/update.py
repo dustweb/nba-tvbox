@@ -51,9 +51,11 @@ def main():
     cutoff=(now-timedelta(days=30)).date().isoformat()
     items=sorted([x for x in merged.values() if x.get('date','')>=cutoff],key=lambda x:x['date'],reverse=True)
     if not items: raise RuntimeError('No recent entries; preserving previous index')
-    attempts=0
-    for x in choose_probes(items,max(0,min(args.probe,20))):
+    attempts=0; consecutive_403=0
+    eligible=[x for x in items if x.get('last_error')!='http_403' or (x.get('checked_at') or '') < (now-timedelta(hours=24)).isoformat(timespec='seconds')]
+    for x in choose_probes(eligible,max(0,min(args.probe,20))):
         attempts+=1; x['checked_at']=stamp
+        stage='metadata'
         try:
             data=nba.info(x['url'])
             url=nba.hls(data)
@@ -62,15 +64,21 @@ def main():
                 x['duration']=duration; x['duration_source']='official_metadata'
             if data.get('image') and not x.get('image'): x['image']=data['image']
             x['probe_status']='url_ok'
-            # HLS checks are independent from the metadata-duration field.
+            # Stop repeating refused CDN requests in the same cloud run.
+            if consecutive_403>=3:
+                x['probe_status']='not_rechecked'; x.pop('last_error',None)
+                x['kind']=nba.category(x['title'],x.get('duration',0))
+                continue
+            stage='manifest'
             probe=nba.check_manifest(url)
             if not duration and probe['duration']:
                 x['duration']=probe['duration']; x['duration_source']='hls_vod_playlist'
-            x['probe_status']='manifest_ok'; x['failures']=0; x.pop('last_error',None)
+            x['probe_status']='manifest_ok'; x['failures']=0; x.pop('last_error',None); consecutive_403=0
         except Exception as exc:
-            x['probe_status']='manifest_unavailable' if x.get('probe_status')=='url_ok' else 'unavailable'
+            x['probe_status']='manifest_unavailable' if stage=='manifest' else 'unavailable'
             x['failures']=int(x.get('failures',0))+1
             x['last_error']=nba.failure_code(exc)
+            if stage=='manifest': consecutive_403=consecutive_403+1 if x['last_error']=='http_403' else 0
             print('Probe failed:',x['url'],x['last_error'],file=sys.stderr)
         x['kind']=nba.category(x['title'],x.get('duration',0))
         time.sleep(0.6)

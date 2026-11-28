@@ -11,8 +11,10 @@ on:
       - 'scripts/**'
       - 'tests/**'
       - 'server.py'
+      - 'web/**'
       - 'Dockerfile'
       - 'compose.yaml'
+      - 'VERSION'
 permissions:
   contents: write
 concurrency:
@@ -21,15 +23,20 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
-      - run: python scripts/update.py
-      - name: Configure published index URL and commit metadata
+      - name: Refresh CCTV index
+        id: cctv
+        continue-on-error: true
+        run: python scripts/update.py
+      - name: Refresh public NBA channel feed
+        run: python scripts/update_youtube.py
+      - name: Configure published URLs and commit metadata
         env:
           REPO: ${{ github.repository }}
           BRANCH: ${{ github.event.repository.default_branch }}
@@ -37,8 +44,11 @@ jobs:
           python scripts/configure.py "$REPO" "$BRANCH"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/index.json data/health.json tvbox.json tvbox-legacy.json sports.json
+          git add data/index.json data/health.json data/youtube.json tvbox.json tvbox-legacy.json sports.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public NBA video catalogue'
             git push
           fi
+      - name: Report CCTV catalogue failure
+        if: steps.cctv.outcome == 'failure'
+        run: exit 1

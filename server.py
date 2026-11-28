@@ -9,6 +9,7 @@ from spider import nba
 ROOT=Path(__file__).resolve().parent
 INDEX=ROOT/'data/index.json'
 HEALTH=ROOT/'data/health.json'
+YOUTUBE=ROOT/'data/youtube.json'
 CLASSES={str(i+1): (key,name) for i,(key,name) in enumerate(nba.CLASSES)}
 
 def item_id(item):
@@ -47,8 +48,7 @@ def catalogue(query,base,records):
     if ids:
         return {'list':[vod_card(x,base,True) for x in records if item_id(x) in ids]}
     kind=CLASSES.get(q('t'),('all',''))[0]
-    terms=q('wd').lower().split()
-    filtered=[x for x in records if (kind=='all' or kind==x.get('kind')) and all(t in (x['title']+' '+x.get('date','')).lower() for t in terms)]
+    filtered=[x for x in records if (kind=='all' or kind==x.get('kind')) and nba.matches(x,q('team'),q('days'),q('wd'))]
     try: pg=max(1,min(10000,int(q('pg','1'))))
     except ValueError: pg=1
     count=len(filtered)
@@ -63,10 +63,20 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(status); self.send_header('Content-Type','application/json; charset=utf-8')
         self.send_header('Cache-Control','no-store'); self.send_header('Content-Length',str(len(body)))
         self.end_headers(); self.wfile.write(body)
+    def send_html(self,body):
+        self.send_response(200); self.send_header('Content-Type','text/html; charset=utf-8')
+        self.send_header('Cache-Control','no-store'); self.send_header('Content-Length',str(len(body)))
+        self.end_headers(); self.wfile.write(body)
     def do_GET(self):
         p=urlsplit(self.path)
         try: base=valid_base(self.headers.get('Host',''))
         except ValueError: return self.send_json({'error':'invalid_base'},400)
+        if p.path=='/':
+            return self.send_html((ROOT/'web/index.html').read_bytes())
+        if p.path in ('/data/index.json','/data/youtube.json'):
+            target=INDEX if p.path.endswith('/index.json') else YOUTUBE
+            try: return self.send_json(json.loads(target.read_text(encoding='utf-8')))
+            except (OSError,ValueError): return self.send_json({'items':[],'status':'unavailable'},503)
         if p.path=='/tvbox.json':
             return self.send_json({'sites':[{'key':'nba_lan','name':'NBA央视｜局域网','type':1,'api':base+'/api.php/provide/vod/','searchable':1,'quickSearch':1,'filterable':0,'style':{'type':'rect','ratio':1.78}}]})
         if p.path in ('/api.php/provide/vod','/api.php/provide/vod/'):
@@ -74,7 +84,9 @@ class Handler(BaseHTTPRequestHandler):
         if p.path=='/health':
             try: health=json.loads(HEALTH.read_text(encoding='utf-8'))
             except (OSError,ValueError): health={'catalogue':'unknown'}
-            return self.send_json({'service':'ok','index_items':len(items()),'upstream':health})
+            try: yt=json.loads(YOUTUBE.read_text(encoding='utf-8')); yt_summary={k:yt.get(k) for k in ('status','updated_at','checked_at')}; yt_summary['total']=len(yt.get('items',[]))
+            except (OSError,ValueError): yt_summary={'status':'unknown'}
+            return self.send_json({'service':'ok','index_items':len(items()),'upstream':health,'youtube':yt_summary})
         m=re.fullmatch(r'/play/([a-f0-9]{24})\.m3u8',p.path)
         if m:
             record=next((x for x in items() if item_id(x)==m.group(1)),None)
@@ -91,4 +103,4 @@ class Handler(BaseHTTPRequestHandler):
 
 if __name__=='__main__':
     port=int(os.getenv('PORT','8765'))
-    ThreadingHTTPServer(('0.0.0.0',port),Handler).serve_forever()
+    ThreadingHTTPServer((os.getenv('BIND','0.0.0.0'),port),Handler).serve_forever()

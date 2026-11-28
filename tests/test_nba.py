@@ -65,4 +65,42 @@ class Tests(unittest.TestCase):
         items=[{'kind':'candidate','date':'2026-11-28','checked_at':'2026-11-28T12:00:00'},{'kind':'candidate','date':'2026-11-27'},{'kind':'highlight','date':'2026-11-28'}]
         selected=choose_probes(items,2)
         self.assertEqual(selected[0]['date'],'2026-11-27'); self.assertEqual(selected[1]['kind'],'highlight')
+    def test_team_aliases(self):
+        self.assertEqual(set(nba.team_ids('LAKERS at WARRIORS')),{'LAL','GSW'})
+        self.assertTrue(nba.matches({'title':'[NBA]独行侠VS湖人','date':'2026-11-25'},team='DAL',query='LAL'))
+        self.assertFalse(nba.matches({'title':'火箭VS勇士','date':'2026-11-25'},team='LAL'))
+        self.assertEqual(len(nba.TEAMS),30)
+    def test_strict_spoiler(self):
+        c=nba.card({'url':URL,'title':'[NBA]湖人120-101战胜勇士','image':'https://example.org/pic.jpg','date':'2026-11-25','kind':'highlight'})
+        self.assertNotIn('120',c['vod_name']); self.assertNotIn('战胜',c['vod_name'])
+        self.assertEqual(c['vod_pic'],'')
+    def test_web_mode(self):
+        s=nba.Spider(); s.init('{"mode":"web"}')
+        self.assertEqual(s.homeContent(True)['class'][0]['type_id'],'portals')
+        self.assertIn('team',[x['key'] for x in s.homeContent(True)['filters']['all']])
+        self.assertEqual(s.action('portal:nba')['web']['url'],'https://www.nba.com/watch/list/collection/classic-games')
+        self.assertEqual(s.action('cctv:'+URL)['web']['url'],URL)
+        self.assertNotIn('web',s.action('cctv:https://example.org/2026/11/25/VIDEa.shtml'))
+        self.assertNotIn('web',s.action('portal:unknown'))
+        with patch.object(s,'items',return_value=[{'url':URL,'title':'[NBA]独行侠VS掘金','date':'2026-11-25','kind':'candidate'}]):
+            c=s.categoryContent('all','1',True,{'team':'DAL'})['list'][0]
+            self.assertEqual(c['action'],'cctv:'+URL)
+    def test_youtube_feed(self):
+        channel=nba.YOUTUBE_CHANNEL
+        xml='<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015"><yt:channelId>'+channel+'</yt:channelId><entry><yt:videoId>abcdefghijk</yt:videoId><yt:channelId>'+channel+'</yt:channelId><title>LAKERS at WARRIORS | FULL GAME HIGHLIGHTS</title><published>2026-11-25T00:00:00Z</published></entry></feed>'
+        item=nba.youtube_items(xml)[0]
+        self.assertEqual(item['kind'],'highlight')
+        self.assertEqual(item['url'],'https://www.youtube.com/watch?v=abcdefghijk')
+        with self.assertRaises(ValueError): nba.youtube_items(xml.replace(channel,'not-nba'))
+        s=nba.Spider(); s.init('{"mode":"web"}')
+        with patch.object(s,'youtube',return_value=[item]):
+            self.assertEqual(s.action('yt:abcdefghijk')['web']['url'],item['url'])
+            self.assertNotIn('web',s.action('yt:zzzzzzzzzzz'))
+    def test_official_url_restrictions(self):
+        self.assertTrue(nba.official_page(URL))
+        self.assertFalse(nba.official_page(URL+'?other=1'))
+        self.assertFalse(nba.official_page(URL.replace('sports.cctv.com','a@sports.cctv.com')))
+        self.assertFalse(nba.official_page(None))
+    def test_paging_invalid(self):
+        self.assertEqual(nba.page_cards([], 'invalid')['page'],1)
 if __name__=='__main__': unittest.main()

@@ -1,0 +1,41 @@
+name: Build NBA-TVBox release candidate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - VERSION
+      - '.github/workflows/release.yml'
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test source and API
+        run: python -m unittest discover -s tests -v
+      - name: Build Docker image
+        run: docker build -t nba-tvbox:rc .
+      - name: Smoke test container
+        run: |
+          docker run -d --name nba-smoke -p 127.0.0.1:8765:8765 nba-tvbox:rc
+          trap 'docker rm -f nba-smoke >/dev/null 2>&1 || true' EXIT
+          for i in $(seq 1 20); do if curl -fsS http://127.0.0.1:8765/health >/tmp/nba-health.json; then break; fi; sleep 1; done
+          python -c "import json; assert json.load(open('/tmp/nba-health.json'))['service']=='ok'"
+          curl -fsS http://127.0.0.1:8765/tvbox.json | python -c "import json,sys; assert json.load(sys.stdin)['sites'][0]['type']==1"
+          curl -fsS http://127.0.0.1:8765/ | grep -q 'NBA 体育点播'
+      - name: Package tested snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="$(tr -d '\r\n' < VERSION)"
+          tag="v$version"
+          git archive --format=zip --prefix=nba-tvbox/ -o "nba-tvbox-$version.zip" "$GITHUB_SHA"
+          if gh release view "$tag" >/dev/null 2>&1; then echo "Release already exists; increment VERSION for a new snapshot."; else
+            gh release create "$tag" "nba-tvbox-$version.zip" --target "$GITHUB_SHA" --title "NBA-TVBox $version | TV acceptance pending" --prerelease --notes "Code and container smoke tests passed. Official web navigation requires compatible FongMi; direct media may be blocked by the provider. TV playback is not yet validated."
+          fi
