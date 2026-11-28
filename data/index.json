@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-11-28T13:43:03+08:00",
+  "updated_at": "2026-11-28T13:59:01+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDErZMIEfkTLc9qUSzFWAEc261128.shtml",
@@ -2239,9 +2239,9 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/07/0d3901595c7244b38adcebf61b75585a-64653247-1.jpg",
       "kind": "highlight",
       "duration": 198,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-11-28T13:43:03+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -2260,9 +2260,9 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/11/07/bea498a172a443a58a0e969608d779f9-64652371-1.jpg",
       "kind": "highlight",
       "duration": 63,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-11-28T13:43:03+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -2273,9 +2273,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/07/abf66705c39040a1ad58aa20ee9d4c21-64652309-1.jpg",
       "kind": "highlight",
       "duration": 183,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-11-28T13:43:03+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -2294,9 +2294,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/07/7f71c1f7d6da4d8ab05455a29dcbf607-64652161-1.jpg",
       "kind": "highlight",
       "duration": 178,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-11-28T13:43:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://sports.cctv.com/2026/11/07/VIDEyNVvEgsDz2ssHwNZRgIS261107.shtml",
@@ -2321,9 +2321,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/07/d1856c40d79d42b8b3cd816e8e195adb-64650421-1.jpg",
       "kind": "highlight",
       "duration": 171,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-11-28T13:43:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://sports.cctv.com/2026/11/07/VIDEeLoBMgmBGr5Yh3McOiw4261107.shtml",
@@ -2332,9 +2332,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/07/77b0806e8bb44b10a1fda721676ec8cc-64650443-1.jpg",
       "kind": "highlight",
       "duration": 179,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-11-28T13:43:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://sports.cctv.com/2026/11/07/VIDE9C1HXy1Ds0D9e4TV3zCr261107.shtml",
@@ -2383,9 +2383,9 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/07/4c037650b46b4569abbbd42eea19aed5-64649193-1.jpg",
       "kind": "highlight",
       "duration": 166,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-11-28T13:43:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://sports.cctv.com/2026/11/07/VIDEyFIAaPfPCTMshMSc47Ol261107.shtml",
@@ -2426,9 +2426,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/07/29e7b6bb90254f6c9cc17f58d9adfcab-64648609-1.jpg",
       "kind": "highlight",
       "duration": 157,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-11-28T13:43:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://sports.cctv.com/2026/11/07/VIDEk3EoA5yas5QOCbZPOgIr261107.shtml",
@@ -2453,9 +2453,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/06/8d44941719e54d59a6b24944612b3c1b-64621843-1.jpg",
       "kind": "top",
       "duration": 69,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-11-28T13:43:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/11/06/VIDE8uB19CKNkwiXPBcrrS2z261106.shtml",
@@ -2472,9 +2472,9 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/11/05/bee717794e18410797a3f76b340b92a4-64583559-1.jpg",
       "kind": "top",
       "duration": 70,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-11-28T13:43:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/11/05/VIDEI3hCOE7i4wkTKopxrne9261105.shtml",
@@ -2491,9 +2491,9 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/e2a6ae0035644bd789b9b23790cf25d5-64524451-1.jpg",
       "kind": "top",
       "duration": 152,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-11-28T13:43:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/11/03/VIDEaqmEO0MZCL5JbBHMYjgS261103.shtml",
@@ -2502,9 +2502,9 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/b76211bbf58f4239a098a4a43ecc6620-64510259-1.jpg",
       "kind": "top",
       "duration": 75,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-11-28T13:43:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/11/03/VIDEbEzQc856T9fd6Y6rPipH261103.shtml",
@@ -2531,25 +2531,40 @@
       "url": "https://sports.cctv.com/2026/11/03/VIDEqmZfFRXWss65IBBiZFfJ261103.shtml",
       "title": "[NBA]常规赛11月3日：热火VS湖人 集锦",
       "date": "2026-11-03",
-      "image": "",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/11/03/2ad6938646b14cc7ae4e5c262c5748f3-64502255-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 125,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDE210jM0E2oXuynvJNR6Bb261103.shtml",
       "title": "[NBA]常规赛11月3日：热火VS湖人 字母哥集锦",
       "date": "2026-11-03",
-      "image": "",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/0fa4b04f15954aa086b2278d049ba407-64501851-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 152,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDEObC7UWkGjTYEV2XM0XUs261103.shtml",
       "title": "[NBA]常规赛11月3日：热火VS湖人 东契奇集锦",
       "date": "2026-11-03",
-      "image": "",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/03/d6490ea5f2e741e9b43a20e4108728c6-64501695-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 168,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDEstyUZcTgdq3wMzJUDMJK261103.shtml",
@@ -2563,17 +2578,23 @@
       "url": "https://sports.cctv.com/2026/11/03/VIDE82YxwZA3qw6CExNkvkcr261103.shtml",
       "title": "[NBA]常规赛11月1日：国王VS灰熊 比赛回顾",
       "date": "2026-11-03",
-      "image": "",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/03/d043ae434a5740eebaf82eaff11812fc-64500699-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 133,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDEyOdEa54ntJcFSyOmtEJN261103.shtml",
       "title": "[NBA]常规赛11月1日：骑士VS雄鹿 比赛回顾",
       "date": "2026-11-03",
-      "image": "",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/03/3a546f6955d44d72b714b1bf61f51518-64500141-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 141,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDELabDU6z3xtRzOwGlbPA7261103.shtml",
@@ -2595,9 +2616,12 @@
       "url": "https://sports.cctv.com/2026/11/03/VIDEptYlNXHPfxm8iJonUgY8261103.shtml",
       "title": "[NBA]常规赛11月1日：雷霆VS火箭 比赛回顾",
       "date": "2026-11-03",
-      "image": "",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/03/ba770cdd81e846509dac0572908d576c-64499339-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 139,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDEPSx4w4mgW4htTduc9t21261103.shtml",
@@ -2635,9 +2659,12 @@
       "url": "https://sports.cctv.com/2026/11/03/VIDEIn3ZI7uLdBgfXubtjhr3261103.shtml",
       "title": "[NBA]常规赛10月31日：步行者VS热火 比赛回顾",
       "date": "2026-11-03",
-      "image": "",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/03/1b6f917adf5443e996b31f0e56401f4b-64498541-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 109,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDEa80ZAT6J2KA6pj4SCyLZ261103.shtml",
@@ -2667,9 +2694,12 @@
       "url": "https://sports.cctv.com/2026/10/31/VIDExmShQnrd8HOGeYvSqcB8261031.shtml",
       "title": "[NBA]NBA杯10月31日：湖人VS勇士 东契奇集锦",
       "date": "2026-10-31",
-      "image": "",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/10/31/b03b229366104b2bb06020728846399d-64388771-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 63,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
     },
     {
       "url": "https://sports.cctv.com/2026/10/31/VIDEVNALhmB1pODDMjUCsckN261031.shtml",
@@ -2688,17 +2718,23 @@
       "url": "https://sports.cctv.com/2026/10/31/VIDEhUuwMN973w5T1lw4mnoz261031.shtml",
       "title": "[NBA]NBA杯10月31日：湖人VS勇士 库里集锦",
       "date": "2026-10-31",
-      "image": "",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/10/31/7d397a9f1cd64b3b9a0492719453feab-64388497-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 95,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
     },
     {
       "url": "https://sports.cctv.com/2026/10/31/VIDEdBWcHwUwv2alm08pCxrq261031.shtml",
       "title": "[NBA]NBA杯10月31日：湖人VS勇士 集锦",
       "date": "2026-10-31",
-      "image": "",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/10/31/4bbbb11e883e4e07adefb0e8e23a2d36-64388459-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 169,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
     },
     {
       "url": "https://sports.cctv.com/2026/10/31/VIDEAg8ZznMUtEd39H2eAr1p261031.shtml",
@@ -2712,17 +2748,23 @@
       "url": "https://sports.cctv.com/2026/10/31/VIDEVdehjE2ODx9DtlWn3S1L261031.shtml",
       "title": "[NBA]常规赛10月29日：尼克斯VS公牛 比赛回顾",
       "date": "2026-10-31",
-      "image": "",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/10/31/573aa4c2415e49bb864b559a6567fb2c-64387489-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 99,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
     },
     {
       "url": "https://sports.cctv.com/2026/10/31/VIDENyKI7f1BZCMpEMHABsBA261031.shtml",
       "title": "[NBA]常规赛10月29日：76人VS步行者 比赛回顾",
       "date": "2026-10-31",
-      "image": "",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/10/31/fc403d5a8dd04aa5a78be69f728a0802-64386923-1.jpg",
       "kind": "highlight",
-      "duration": 0
+      "duration": 105,
+      "checked_at": "2026-11-28T13:59:01+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
     },
     {
       "url": "https://sports.cctv.com/2026/10/31/VIDECfrIjCJnAJyLViuZIQOC261031.shtml",

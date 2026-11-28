@@ -1,48 +1,68 @@
 {
   "source": "ESPN public NBA game summaries",
   "status": "no_verified_media",
-  "updated_at": "2026-11-28T05:42:54+00:00",
+  "updated_at": "2026-11-28T05:58:52+00:00",
   "items": [],
   "events": {
     "401909326": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     },
     "401909327": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     },
     "401909328": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     },
     "401909329": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     },
     "401909330": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     },
     "401909331": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     },
     "401909332": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     },
     "401909333": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     },
     "401909334": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     },
     "401909335": {
       "date": "2026-11-28",
-      "checked_at": "2026-11-28T05:42:54+00:00"
+      "checked_at": "2026-11-28T05:58:52+00:00",
+      "schema_revision": 2,
+      "denied": false
     }
   }
 }
