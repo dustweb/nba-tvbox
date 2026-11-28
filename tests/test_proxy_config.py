@@ -23,16 +23,24 @@ class TestProxyConfig(unittest.TestCase):
                     self.assertEqual(site['api'], prefix+BASE+'spider/nba.py')
                     opts = json.loads(site['ext'])
                     self.assertEqual(opts['index_url'], prefix+BASE+'data/index.json')
+                    self.assertEqual(opts['mode'], 'direct')
                     self.assertEqual(opts['mode'], json.loads(original['ext'])['mode'])
                     spider = nba.Spider()
                     spider.init(site['ext'])
                     self.assertEqual(spider.index_url, opts['index_url'])
+                    self.assertNotIn('web',spider.action('portal:cctv'))
                     with patch.object(nba,'fetch',return_value=json.dumps({'items':[
                         {'url':'https://sports.cctv.com/2026/11/25/VIDE9l5hdiKSWxiRBMUgzQsa261125.shtml',
                          'title':'[NBA]比赛','kind':'candidate','date':'2026-11-25'}
                     ]})) as fetch:
                         self.assertEqual(len(spider.items()),1)
                         fetch.assert_called_once_with(opts['index_url'])
+
+    def test_default_sources_are_native(self):
+        for name in ('sports.json','sports-local.json','tvbox.json','tvbox-local.json','native.json'):
+            config=json.loads((ROOT/name).read_text(encoding='utf-8'))
+            self.assertTrue(config['sites'])
+            self.assertTrue(all(json.loads(s['ext'])['mode']=='direct' for s in config['sites']))
 
     def test_generation_is_repeatable(self):
         with tempfile.TemporaryDirectory() as d:

@@ -113,4 +113,50 @@ class Tests(unittest.TestCase):
         self.assertNotIn('web',s.action('cctv:'+URL))
         s.init('{"mode":"web"}')
         self.assertNotIn('youtube',[c['type_id'] for c in s.homeContent(False)['class']])
+    def test_native_groups_and_part_order(self):
+        data={'status':'001','hls_url':'https://example.org/master.m3u8','video':{
+            'chapters4':[{'url':'https://example.org/part1.mp4'},{'url':'https://example.org/part2.mp4?token=fixture'}],
+            'chapters3':[{'url':'https://example.org/part1.mp4'},{'url':'https://example.org/part2.mp4?token=fixture'}],
+            'chapters2':[{'url':'https://example.org/part1.mp4'},{'url':'https://example.org/not-video.html'}]}}
+        groups=nba.native_groups(data)
+        self.assertEqual([g['key'] for g in groups],['hls','chapters4'])
+        playlist=nba.native_playlist(URL,groups)
+        self.assertEqual(len(playlist['vod_play_from'].split('$
+)),2)
+        episodes=playlist['vod_play_url'].split('$
+)[1].split('#')
+        self.assertEqual(len(episodes),2)
+        ident=episodes[1].split('
+)[1]
+        self.assertEqual(nba.native_play_id(ident),(URL,'chapters4',1))
+        s=nba.Spider();s.init('{"mode":"direct"}')
+        with patch.object(nba,'info',return_value=data):
+            result=s.playerContent('央视MP4 chapters4（分段）',ident,[])
+            self.assertEqual(result['url'],'https://example.org/part2.mp4?token=fixture')
+            self.assertEqual(result['format'],'video/mp4')
+            self.assertEqual(result['parse'],0)
+            self.assertEqual(result['jx'],0)
+            self.assertNotIn('web',result)
+    def test_native_mp4_only(self):
+        data={'status':'001','video':{'chapters':[{'url':'https://example.org/movie.mp4'}]}}
+        s=nba.Spider();s.init('{"mode":"direct"}')
+        with patch.object(s,'items',return_value=[{'url':URL,'title':'[NBA]比赛','date':'2026-11-25','kind':'candidate'}]),patch.object(nba,'info',return_value=data):
+            detail=s.detailContent([URL])['list'][0]
+            self.assertEqual(detail['vod_play_from'],'央视MP4 chapters')
+            self.assertNotIn('action',detail)
+            self.assertEqual(s.playerContent('',detail['vod_play_url'].split('
+)[1],[])['url'],'https://example.org/movie.mp4')
+    def test_native_does_not_open_web_on_error(self):
+        s=nba.Spider();s.init('{"mode":"direct"}')
+        with patch.object(s,'items',return_value=[{'url':URL,'title':'[NBA]比赛','date':'2026-11-25','kind':'candidate'}]),patch.object(nba,'info',return_value={'status':'001','hls_url':'https://example.org/watch.html'}):
+            detail=s.detailContent([URL])['list'][0]
+            self.assertEqual(detail['vod_play_url'],'')
+            self.assertNotIn('web',detail)
+            self.assertEqual(s.playerContent('',URL,[])['url'],'')
+    def test_native_rejects_bad_ids_and_denied_response(self):
+        self.assertEqual(nba.native_groups({'status':'403','hls_url':'https://example.org/m.m3u8','video':{'chapters':[{'url':'https://example.org/m.mp4'}]}}),[])
+        self.assertFalse(nba.valid_mp4('https://user:pass@example.org/m.mp4'))
+        self.assertFalse(nba.valid_mp4('https://example.org/m.mp4#x'))
+        for bad in ('portal:cctv',URL+'|mp4|unknown|0',URL+'|mp4|chapters|-1','https://example.org/m.mp4'):
+            with self.assertRaises(ValueError): nba.native_play_id(bad)
 if __name__=='__main__': unittest.main()

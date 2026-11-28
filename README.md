@@ -1,4 +1,4 @@
-# NBA-TVBox 1.0.0-rc.2
+# NBA-TVBox 1.0.0-rc.3
 
 面向安卓电视的 NBA 比赛录像与集锦聚合仓库。此版本为**完整部署候选版，电视端验收尚未完成**；不把目录、视频地址或云端清单可用等同于真机可播。
 
@@ -8,12 +8,9 @@
 
     https://raw.githubusercontent.com/dustweb/nba-tvbox/main/sports.json
 
-三个内置来源：
+默认只提供真正的“NBA｜视频点播”站源，不再提供官方网页导航卡片。
 
-- NBA｜央视频官方回看：官方首页、已确认的2025/26赛季总决赛G5回看（含选集）及央视频TV官方安装入口。仅官方网页导航，非内置播放器直连；未获得可验证的公开第三方点播接口，不调用未公开鉴权接口。
-
-- NBA｜官方网页观看：可用遥控器选央视具体比赛，点击卡片打开官方网页；也包含 NBA 官方经典赛事、B站账号搜索入口。要求客户端支持 Spider action/web。网页内播放、登录和地区权限由原平台决定。B站尚未自动采集账号视频，不是独立直连线路。
-- NBA｜央视直连点播：返回央视公开接口原始 HLS 地址，不修改地址、不转发媒体、不代理绕过地区或会员限制。GitHub 云端实测曾返回 HTTP 403，请在家庭网络验证；失败时选择官方网页源。
+- NBA｜视频点播：央视网公开接口明确返回的 HLS 和 MP4 原始媒体格式。MP4 多分段按顺序列出，不把一段当整场。不嗅探网页，不跳转网页，不修改媒体地址或绕过访问限制。未取得直链则显示错误。央视频暂未获得可验证的直连，已从默认配置移除。
 
 默认按球队/日期及类型展示视频；30队中文、英文与缩写搜索。默认隐藏比分及结果相关原标题和封面，不能保证官方网页、实际视频或其他来源无剧透。日期是网页发布时间，不一定是比赛日期。完整录像须题名明确且时长至少70分钟；长时比赛仍标记待核验。
 
@@ -27,7 +24,15 @@
 
 ## GitHub 全代理配置（网络访问异常时使用）
 
-以下接口同时代理外层 JSON、Python 爬虫脚本和 GitHub 赛事索引；两组代理相互独立。央视、央视频官方网页及媒体请求仍由家庭网络直接访问，不经过 GitHub 代理。
+新版独立文件名避免旧聚合配置缓存：
+
+- https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/native-proxy.json
+- https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/native-ghfast.json
+- https://raw.githubusercontent.com/dustweb/nba-tvbox/main/native.json
+
+原聚合接口也已统一改成原生播放器模式。
+
+以下接口同时代理外层 JSON、Python 爬虫脚本和 GitHub 赛事索引；两组代理相互独立。央视媒体请求由家庭网络直接访问，不经过 GitHub 代理。
 
 - GH-Proxy 聚合： https://gh-proxy.com/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/sports-proxy.json
 - GHFast 聚合： https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/sports-ghfast.json
@@ -63,10 +68,10 @@ Actions 每两小时更新央视30天视频索引。YouTube 自动采集已停�
 
 ## 验收
 
-1. 导入 sports.json，打开“NBA｜官方网页观看”→“长时比赛（待核验）”，选一场比赛；检查能否进入对应央视官方页面并播放。
-2. 切换“NBA｜央视直连点播”试同一场；若失败，记录错误码与网络，官方页面若也不可播，应使用授权官方应用。
-3. 测试央视频官方回看及经典比赛入口；若要求登录，在平台自己的页面登录。不得向本仓库提交 Cookie、账号或令牌。
-4. 旧客户端使用 Docker Type-1 配置；若仅能浏览目录且不能直连，电视浏览器打开局域网大屏目录。
+1. 导入 native.json 或 native-proxy.json；进入“NBA｜视频点播”→“长时比赛（待核验）”。
+2. 点击视频详情后选择官方实际提供的 HLS 或 MP4 分段线路。不存在的线路不会展示。播放失败不跳网页。
+3. 检查 data/native-health.json 的云端抽样结果，403不等于家庭网络必定失败，也不能保证真机播放。
+4. 旧客户端使用 Docker Type-1 配置（仍是央视HLS）；央视频、B站暂不提供原生点播线路。
 5. 对照官方时长和实际视频，检查完整录像、集锦分类及防剧透。
 
 ## 参考

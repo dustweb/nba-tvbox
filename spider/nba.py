@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Public CCTV NBA catalogue; direct official HLS only. No stream rewriting."""
+"""Public CCTV NBA catalogue; original HLS and MP4 formats only. No web fallback in native mode."""
 import json
 import re
 import time
@@ -257,6 +257,860 @@ def hls(data):
     if p.scheme not in ('https', 'http') or not p.hostname or p.username or p.password or any(c in url for c in '\r\n') or not re.search(r'\.m3u8(?:$|\?)', url, re.I):
         raise ValueError('未返回官方HLS清单')
     return url
+
+
+MP4_KEYS = ('chapters4','chapters3','chapters2','chapters','lowChapters')
+
+
+def valid_mp4(url):
+    if not isinstance(url,str): return False
+    try:
+        p=urlsplit(url)
+        return p.scheme in ('http','https') and bool(p.hostname) and not p.username and not p.password and not p.fragment and not any(c in url for c in '\r\n') and p.path.lower().endswith('.mp4')
+    except ValueError:
+        return False
+
+
+def native_groups(data):
+    """Only original URLs explicitly advertised by the public CCTV response.
+    Each chapter group is a full ordered sequence, never guessed or joined.
+    """
+    groups=[]
+    if not isinstance(data,dict): return groups
+    if 'status' in data and str(data['status'])!='001': return groups
+    try:
+        groups.append({'key':'hls','name':'央视官方HLS','format':'application/x-mpegURL','urls':[hls(data)]})
+    except (ValueError,TypeError):
+        pass
+    payload=data.get('data') if isinstance(data.get('data'),dict) else {}
+    video=data.get('video') if isinstance(data.get('video'),dict) else payload.get('video',{})
+    if not isinstance(video,dict): return groups
+    seen=set()
+    for key in MP4_KEYS:
+        parts=video.get(key)
+        if not isinstance(parts,list) or not parts or len(parts)>300: continue
+        urls=[x.get('url') if isinstance(x,dict) else None for x in parts]
+        if not all(valid_mp4(u) for u in urls): continue
+        signature=tuple(urls)
+        if signature in seen: continue
+        seen.add(signature)
+        groups.append({'key':key,'name':'央视MP4 '+key+('（分段）' if len(urls)>1 else ''),'format':'video/mp4','urls':urls})
+    return groups
+
+
+def native_playlist(page,groups):
+    if not official_page(page): raise ValueError('Invalid video identifier')
+    names=[]; sequences=[]
+    for group in groups:
+        names.append(group['name'])
+        if group['key']=='hls':
+            sequences.append('播放
+    """Inspect one public HLS playlist and at most one advertised variant.
+    No media segments are downloaded; availability is not a playback guarantee.
+    """
+    current = url
+    for _ in range(limit):
+        body = fetch(current)
+        if not body.lstrip('\ufeff \r\n\t').startswith('#EXTM3U'):
+            raise ValueError('官方地址未返回HLS清单')
+        lines = [line.strip() for line in body.splitlines() if line.strip()]
+        durations = []
+        for line in lines:
+            if line.startswith('#EXTINF:'):
+                try:
+                    n = float(line.split(':', 1)[1].split(',', 1)[0])
+                    if 0 < n < 86400:
+                        durations.append(n)
+                except ValueError:
+                    pass
+        if durations:
+            return {'manifest': 'ok', 'duration': int(sum(durations)) if '#EXT-X-ENDLIST' in lines else 0}
+        variant = next((lines[i+1] for i, line in enumerate(lines[:-1]) if line.startswith('#EXT-X-STREAM-INF:') and not lines[i+1].startswith('#')), '')
+        if not variant:
+            raise ValueError('HLS清单没有可用分片或子清单')
+        current = urljoin(current, variant)
+        if urlsplit(current).scheme not in ('http', 'https'):
+            raise ValueError('不支持的HLS清单协议')
+    raise ValueError('HLS子清单层级超过探测上限')
+
+
+def failure_code(exc):
+    if isinstance(exc, HTTPError):
+        return 'http_' + str(exc.code)
+    if isinstance(exc, URLError):
+        return 'network_error'
+    if isinstance(exc, TimeoutError):
+        return 'timeout'
+    if isinstance(exc, json.JSONDecodeError):
+        return 'invalid_json'
+    return 'unavailable'
+
+
+def card(item, spoiler=True):
+    kind = dict(CLASSES).get(item.get('kind'), 'NBA视频')
+    remarks = (item.get('date', '') + ' ' + kind).strip()
+    if item.get('duration', 0): remarks += '｜%d分钟' % (item['duration']//60)
+    if item.get('probe_status') == 'manifest_ok': remarks += '｜云端清单可达'
+    elif item.get('last_error') == 'http_403': remarks += '｜云端403'
+    return {'vod_id': item['url'], 'vod_name': safe_title(item,spoiler), 'vod_pic': '' if spoiler else item.get('image', ''), 'vod_remarks': remarks}
+
+
+def page_cards(cards, pg):
+    try: p = max(1, int(pg or 1))
+    except (TypeError,ValueError): p = 1
+    count = len(cards)
+    return {'list': cards[(p-1)*PAGE:p*PAGE], 'page': p, 'pagecount': max(1, (count+PAGE-1)//PAGE), 'limit': PAGE, 'total': count}
+
+
+def paged(items, pg):
+    return page_cards([card(i) for i in items],pg)
+
+
+def web_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result['action']='cctv:'+item['url']
+    result['vod_remarks']+='｜官方网页'
+    return result
+
+
+def youtube_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result.update({'vod_id':'yt:'+item['id'],'action':'yt:'+item['id'],'vod_remarks':item['date']+'｜NBA官方YouTube网页'})
+    return result
+
+
+def portal_cards(yangshipin=False):
+    return [{'vod_id':'portal:'+ident,'vod_name':name,'vod_remarks':remark,'action':'portal:'+ident,'style':{'type':'list'}} for ident,name,url,remark in OFFICIAL_LINKS if not yangshipin or ident.startswith('yangshipin')]
+
+
+class Spider(BaseSpider):
+    def __init__(self):
+        super().__init__(); self._items = []; self._ts = 0; self.index_url = DEFAULT_INDEX; self.offline_only = False
+        self.mode='direct'; self.spoiler=True; self.youtube_index=DEFAULT_YOUTUBE_INDEX; self._youtube=[]; self._youtube_ts=0
+    def getName(self): return '央视频官方回看' if self.mode=='yangshipin' else ('NBA官方网页' if self.mode=='web' else 'NBA央视视频点播')
+    def init(self, extend=''):
+        try:
+            cfg = json.loads(extend) if isinstance(extend, str) else (extend or {})
+            self.index_url = str(cfg.get('index_url') or DEFAULT_INDEX)
+            self.offline_only = bool(cfg.get('offline_only', False))
+            self.mode = cfg.get('mode') if cfg.get('mode') in ('web','yangshipin') else 'direct'
+            self.spoiler = cfg.get('spoiler',True) is not False
+            self.youtube_index = str(cfg.get('youtube_index') or DEFAULT_YOUTUBE_INDEX)
+        except (ValueError, TypeError, AttributeError):
+            self.index_url = DEFAULT_INDEX
+            self.offline_only = False
+    def getDependence(self): return []
+    def items(self):
+        if self._items and time.monotonic() - self._ts < 300:
+            return self._items
+        live, saved = [], []
+        if self.index_url:
+            try:
+                saved = json.loads(fetch(self.index_url)).get('items', [])
+                saved = [x for x in saved if isinstance(x, dict) and official_page(x.get('url', '')) and isinstance(x.get('title'), str)]
+            except Exception as exc:
+                print('NBA index:', str(exc))
+        try:
+            # Avoid blocking the TV on two requests when the periodically refreshed index is already present.
+            if not self.offline_only and not saved:
+                live = parse_catalog(fetch(CATALOG))
+        except Exception as exc:
+            print('NBA catalogue:', str(exc))
+        merged = {x['url']: x for x in saved}
+        for item in live:
+            old = merged.get(item['url'])
+            if old:
+                for key in ('duration', 'probe_status', 'checked_at', 'duration_source', 'failures', 'last_error'):
+                    if key in old: item[key] = old[key]
+                if not item.get('image'): item['image'] = old.get('image', '')
+                item['kind'] = category(item['title'], item.get('duration', 0))
+            merged[item['url']] = item
+        if merged:
+            self._items = sorted(merged.values(), key=lambda x: x.get('date',''), reverse=True)
+            self._ts = time.monotonic()
+        return self._items
+    def youtube(self):
+        if self._youtube_ts and time.monotonic()-self._youtube_ts<300: return self._youtube
+        try:
+            data=json.loads(fetch(self.youtube_index))
+            self._youtube=[x for x in data.get('items',[]) if isinstance(x,dict) and re.fullmatch(r'[A-Za-z0-9_-]{11}',str(x.get('id',''))) and x.get('url')=='https://www.youtube.com/watch?v='+x['id'] and isinstance(x.get('title'),str) and isinstance(x.get('date'),str)]
+        except Exception:
+            pass
+        self._youtube_ts=time.monotonic()
+        return self._youtube
+    def homeContent(self, filter):
+        if self.mode=='yangshipin': return {'class':[{'type_id':'portals','type_name':'央视频官方回看入口','type_flag':'1'}]}
+        classes=[{'type_id':k,'type_name':n} for k,n in CLASSES]
+        if self.mode=='web':
+            for c in classes: c['type_flag']='1'
+            classes=[{'type_id':'portals','type_name':'官方观看入口','type_flag':'1'},*classes]
+        if filter:
+            return {'class':classes,'filters':{c['type_id']:filter_rows() for c in classes if c['type_id']!='portals'}}
+        return {'class':classes}
+    def homeVideoContent(self):
+        if self.mode in ('web','yangshipin'): return {'list':portal_cards(self.mode=='yangshipin')}
+        records=self.items()
+        # Show actual match and highlight cards first, not navigation links.
+        priority={'replay':0,'long':0,'candidate':0,'highlight':1,'top':1,'other':2}
+        return page_cards([card(x,self.spoiler) for x in sorted(records,key=lambda x:priority.get(x.get('kind'),2))],1)
+    def categoryContent(self, tid, pg, filter, extend):
+        extend=extend if isinstance(extend,dict) else {}
+        team,days=extend.get('team',''),extend.get('days','')
+        if self.mode=='yangshipin': return page_cards(portal_cards(True),pg)
+        if self.mode=='web' and tid=='portals': return page_cards(portal_cards(),pg)
+        selected=[x for x in self.items() if (tid=='all' or x.get('kind')==tid) and matches(x,team,days)]
+        return page_cards([(web_card if self.mode=='web' else card)(x,self.spoiler) for x in selected],pg)
+    def searchContent(self, key, quick, pg='1'):
+        if self.mode=='yangshipin': return page_cards([x for x in portal_cards(True) if str(key).lower() in (x['vod_name']+' '+x['vod_remarks']).lower()],pg)
+        cards=[(web_card if self.mode=='web' else card)(x,self.spoiler) for x in self.items() if matches(x,query=key)]
+        return page_cards(cards,pg)
+    def action(self, action):
+        if self.mode not in ('web','yangshipin') or not isinstance(action,str): return {'msg':'当前站源不支持网页操作'}
+        if action.startswith('portal:'):
+            url=next((url for ident,name,url,remark in OFFICIAL_LINKS if ident==action[7:] and (self.mode!='yangshipin' or ident.startswith('yangshipin'))),'')
+        elif self.mode=='web' and action.startswith('cctv:') and official_page(action[5:]):
+            url=action[5:]
+        else: url=''
+        return {'web':{'url':url,'mode':'browser'}} if url else {'msg':'未找到官方观看入口'}
+    def detailContent(self, ids):
+        results = []
+        for url in ids:
+            if not official_page(url): continue
+            item = next((x for x in self.items() if x['url'] == url), None)
+            if not item: continue
+            result = card(item,self.spoiler)
+            try:
+                data = info(url)
+                duration = metadata_duration(data)
+                if duration:
+                    item['duration'] = duration; item['kind'] = category(item['title'], duration)
+                    result = card(item,self.spoiler)
+                if data.get('image') and not self.spoiler: result['vod_pic'] = data['image']
+                groups=native_groups(data)
+                if not groups: raise ValueError('没有公开直连媒体')
+                result.update(native_playlist(url,groups))
+                result['vod_content']='央视公开媒体原始地址；HLS为整条播放清单，MP4分段按官方顺序排列。能否播放以实际网络和平台授权为准。'
+            except Exception as exc:
+                print('NBA detail:', failure_code(exc))
+                result.update({'vod_content':'没有取得可用的官方直连媒体（'+failure_code(exc)+'），不跳转网页。','vod_play_from':'','vod_play_url':''})
+            results.append(result)
+        return {'list': results}
+    def playerContent(self, flag, id, vipFlags):
+        try:
+            page,key,index=native_play_id(id)
+            return select_native(info(page),key,index)
+        except Exception as exc:
+            print('NBA play:', failure_code(exc)); return {'parse':0, 'jx':0, 'url':'', 'msg':'央视官方视频接口不可用：'+failure_code(exc)}
+    def isVideoFormat(self, url): return valid_mp4(url) or bool(re.search(r'\.m3u8(?:$|\?)', url or '', re.I))
+    def manualVideoCheck(self): return False
+    def localProxy(self, param): return [404, 'text/plain', 'Not supported']
+    def destroy(self): pass
++page)
+        else:
+            count=len(group['urls'])
+            sequences.append('#'.join(('播放' if count==1 else '第%02d/%02d段'%(i+1,count))+'
+    """Inspect one public HLS playlist and at most one advertised variant.
+    No media segments are downloaded; availability is not a playback guarantee.
+    """
+    current = url
+    for _ in range(limit):
+        body = fetch(current)
+        if not body.lstrip('\ufeff \r\n\t').startswith('#EXTM3U'):
+            raise ValueError('官方地址未返回HLS清单')
+        lines = [line.strip() for line in body.splitlines() if line.strip()]
+        durations = []
+        for line in lines:
+            if line.startswith('#EXTINF:'):
+                try:
+                    n = float(line.split(':', 1)[1].split(',', 1)[0])
+                    if 0 < n < 86400:
+                        durations.append(n)
+                except ValueError:
+                    pass
+        if durations:
+            return {'manifest': 'ok', 'duration': int(sum(durations)) if '#EXT-X-ENDLIST' in lines else 0}
+        variant = next((lines[i+1] for i, line in enumerate(lines[:-1]) if line.startswith('#EXT-X-STREAM-INF:') and not lines[i+1].startswith('#')), '')
+        if not variant:
+            raise ValueError('HLS清单没有可用分片或子清单')
+        current = urljoin(current, variant)
+        if urlsplit(current).scheme not in ('http', 'https'):
+            raise ValueError('不支持的HLS清单协议')
+    raise ValueError('HLS子清单层级超过探测上限')
+
+
+def failure_code(exc):
+    if isinstance(exc, HTTPError):
+        return 'http_' + str(exc.code)
+    if isinstance(exc, URLError):
+        return 'network_error'
+    if isinstance(exc, TimeoutError):
+        return 'timeout'
+    if isinstance(exc, json.JSONDecodeError):
+        return 'invalid_json'
+    return 'unavailable'
+
+
+def card(item, spoiler=True):
+    kind = dict(CLASSES).get(item.get('kind'), 'NBA视频')
+    remarks = (item.get('date', '') + ' ' + kind).strip()
+    if item.get('duration', 0): remarks += '｜%d分钟' % (item['duration']//60)
+    if item.get('probe_status') == 'manifest_ok': remarks += '｜云端清单可达'
+    elif item.get('last_error') == 'http_403': remarks += '｜云端403'
+    return {'vod_id': item['url'], 'vod_name': safe_title(item,spoiler), 'vod_pic': '' if spoiler else item.get('image', ''), 'vod_remarks': remarks}
+
+
+def page_cards(cards, pg):
+    try: p = max(1, int(pg or 1))
+    except (TypeError,ValueError): p = 1
+    count = len(cards)
+    return {'list': cards[(p-1)*PAGE:p*PAGE], 'page': p, 'pagecount': max(1, (count+PAGE-1)//PAGE), 'limit': PAGE, 'total': count}
+
+
+def paged(items, pg):
+    return page_cards([card(i) for i in items],pg)
+
+
+def web_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result['action']='cctv:'+item['url']
+    result['vod_remarks']+='｜官方网页'
+    return result
+
+
+def youtube_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result.update({'vod_id':'yt:'+item['id'],'action':'yt:'+item['id'],'vod_remarks':item['date']+'｜NBA官方YouTube网页'})
+    return result
+
+
+def portal_cards(yangshipin=False):
+    return [{'vod_id':'portal:'+ident,'vod_name':name,'vod_remarks':remark,'action':'portal:'+ident,'style':{'type':'list'}} for ident,name,url,remark in OFFICIAL_LINKS if not yangshipin or ident.startswith('yangshipin')]
+
+
+class Spider(BaseSpider):
+    def __init__(self):
+        super().__init__(); self._items = []; self._ts = 0; self.index_url = DEFAULT_INDEX; self.offline_only = False
+        self.mode='direct'; self.spoiler=True; self.youtube_index=DEFAULT_YOUTUBE_INDEX; self._youtube=[]; self._youtube_ts=0
+    def getName(self): return '央视频官方回看' if self.mode=='yangshipin' else ('NBA官方网页' if self.mode=='web' else 'NBA央视体育')
+    def init(self, extend=''):
+        try:
+            cfg = json.loads(extend) if isinstance(extend, str) else (extend or {})
+            self.index_url = str(cfg.get('index_url') or DEFAULT_INDEX)
+            self.offline_only = bool(cfg.get('offline_only', False))
+            self.mode = cfg.get('mode') if cfg.get('mode') in ('web','yangshipin') else 'direct'
+            self.spoiler = cfg.get('spoiler',True) is not False
+            self.youtube_index = str(cfg.get('youtube_index') or DEFAULT_YOUTUBE_INDEX)
+        except (ValueError, TypeError, AttributeError):
+            self.index_url = DEFAULT_INDEX
+            self.offline_only = False
+    def getDependence(self): return []
+    def items(self):
+        if self._items and time.monotonic() - self._ts < 300:
+            return self._items
+        live, saved = [], []
+        if self.index_url:
+            try:
+                saved = json.loads(fetch(self.index_url)).get('items', [])
+                saved = [x for x in saved if isinstance(x, dict) and official_page(x.get('url', '')) and isinstance(x.get('title'), str)]
+            except Exception as exc:
+                print('NBA index:', str(exc))
+        try:
+            # Avoid blocking the TV on two requests when the periodically refreshed index is already present.
+            if not self.offline_only and not saved:
+                live = parse_catalog(fetch(CATALOG))
+        except Exception as exc:
+            print('NBA catalogue:', str(exc))
+        merged = {x['url']: x for x in saved}
+        for item in live:
+            old = merged.get(item['url'])
+            if old:
+                for key in ('duration', 'probe_status', 'checked_at', 'duration_source', 'failures', 'last_error'):
+                    if key in old: item[key] = old[key]
+                if not item.get('image'): item['image'] = old.get('image', '')
+                item['kind'] = category(item['title'], item.get('duration', 0))
+            merged[item['url']] = item
+        if merged:
+            self._items = sorted(merged.values(), key=lambda x: x.get('date',''), reverse=True)
+            self._ts = time.monotonic()
+        return self._items
+    def youtube(self):
+        if self._youtube_ts and time.monotonic()-self._youtube_ts<300: return self._youtube
+        try:
+            data=json.loads(fetch(self.youtube_index))
+            self._youtube=[x for x in data.get('items',[]) if isinstance(x,dict) and re.fullmatch(r'[A-Za-z0-9_-]{11}',str(x.get('id',''))) and x.get('url')=='https://www.youtube.com/watch?v='+x['id'] and isinstance(x.get('title'),str) and isinstance(x.get('date'),str)]
+        except Exception:
+            pass
+        self._youtube_ts=time.monotonic()
+        return self._youtube
+    def homeContent(self, filter):
+        if self.mode=='yangshipin': return {'class':[{'type_id':'portals','type_name':'央视频官方回看入口','type_flag':'1'}]}
+        classes=[{'type_id':k,'type_name':n} for k,n in CLASSES]
+        if self.mode=='web':
+            for c in classes: c['type_flag']='1'
+            classes=[{'type_id':'portals','type_name':'官方观看入口','type_flag':'1'},*classes]
+        if filter:
+            return {'class':classes,'filters':{c['type_id']:filter_rows() for c in classes if c['type_id']!='portals'}}
+        return {'class':classes}
+    def homeVideoContent(self):
+        if self.mode in ('web','yangshipin'): return {'list':portal_cards(self.mode=='yangshipin')}
+        return page_cards([card(x,self.spoiler) for x in self.items()],1)
+    def categoryContent(self, tid, pg, filter, extend):
+        extend=extend if isinstance(extend,dict) else {}
+        team,days=extend.get('team',''),extend.get('days','')
+        if self.mode=='yangshipin': return page_cards(portal_cards(True),pg)
+        if self.mode=='web' and tid=='portals': return page_cards(portal_cards(),pg)
+        selected=[x for x in self.items() if (tid=='all' or x.get('kind')==tid) and matches(x,team,days)]
+        return page_cards([(web_card if self.mode=='web' else card)(x,self.spoiler) for x in selected],pg)
+    def searchContent(self, key, quick, pg='1'):
+        if self.mode=='yangshipin': return page_cards([x for x in portal_cards(True) if str(key).lower() in (x['vod_name']+' '+x['vod_remarks']).lower()],pg)
+        cards=[(web_card if self.mode=='web' else card)(x,self.spoiler) for x in self.items() if matches(x,query=key)]
+        return page_cards(cards,pg)
+    def action(self, action):
+        if self.mode not in ('web','yangshipin') or not isinstance(action,str): return {'msg':'当前站源不支持网页操作'}
+        if action.startswith('portal:'):
+            url=next((url for ident,name,url,remark in OFFICIAL_LINKS if ident==action[7:] and (self.mode!='yangshipin' or ident.startswith('yangshipin'))),'')
+        elif self.mode=='web' and action.startswith('cctv:') and official_page(action[5:]):
+            url=action[5:]
+        else: url=''
+        return {'web':{'url':url,'mode':'browser'}} if url else {'msg':'未找到官方观看入口'}
+    def detailContent(self, ids):
+        results = []
+        for url in ids:
+            if not official_page(url): continue
+            item = next((x for x in self.items() if x['url'] == url), None)
+            if not item: continue
+            result = card(item,self.spoiler)
+            try:
+                data = info(url)
+                duration = metadata_duration(data)
+                if duration:
+                    item['duration'] = duration; item['kind'] = category(item['title'], duration)
+                    result = card(item,self.spoiler)
+                if data.get('image') and not self.spoiler: result['vod_pic'] = data['image']
+                hls(data)
+                result.update({'vod_play_from':'央视官方HLS', 'vod_play_url':'播放$'+url, 'vod_content':'央视网公开节目；云端清单检测不代表家庭网络可播。如直连失败，请在“NBA官方网页”源打开同一比赛。'})
+            except Exception as exc:
+                print('NBA detail:', str(exc))
+                result.update({'vod_content':'暂未取得官方播放地址；请在NBA官方网页源打开相应比赛。','vod_play_from':'','vod_play_url':''})
+            results.append(result)
+        return {'list': results}
+    def playerContent(self, flag, id, vipFlags):
+        try:
+            return {'parse':0, 'url': hls(info(id)), 'header': HEADERS}
+        except Exception as exc:
+            print('NBA play:', failure_code(exc)); return {'parse':0, 'url':'', 'msg':'央视官方视频接口不可用：'+failure_code(exc)}
+    def isVideoFormat(self, url): return bool(re.search(r'\.m3u8(?:$|\?)', url or '', re.I))
+    def manualVideoCheck(self): return False
+    def localProxy(self, param): return [404, 'text/plain', 'Not supported']
+    def destroy(self): pass
++page+'|mp4|'+group['key']+'|'+str(i) for i in range(count)))
+    return {'vod_play_from':'$
+    """Inspect one public HLS playlist and at most one advertised variant.
+    No media segments are downloaded; availability is not a playback guarantee.
+    """
+    current = url
+    for _ in range(limit):
+        body = fetch(current)
+        if not body.lstrip('\ufeff \r\n\t').startswith('#EXTM3U'):
+            raise ValueError('官方地址未返回HLS清单')
+        lines = [line.strip() for line in body.splitlines() if line.strip()]
+        durations = []
+        for line in lines:
+            if line.startswith('#EXTINF:'):
+                try:
+                    n = float(line.split(':', 1)[1].split(',', 1)[0])
+                    if 0 < n < 86400:
+                        durations.append(n)
+                except ValueError:
+                    pass
+        if durations:
+            return {'manifest': 'ok', 'duration': int(sum(durations)) if '#EXT-X-ENDLIST' in lines else 0}
+        variant = next((lines[i+1] for i, line in enumerate(lines[:-1]) if line.startswith('#EXT-X-STREAM-INF:') and not lines[i+1].startswith('#')), '')
+        if not variant:
+            raise ValueError('HLS清单没有可用分片或子清单')
+        current = urljoin(current, variant)
+        if urlsplit(current).scheme not in ('http', 'https'):
+            raise ValueError('不支持的HLS清单协议')
+    raise ValueError('HLS子清单层级超过探测上限')
+
+
+def failure_code(exc):
+    if isinstance(exc, HTTPError):
+        return 'http_' + str(exc.code)
+    if isinstance(exc, URLError):
+        return 'network_error'
+    if isinstance(exc, TimeoutError):
+        return 'timeout'
+    if isinstance(exc, json.JSONDecodeError):
+        return 'invalid_json'
+    return 'unavailable'
+
+
+def card(item, spoiler=True):
+    kind = dict(CLASSES).get(item.get('kind'), 'NBA视频')
+    remarks = (item.get('date', '') + ' ' + kind).strip()
+    if item.get('duration', 0): remarks += '｜%d分钟' % (item['duration']//60)
+    if item.get('probe_status') == 'manifest_ok': remarks += '｜云端清单可达'
+    elif item.get('last_error') == 'http_403': remarks += '｜云端403'
+    return {'vod_id': item['url'], 'vod_name': safe_title(item,spoiler), 'vod_pic': '' if spoiler else item.get('image', ''), 'vod_remarks': remarks}
+
+
+def page_cards(cards, pg):
+    try: p = max(1, int(pg or 1))
+    except (TypeError,ValueError): p = 1
+    count = len(cards)
+    return {'list': cards[(p-1)*PAGE:p*PAGE], 'page': p, 'pagecount': max(1, (count+PAGE-1)//PAGE), 'limit': PAGE, 'total': count}
+
+
+def paged(items, pg):
+    return page_cards([card(i) for i in items],pg)
+
+
+def web_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result['action']='cctv:'+item['url']
+    result['vod_remarks']+='｜官方网页'
+    return result
+
+
+def youtube_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result.update({'vod_id':'yt:'+item['id'],'action':'yt:'+item['id'],'vod_remarks':item['date']+'｜NBA官方YouTube网页'})
+    return result
+
+
+def portal_cards(yangshipin=False):
+    return [{'vod_id':'portal:'+ident,'vod_name':name,'vod_remarks':remark,'action':'portal:'+ident,'style':{'type':'list'}} for ident,name,url,remark in OFFICIAL_LINKS if not yangshipin or ident.startswith('yangshipin')]
+
+
+class Spider(BaseSpider):
+    def __init__(self):
+        super().__init__(); self._items = []; self._ts = 0; self.index_url = DEFAULT_INDEX; self.offline_only = False
+        self.mode='direct'; self.spoiler=True; self.youtube_index=DEFAULT_YOUTUBE_INDEX; self._youtube=[]; self._youtube_ts=0
+    def getName(self): return '央视频官方回看' if self.mode=='yangshipin' else ('NBA官方网页' if self.mode=='web' else 'NBA央视体育')
+    def init(self, extend=''):
+        try:
+            cfg = json.loads(extend) if isinstance(extend, str) else (extend or {})
+            self.index_url = str(cfg.get('index_url') or DEFAULT_INDEX)
+            self.offline_only = bool(cfg.get('offline_only', False))
+            self.mode = cfg.get('mode') if cfg.get('mode') in ('web','yangshipin') else 'direct'
+            self.spoiler = cfg.get('spoiler',True) is not False
+            self.youtube_index = str(cfg.get('youtube_index') or DEFAULT_YOUTUBE_INDEX)
+        except (ValueError, TypeError, AttributeError):
+            self.index_url = DEFAULT_INDEX
+            self.offline_only = False
+    def getDependence(self): return []
+    def items(self):
+        if self._items and time.monotonic() - self._ts < 300:
+            return self._items
+        live, saved = [], []
+        if self.index_url:
+            try:
+                saved = json.loads(fetch(self.index_url)).get('items', [])
+                saved = [x for x in saved if isinstance(x, dict) and official_page(x.get('url', '')) and isinstance(x.get('title'), str)]
+            except Exception as exc:
+                print('NBA index:', str(exc))
+        try:
+            # Avoid blocking the TV on two requests when the periodically refreshed index is already present.
+            if not self.offline_only and not saved:
+                live = parse_catalog(fetch(CATALOG))
+        except Exception as exc:
+            print('NBA catalogue:', str(exc))
+        merged = {x['url']: x for x in saved}
+        for item in live:
+            old = merged.get(item['url'])
+            if old:
+                for key in ('duration', 'probe_status', 'checked_at', 'duration_source', 'failures', 'last_error'):
+                    if key in old: item[key] = old[key]
+                if not item.get('image'): item['image'] = old.get('image', '')
+                item['kind'] = category(item['title'], item.get('duration', 0))
+            merged[item['url']] = item
+        if merged:
+            self._items = sorted(merged.values(), key=lambda x: x.get('date',''), reverse=True)
+            self._ts = time.monotonic()
+        return self._items
+    def youtube(self):
+        if self._youtube_ts and time.monotonic()-self._youtube_ts<300: return self._youtube
+        try:
+            data=json.loads(fetch(self.youtube_index))
+            self._youtube=[x for x in data.get('items',[]) if isinstance(x,dict) and re.fullmatch(r'[A-Za-z0-9_-]{11}',str(x.get('id',''))) and x.get('url')=='https://www.youtube.com/watch?v='+x['id'] and isinstance(x.get('title'),str) and isinstance(x.get('date'),str)]
+        except Exception:
+            pass
+        self._youtube_ts=time.monotonic()
+        return self._youtube
+    def homeContent(self, filter):
+        if self.mode=='yangshipin': return {'class':[{'type_id':'portals','type_name':'央视频官方回看入口','type_flag':'1'}]}
+        classes=[{'type_id':k,'type_name':n} for k,n in CLASSES]
+        if self.mode=='web':
+            for c in classes: c['type_flag']='1'
+            classes=[{'type_id':'portals','type_name':'官方观看入口','type_flag':'1'},*classes]
+        if filter:
+            return {'class':classes,'filters':{c['type_id']:filter_rows() for c in classes if c['type_id']!='portals'}}
+        return {'class':classes}
+    def homeVideoContent(self):
+        if self.mode in ('web','yangshipin'): return {'list':portal_cards(self.mode=='yangshipin')}
+        return page_cards([card(x,self.spoiler) for x in self.items()],1)
+    def categoryContent(self, tid, pg, filter, extend):
+        extend=extend if isinstance(extend,dict) else {}
+        team,days=extend.get('team',''),extend.get('days','')
+        if self.mode=='yangshipin': return page_cards(portal_cards(True),pg)
+        if self.mode=='web' and tid=='portals': return page_cards(portal_cards(),pg)
+        selected=[x for x in self.items() if (tid=='all' or x.get('kind')==tid) and matches(x,team,days)]
+        return page_cards([(web_card if self.mode=='web' else card)(x,self.spoiler) for x in selected],pg)
+    def searchContent(self, key, quick, pg='1'):
+        if self.mode=='yangshipin': return page_cards([x for x in portal_cards(True) if str(key).lower() in (x['vod_name']+' '+x['vod_remarks']).lower()],pg)
+        cards=[(web_card if self.mode=='web' else card)(x,self.spoiler) for x in self.items() if matches(x,query=key)]
+        return page_cards(cards,pg)
+    def action(self, action):
+        if self.mode not in ('web','yangshipin') or not isinstance(action,str): return {'msg':'当前站源不支持网页操作'}
+        if action.startswith('portal:'):
+            url=next((url for ident,name,url,remark in OFFICIAL_LINKS if ident==action[7:] and (self.mode!='yangshipin' or ident.startswith('yangshipin'))),'')
+        elif self.mode=='web' and action.startswith('cctv:') and official_page(action[5:]):
+            url=action[5:]
+        else: url=''
+        return {'web':{'url':url,'mode':'browser'}} if url else {'msg':'未找到官方观看入口'}
+    def detailContent(self, ids):
+        results = []
+        for url in ids:
+            if not official_page(url): continue
+            item = next((x for x in self.items() if x['url'] == url), None)
+            if not item: continue
+            result = card(item,self.spoiler)
+            try:
+                data = info(url)
+                duration = metadata_duration(data)
+                if duration:
+                    item['duration'] = duration; item['kind'] = category(item['title'], duration)
+                    result = card(item,self.spoiler)
+                if data.get('image') and not self.spoiler: result['vod_pic'] = data['image']
+                hls(data)
+                result.update({'vod_play_from':'央视官方HLS', 'vod_play_url':'播放$'+url, 'vod_content':'央视网公开节目；云端清单检测不代表家庭网络可播。如直连失败，请在“NBA官方网页”源打开同一比赛。'})
+            except Exception as exc:
+                print('NBA detail:', str(exc))
+                result.update({'vod_content':'暂未取得官方播放地址；请在NBA官方网页源打开相应比赛。','vod_play_from':'','vod_play_url':''})
+            results.append(result)
+        return {'list': results}
+    def playerContent(self, flag, id, vipFlags):
+        try:
+            return {'parse':0, 'url': hls(info(id)), 'header': HEADERS}
+        except Exception as exc:
+            print('NBA play:', failure_code(exc)); return {'parse':0, 'url':'', 'msg':'央视官方视频接口不可用：'+failure_code(exc)}
+    def isVideoFormat(self, url): return bool(re.search(r'\.m3u8(?:$|\?)', url or '', re.I))
+    def manualVideoCheck(self): return False
+    def localProxy(self, param): return [404, 'text/plain', 'Not supported']
+    def destroy(self): pass
+.join(names),'vod_play_url':'$
+    """Inspect one public HLS playlist and at most one advertised variant.
+    No media segments are downloaded; availability is not a playback guarantee.
+    """
+    current = url
+    for _ in range(limit):
+        body = fetch(current)
+        if not body.lstrip('\ufeff \r\n\t').startswith('#EXTM3U'):
+            raise ValueError('官方地址未返回HLS清单')
+        lines = [line.strip() for line in body.splitlines() if line.strip()]
+        durations = []
+        for line in lines:
+            if line.startswith('#EXTINF:'):
+                try:
+                    n = float(line.split(':', 1)[1].split(',', 1)[0])
+                    if 0 < n < 86400:
+                        durations.append(n)
+                except ValueError:
+                    pass
+        if durations:
+            return {'manifest': 'ok', 'duration': int(sum(durations)) if '#EXT-X-ENDLIST' in lines else 0}
+        variant = next((lines[i+1] for i, line in enumerate(lines[:-1]) if line.startswith('#EXT-X-STREAM-INF:') and not lines[i+1].startswith('#')), '')
+        if not variant:
+            raise ValueError('HLS清单没有可用分片或子清单')
+        current = urljoin(current, variant)
+        if urlsplit(current).scheme not in ('http', 'https'):
+            raise ValueError('不支持的HLS清单协议')
+    raise ValueError('HLS子清单层级超过探测上限')
+
+
+def failure_code(exc):
+    if isinstance(exc, HTTPError):
+        return 'http_' + str(exc.code)
+    if isinstance(exc, URLError):
+        return 'network_error'
+    if isinstance(exc, TimeoutError):
+        return 'timeout'
+    if isinstance(exc, json.JSONDecodeError):
+        return 'invalid_json'
+    return 'unavailable'
+
+
+def card(item, spoiler=True):
+    kind = dict(CLASSES).get(item.get('kind'), 'NBA视频')
+    remarks = (item.get('date', '') + ' ' + kind).strip()
+    if item.get('duration', 0): remarks += '｜%d分钟' % (item['duration']//60)
+    if item.get('probe_status') == 'manifest_ok': remarks += '｜云端清单可达'
+    elif item.get('last_error') == 'http_403': remarks += '｜云端403'
+    return {'vod_id': item['url'], 'vod_name': safe_title(item,spoiler), 'vod_pic': '' if spoiler else item.get('image', ''), 'vod_remarks': remarks}
+
+
+def page_cards(cards, pg):
+    try: p = max(1, int(pg or 1))
+    except (TypeError,ValueError): p = 1
+    count = len(cards)
+    return {'list': cards[(p-1)*PAGE:p*PAGE], 'page': p, 'pagecount': max(1, (count+PAGE-1)//PAGE), 'limit': PAGE, 'total': count}
+
+
+def paged(items, pg):
+    return page_cards([card(i) for i in items],pg)
+
+
+def web_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result['action']='cctv:'+item['url']
+    result['vod_remarks']+='｜官方网页'
+    return result
+
+
+def youtube_card(item, spoiler=True):
+    result=card(item,spoiler)
+    result.update({'vod_id':'yt:'+item['id'],'action':'yt:'+item['id'],'vod_remarks':item['date']+'｜NBA官方YouTube网页'})
+    return result
+
+
+def portal_cards(yangshipin=False):
+    return [{'vod_id':'portal:'+ident,'vod_name':name,'vod_remarks':remark,'action':'portal:'+ident,'style':{'type':'list'}} for ident,name,url,remark in OFFICIAL_LINKS if not yangshipin or ident.startswith('yangshipin')]
+
+
+class Spider(BaseSpider):
+    def __init__(self):
+        super().__init__(); self._items = []; self._ts = 0; self.index_url = DEFAULT_INDEX; self.offline_only = False
+        self.mode='direct'; self.spoiler=True; self.youtube_index=DEFAULT_YOUTUBE_INDEX; self._youtube=[]; self._youtube_ts=0
+    def getName(self): return '央视频官方回看' if self.mode=='yangshipin' else ('NBA官方网页' if self.mode=='web' else 'NBA央视体育')
+    def init(self, extend=''):
+        try:
+            cfg = json.loads(extend) if isinstance(extend, str) else (extend or {})
+            self.index_url = str(cfg.get('index_url') or DEFAULT_INDEX)
+            self.offline_only = bool(cfg.get('offline_only', False))
+            self.mode = cfg.get('mode') if cfg.get('mode') in ('web','yangshipin') else 'direct'
+            self.spoiler = cfg.get('spoiler',True) is not False
+            self.youtube_index = str(cfg.get('youtube_index') or DEFAULT_YOUTUBE_INDEX)
+        except (ValueError, TypeError, AttributeError):
+            self.index_url = DEFAULT_INDEX
+            self.offline_only = False
+    def getDependence(self): return []
+    def items(self):
+        if self._items and time.monotonic() - self._ts < 300:
+            return self._items
+        live, saved = [], []
+        if self.index_url:
+            try:
+                saved = json.loads(fetch(self.index_url)).get('items', [])
+                saved = [x for x in saved if isinstance(x, dict) and official_page(x.get('url', '')) and isinstance(x.get('title'), str)]
+            except Exception as exc:
+                print('NBA index:', str(exc))
+        try:
+            # Avoid blocking the TV on two requests when the periodically refreshed index is already present.
+            if not self.offline_only and not saved:
+                live = parse_catalog(fetch(CATALOG))
+        except Exception as exc:
+            print('NBA catalogue:', str(exc))
+        merged = {x['url']: x for x in saved}
+        for item in live:
+            old = merged.get(item['url'])
+            if old:
+                for key in ('duration', 'probe_status', 'checked_at', 'duration_source', 'failures', 'last_error'):
+                    if key in old: item[key] = old[key]
+                if not item.get('image'): item['image'] = old.get('image', '')
+                item['kind'] = category(item['title'], item.get('duration', 0))
+            merged[item['url']] = item
+        if merged:
+            self._items = sorted(merged.values(), key=lambda x: x.get('date',''), reverse=True)
+            self._ts = time.monotonic()
+        return self._items
+    def youtube(self):
+        if self._youtube_ts and time.monotonic()-self._youtube_ts<300: return self._youtube
+        try:
+            data=json.loads(fetch(self.youtube_index))
+            self._youtube=[x for x in data.get('items',[]) if isinstance(x,dict) and re.fullmatch(r'[A-Za-z0-9_-]{11}',str(x.get('id',''))) and x.get('url')=='https://www.youtube.com/watch?v='+x['id'] and isinstance(x.get('title'),str) and isinstance(x.get('date'),str)]
+        except Exception:
+            pass
+        self._youtube_ts=time.monotonic()
+        return self._youtube
+    def homeContent(self, filter):
+        if self.mode=='yangshipin': return {'class':[{'type_id':'portals','type_name':'央视频官方回看入口','type_flag':'1'}]}
+        classes=[{'type_id':k,'type_name':n} for k,n in CLASSES]
+        if self.mode=='web':
+            for c in classes: c['type_flag']='1'
+            classes=[{'type_id':'portals','type_name':'官方观看入口','type_flag':'1'},*classes]
+        if filter:
+            return {'class':classes,'filters':{c['type_id']:filter_rows() for c in classes if c['type_id']!='portals'}}
+        return {'class':classes}
+    def homeVideoContent(self):
+        if self.mode in ('web','yangshipin'): return {'list':portal_cards(self.mode=='yangshipin')}
+        return page_cards([card(x,self.spoiler) for x in self.items()],1)
+    def categoryContent(self, tid, pg, filter, extend):
+        extend=extend if isinstance(extend,dict) else {}
+        team,days=extend.get('team',''),extend.get('days','')
+        if self.mode=='yangshipin': return page_cards(portal_cards(True),pg)
+        if self.mode=='web' and tid=='portals': return page_cards(portal_cards(),pg)
+        selected=[x for x in self.items() if (tid=='all' or x.get('kind')==tid) and matches(x,team,days)]
+        return page_cards([(web_card if self.mode=='web' else card)(x,self.spoiler) for x in selected],pg)
+    def searchContent(self, key, quick, pg='1'):
+        if self.mode=='yangshipin': return page_cards([x for x in portal_cards(True) if str(key).lower() in (x['vod_name']+' '+x['vod_remarks']).lower()],pg)
+        cards=[(web_card if self.mode=='web' else card)(x,self.spoiler) for x in self.items() if matches(x,query=key)]
+        return page_cards(cards,pg)
+    def action(self, action):
+        if self.mode not in ('web','yangshipin') or not isinstance(action,str): return {'msg':'当前站源不支持网页操作'}
+        if action.startswith('portal:'):
+            url=next((url for ident,name,url,remark in OFFICIAL_LINKS if ident==action[7:] and (self.mode!='yangshipin' or ident.startswith('yangshipin'))),'')
+        elif self.mode=='web' and action.startswith('cctv:') and official_page(action[5:]):
+            url=action[5:]
+        else: url=''
+        return {'web':{'url':url,'mode':'browser'}} if url else {'msg':'未找到官方观看入口'}
+    def detailContent(self, ids):
+        results = []
+        for url in ids:
+            if not official_page(url): continue
+            item = next((x for x in self.items() if x['url'] == url), None)
+            if not item: continue
+            result = card(item,self.spoiler)
+            try:
+                data = info(url)
+                duration = metadata_duration(data)
+                if duration:
+                    item['duration'] = duration; item['kind'] = category(item['title'], duration)
+                    result = card(item,self.spoiler)
+                if data.get('image') and not self.spoiler: result['vod_pic'] = data['image']
+                hls(data)
+                result.update({'vod_play_from':'央视官方HLS', 'vod_play_url':'播放$'+url, 'vod_content':'央视网公开节目；云端清单检测不代表家庭网络可播。如直连失败，请在“NBA官方网页”源打开同一比赛。'})
+            except Exception as exc:
+                print('NBA detail:', str(exc))
+                result.update({'vod_content':'暂未取得官方播放地址；请在NBA官方网页源打开相应比赛。','vod_play_from':'','vod_play_url':''})
+            results.append(result)
+        return {'list': results}
+    def playerContent(self, flag, id, vipFlags):
+        try:
+            return {'parse':0, 'url': hls(info(id)), 'header': HEADERS}
+        except Exception as exc:
+            print('NBA play:', failure_code(exc)); return {'parse':0, 'url':'', 'msg':'央视官方视频接口不可用：'+failure_code(exc)}
+    def isVideoFormat(self, url): return bool(re.search(r'\.m3u8(?:$|\?)', url or '', re.I))
+    def manualVideoCheck(self): return False
+    def localProxy(self, param): return [404, 'text/plain', 'Not supported']
+    def destroy(self): pass
+.join(sequences)}
+
+
+def native_play_id(value):
+    if official_page(value): return value,'hls',0
+    if not isinstance(value,str): raise ValueError('Invalid playback ID')
+    parts=value.split('|')
+    if len(parts)!=4 or not official_page(parts[0]) or parts[1]!='mp4' or parts[2] not in MP4_KEYS or not re.fullmatch(r'\d{1,3}',parts[3]):
+        raise ValueError('Invalid playback ID')
+    return parts[0],parts[2],int(parts[3])
+
+
+def select_native(data,key,index):
+    for group in native_groups(data):
+        if group['key']==key and 0<=index<len(group['urls']):
+            return {'parse':0,'jx':0,'url':group['urls'][index],'format':group['format'],'header':dict(HEADERS)}
+    raise ValueError('No official media for selected format')
 
 
 def check_manifest(url, limit=2):

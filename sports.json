@@ -1,38 +1,8 @@
 {
   "sites": [
     {
-      "key": "nba_yangshipin",
-      "name": "NBA｜央视频官方回看",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/nba.py",
-      "ext": "{\"index_url\": \"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\", \"spoiler\": true, \"mode\": \"yangshipin\"}",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.78
-      },
-      "timeout": 40
-    },
-    {
-      "key": "nba_official_web",
-      "name": "NBA｜官方网页观看",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/nba.py",
-      "ext": "{\"index_url\": \"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\", \"spoiler\": true, \"mode\": \"web\"}",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 1.78
-      },
-      "timeout": 40
-    },
-    {
       "key": "nba_cctv",
-      "name": "NBA｜央视直连点播",
+      "name": "NBA｜视频点播",
       "type": 3,
       "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/nba.py",
       "ext": "{\"index_url\": \"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/index.json\", \"spoiler\": true, \"mode\": \"direct\"}",

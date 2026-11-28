@@ -11,6 +11,8 @@ PROXY_CONFIGS = {
     'sports-ghfast.json': ('sports.json', 'https://ghfast.top/'),
     'tvbox-proxy.json': ('tvbox.json', 'https://gh-proxy.com/'),
     'tvbox-ghfast.json': ('tvbox.json', 'https://ghfast.top/'),
+    'native-proxy.json': ('sports.json', 'https://gh-proxy.com/'),
+    'native-ghfast.json': ('sports.json', 'https://ghfast.top/'),
 }
 
 
@@ -43,6 +45,7 @@ def generate(repo, branch, root=ROOT):
         config = json.loads((root / name).read_text(encoding='utf-8'))
         direct[name] = rewrite(config, base, legacy=name=='tvbox-legacy.json')
     outputs = dict(direct)
+    outputs['native.json'] = copy.deepcopy(direct['sports.json'])
     for name, (source, prefix) in PROXY_CONFIGS.items():
         outputs[name] = rewrite(direct[source], base, prefix)
     for name, config in outputs.items():
