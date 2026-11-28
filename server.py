@@ -12,6 +12,7 @@ HEALTH=ROOT/'data/health.json'
 YOUTUBE=ROOT/'data/youtube.json'
 ESPN=ROOT/'data/espn.json'
 ESPN_HEALTH=ROOT/'data/espn-health.json'
+NEWSROOM=ROOT/'data/newsroom.json'
 CLASSES={str(i+1): (key,name) for i,(key,name) in enumerate(nba.CLASSES)}
 
 def item_id(item):
@@ -71,7 +72,9 @@ def independent_catalogue(query,provider):
         records=espn_items();classes=espn.CLASSES
         make=espn.card
     else:
-        records=official_clips.CLIPS;classes=[('clips','官方历史短片')]
+        try:records=official_clips.sorted_records([x for x in json.loads(NEWSROOM.read_text(encoding='utf-8')).get('items',[]) if official_clips.verified(x)])
+        except (OSError,ValueError):records=[]
+        classes=official_clips.CLASSES
         make=official_clips.card
     ids=set(q('ids').split(',')) if q('ids') else set()
     if ids:
@@ -82,7 +85,7 @@ def independent_catalogue(query,provider):
         return {'list':out}
     kind=next((k for i,(k,n) in enumerate(classes,1) if str(i)==q('t')),'all')
     if provider=='espn':rows=[x for x in records if espn.match(x,q('wd'),kind)]
-    else:rows=[x for x in records if q('wd').lower() in x['title'].lower()]
+    else:rows=[x for x in records if q('wd').lower() in ('NBA '+x['title']+' '+x['date']).lower() and (kind=='all' or (kind=='recent' and official_clips.recent(x)) or (kind=='history' and not official_clips.recent(x)))]
     try:pg=max(1,int(q('pg','1')))
     except ValueError:pg=1
     return {'code':1,'msg':'ok','class':[{'type_id':i,'type_name':n} for i,(k,n) in enumerate(classes,1)],'list':[make(x) for x in rows[(pg-1)*24:pg*24]],'page':pg,'pagecount':max(1,(len(rows)+23)//24),'limit':24,'total':len(rows)}
@@ -109,7 +112,7 @@ class Handler(BaseHTTPRequestHandler):
             try: return self.send_json(json.loads(target.read_text(encoding='utf-8')))
             except (OSError,ValueError): return self.send_json({'items':[],'status':'unavailable'},503)
         if p.path=='/tvbox.json':
-            return self.send_json({'sites':[{'key':'nba_lan','name':'NBA央视｜局域网','type':1,'api':base+'/api.php/provide/vod/','searchable':1,'quickSearch':1,'filterable':0,'style':{'type':'rect','ratio':1.78}},{'key':'nba_espn_lan','name':'ESPN近期集锦｜局域网','type':1,'api':base+'/espn/api.php/provide/vod/','searchable':1,'quickSearch':1},{'key':'nba_clips_lan','name':'NBA官网历史短片｜局域网','type':1,'api':base+'/clips/api.php/provide/vod/','searchable':1,'quickSearch':1}]})
+            return self.send_json({'sites':[{'key':'nba_lan','name':'NBA央视｜局域网','type':1,'api':base+'/api.php/provide/vod/','searchable':1,'quickSearch':1,'filterable':0,'style':{'type':'rect','ratio':1.78}},{'key':'nba_espn_lan','name':'ESPN近期集锦｜局域网','type':1,'api':base+'/espn/api.php/provide/vod/','searchable':1,'quickSearch':1},{'key':'nba_clips_lan','name':'NBA官网公开短片｜局域网','type':1,'api':base+'/clips/api.php/provide/vod/','searchable':1,'quickSearch':1}]})
         if p.path in ('/api.php/provide/vod','/api.php/provide/vod/'):
             return self.send_json(catalogue(parse_qs(p.query),base,items()))
         if p.path.rstrip('/') in ('/espn/api.php/provide/vod','/clips/api.php/provide/vod'):

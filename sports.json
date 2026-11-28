@@ -32,10 +32,10 @@
     },
     {
       "key": "nba_official_clips",
-      "name": "NBA｜官方历史短片",
+      "name": "NBA｜官网公开短片",
       "type": 3,
       "api": "https://raw.githubusercontent.com/dustweb/nba-tvbox/main/spider/official_clips.py",
-      "ext": "",
+      "ext": "{\"index_url\":\"https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/newsroom.json\",\"mode\":\"direct\"}",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,

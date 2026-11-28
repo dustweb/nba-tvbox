@@ -1,4 +1,4 @@
-# NBA-TVBox 1.0.0-rc.7
+# NBA-TVBox 1.0.0-rc.8
 
 面向安卓电视的 NBA 比赛录像与集锦聚合仓库。此版本为**完整部署候选版，电视端验收尚未完成**；不把目录、视频地址或云端清单可用等同于真机可播。
 
@@ -122,3 +122,15 @@ ESPN 逐日赛事查询已成功，但rc.6未筛出可验证媒体。本版记�
 - 备用：https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/mp4-test-ghfast.json
 
 测试配置是TVBox直播列表兼容性测试，实际内容均为历史点播短片，不是直播，更不是全场录像。只将云端解码成功的媒体写入M3U；真实电视是否支持M3U中的MP4仍需验收。原生点播三站源保持不变。央视和ESPN近期媒体若无有效地址则不宣称已突破。
+
+## rc.8 官网动态短片库
+
+在已经实际解码成功的5条历史短片基础上，检查 NBA 官网与球队官网近期公开新闻中的标准 HTML 视频、source 和直链。只使用明确出现在公开页面上的 cdn.nba.com 原始 MP4；遵守 robots.txt，遇到拒绝访问停止，排除需登录/订阅或日期不明的条目。不读取隐藏的播放器数据、不修改媒体地址。文章发布日期不等于比赛日期；该源不提供完整录像。
+
+- 官网公开短片站源已改为动态索引：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/newsroom.json
+- 独立免Python M3U：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/verified-clips.m3u
+- 自动化健康检查：https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/decode-health.json
+- 在非定时构建及每天04:47 UTC的定时任务执行解码和有界新闻发现。只有实际解码出视频帧才入库；历史记录保持独立分类。
+- ESPN仍受访问限制筛选；央视近期完整录像仍待真实电视网络验收。
+
+本版新增候选文章包括 https://www.nba.com/jazz/news/utah-jazz-film-study-darryn-peterson-is-finding-his-groove 等官方比赛分析。是否公开提供原始 MP4 以自动检测结果为准。

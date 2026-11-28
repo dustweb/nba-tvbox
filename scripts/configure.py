@@ -36,7 +36,7 @@ def rewrite(config, base, prefix='', legacy=False):
             continue
         if site['key']=='nba_official_clips':
             site['api']=prefix+base+'spider/official_clips.py'
-            site['ext']=''
+            site['ext']=json.dumps({'index_url':prefix+base+'data/newsroom.json','mode':'direct'},ensure_ascii=False)
             continue
         site['api'] = prefix + base + 'spider/nba.py'
         opts = json.loads(site.get('ext', '{}'))
