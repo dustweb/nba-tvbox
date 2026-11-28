@@ -198,7 +198,7 @@ class Spider(BaseSpider):
         out=[]
         for x in self.items():
             if x['url'] not in ids:continue
-            c=card(x);c.update(vod_play_from='央视原始HLS（点击时验收）',vod_play_url='本地验证并播放$'+x['url'],vod_content='此条为长时比赛候选，云端曾返回403。点击播放时在本机网络执行普通公开HLS点播检查。失败不跳网页、不代理媒体。')
+            c=card(x);c.update(vod_play_from='央视原始HLS（本地验收）',vod_play_url='本地验证并播放$'+x['url'],vod_content='此条为长时比赛候选，云端曾返回403。点击播放时在本机网络执行普通公开HLS点播检查。失败不跳网页、不代理媒体。')
             out.append(c)
         return {'list':out}
     def playerContent(self,flag,id,vipFlags):
