@@ -1,9 +1,34 @@
 {
-  "checked_at": null,
-  "status": "cooldown_pending",
-  "cooldown_until": "2026-11-29T10:58:43+00:00",
-  "checks": {},
+  "checked_at": "2026-11-29T13:36:03+00:00",
+  "status": "upstream_stopped",
+  "checks": {
+    "BV1GT7h6DEFB": {
+      "bvid": "BV1GT7h6DEFB",
+      "expected_owner": "多伦多猛龙",
+      "checked_at": "2026-11-29T13:36:03+00:00",
+      "status": "http_403",
+      "owner": "多伦多猛龙",
+      "owner_mid": 1057134095,
+      "duration": 5876,
+      "title": "绝境反击！2019年东决G3猛龙vs雄鹿全场回放",
+      "identity_verified": true
+    }
+  },
+  "this_run": [
+    {
+      "bvid": "BV1GT7h6DEFB",
+      "expected_owner": "多伦多猛龙",
+      "checked_at": "2026-11-29T13:36:03+00:00",
+      "status": "http_403",
+      "owner": "多伦多猛龙",
+      "owner_mid": 1057134095,
+      "duration": 5876,
+      "title": "绝境反击！2019年东决G3猛龙vs雄鹿全场回放",
+      "identity_verified": true
+    }
+  ],
   "verified_long_media": 0,
   "complete_game_content_verified": 0,
-  "note": "No verified replay media. The existing scheduled updater will only audit after its provider cooldown expires."
+  "media_sample_budget_used": 3,
+  "note": "Title/metadata plus beginning, midpoint and near-end frame samples; not proof all basketball possessions are present. No restricted or no-reprint samples admitted."
 }

@@ -1,220 +1,33 @@
 {
-  "checked_at": "2026-11-28T10:58:43+00:00",
-  "status": "cooldown",
-  "collections": "ok",
-  "samples": [
-    {
-      "bvid": "BV1JCy6z3Enh",
-      "status": "decode_ok",
-      "date": "2026-11-25",
-      "kind": "top",
-      "duration": 159,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1yK1FzMEdh",
-      "status": "decode_ok",
-      "date": "2026-11-24",
-      "kind": "top",
-      "duration": 162,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1JKyHz9EQd",
-      "status": "decode_ok",
-      "date": "2026-11-23",
-      "kind": "top",
-      "duration": 86,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1huyVzSE8L",
-      "status": "http_403",
-      "date": "2026-11-22",
-      "kind": "top",
-      "duration": 162
-    }
-  ],
+  "checked_at": "2026-11-29T13:36:03+00:00",
+  "status": "upstream_stopped",
+  "collections": "not_checked",
+  "samples": [],
   "verified": 13,
   "recent": 5,
-  "collection_pages": 2,
-  "collections_found": [
-    {
-      "type": "seasons_list",
-      "id": 8218969,
-      "name": "合集·十佳球",
-      "total": 49
-    },
-    {
-      "type": "seasons_list",
-      "id": 9115100,
-      "name": "合集·略懂点球",
-      "total": 7
-    },
-    {
-      "type": "seasons_list",
-      "id": 8908023,
-      "name": "合集·关键球特辑",
-      "total": 6
-    },
-    {
-      "type": "seasons_list",
-      "id": 8821373,
-      "name": "合集·威少专属频道",
-      "total": 6
-    },
-    {
-      "type": "seasons_list",
-      "id": 8779257,
-      "name": "合集·控球特辑",
-      "total": 7
-    },
-    {
-      "type": "seasons_list",
-      "id": 8720173,
-      "name": "合集·助攻特辑",
-      "total": 9
-    },
-    {
-      "type": "seasons_list",
-      "id": 8720167,
-      "name": "合集·NBA赛场特笑",
-      "total": 14
-    },
-    {
-      "type": "seasons_list",
-      "id": 8687010,
-      "name": "合集·“心脏受不了”系列",
-      "total": 96
-    },
-    {
-      "type": "seasons_list",
-      "id": 8686996,
-      "name": "合集·扣篮特辑",
-      "total": 35
-    },
-    {
-      "type": "seasons_list",
-      "id": 8704187,
-      "name": "合集·库里专属频道",
-      "total": 15
-    },
-    {
-      "type": "seasons_list",
-      "id": 8704179,
-      "name": "合集·乔丹专属频道",
-      "total": 7
-    },
-    {
-      "type": "seasons_list",
-      "id": 8687692,
-      "name": "合集·名场面研究所",
-      "total": 46
-    },
-    {
-      "type": "seasons_list",
-      "id": 8704166,
-      "name": "合集·杜兰特专属频道",
-      "total": 10
-    },
-    {
-      "type": "seasons_list",
-      "id": 8686920,
-      "name": "合集·詹姆斯专属频道",
-      "total": 27
-    },
-    {
-      "type": "seasons_list",
-      "id": 8687274,
-      "name": "合集·科比专属频道",
-      "total": 11
-    },
-    {
-      "type": "seasons_list",
-      "id": 8475926,
-      "name": "合集·75大专题片",
-      "total": 77
-    },
-    {
-      "type": "series_list",
-      "id": 5146282,
-      "name": "0基础篮球教学",
-      "total": 9
-    },
-    {
-      "type": "seasons_list",
-      "id": 8319570,
-      "name": "合集·慢调美学",
-      "total": 5
-    },
-    {
-      "type": "seasons_list",
-      "id": 8856217,
-      "name": "合集·防守特辑",
-      "total": 4
-    },
-    {
-      "type": "seasons_list",
-      "id": 8848940,
-      "name": "合集·姚明专属频道",
-      "total": 4
-    },
-    {
-      "type": "seasons_list",
-      "id": 9256947,
-      "name": "合集·NBA漫游记",
-      "total": 2
-    },
-    {
-      "type": "seasons_list",
-      "id": 8839294,
-      "name": "合集·2026名人堂",
-      "total": 2
-    }
-  ],
-  "archive_pages": [
-    {
-      "name": "合集·十佳球",
-      "page": 1,
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "name": "合集·十佳球",
-      "page": 2,
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "name": "合集·略懂点球",
-      "page": 1,
-      "status": "ok",
-      "count": 7
-    },
-    {
-      "name": "合集·关键球特辑",
-      "page": 1,
-      "status": "ok",
-      "count": 6
-    }
-  ],
-  "candidate_count": 154,
+  "replay_audit": {
+    "status": "upstream_stopped",
+    "verified_long_media": 0,
+    "media_sample_budget_used": 3
+  },
+  "candidate_count": 0,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
-    "fragment": 4,
-    "top": 43,
-    "highlight": 63,
-    "other": 44
+    "fragment": 0,
+    "top": 0,
+    "highlight": 0,
+    "other": 0
   },
   "added": 0,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 3,
   "archive_cursor_count": 3,
-  "previously_verified": 10,
-  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.",
-  "previous_status": "upstream_stopped",
-  "last_run_at": "2026-11-28T22:31:39+00:00",
-  "cooldown_until": "2026-11-29T10:58:43+00:00"
+  "previously_verified": 13,
+  "verified_multipart": 0,
+  "verified_parts": 13,
+  "media_budget_used": 3,
+  "cooldown_until": "2026-11-30T13:36:05+00:00",
+  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }
