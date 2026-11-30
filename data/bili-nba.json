@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:36:03+00:00",
+  "updated_at": "2026-11-30T15:48:48+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -63,6 +63,52 @@
       "checked_at": "2026-11-28T07:57:32+00:00"
     },
     {
+      "id": "BV1bG4F6EEqx",
+      "bvid": "BV1bG4F6EEqx",
+      "cid": 43258612667,
+      "owner_mid": 1744580599,
+      "title": "11月2日五佳球：霍福德千里追帽，奎塔滑翔单手劈扣！",
+      "date": "2026-11-02",
+      "pubdate": 1793606400,
+      "duration": 61,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1bG4F6EEqx/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43258612667,
+          "duration": 61,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-30T15:48:48+00:00"
+    },
+    {
+      "id": "BV19Jxs6dEaw",
+      "bvid": "BV19Jxs6dEaw",
+      "cid": 43232922486,
+      "owner_mid": 1744580599,
+      "title": "11月1日十佳球：文班自抛自扣，伊森隔扣马拉！",
+      "date": "2026-11-01",
+      "pubdate": 1793519692,
+      "duration": 146,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV19Jxs6dEaw/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43232922486,
+          "duration": 146,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-30T15:48:48+00:00"
+    },
+    {
       "id": "BV1TMxY6TEgs",
       "bvid": "BV1TMxY6TEgs",
       "cid": 43173414980,
@@ -76,6 +122,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    {
+      "id": "BV1CQso6cE7x",
+      "bvid": "BV1CQso6cE7x",
+      "cid": 43147987235,
+      "owner_mid": 1744580599,
+      "title": "10月29日十佳球：威尔逊连线布泽利斯空接暴扣！",
+      "date": "2026-10-29",
+      "pubdate": 1793264400,
+      "duration": 164,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1CQso6cE7x/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43147987235,
+          "duration": 164,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-30T15:48:48+00:00"
     },
     {
       "id": "BV1MVHG6BEd4",
@@ -106,6 +175,75 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    {
+      "id": "BV17Bnb6aENR",
+      "bvid": "BV17Bnb6aENR",
+      "cid": 42978444767,
+      "owner_mid": 1744580599,
+      "title": "10月23日NBA五佳球：杰伦-布朗旋转舞步背身上篮，切特排球大帽助力杰威反击空接！",
+      "date": "2026-10-23",
+      "pubdate": 1792742400,
+      "duration": 91,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV17Bnb6aENR/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42978444767,
+          "duration": 91,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-30T15:48:48+00:00"
+    },
+    {
+      "id": "BV1nhJe6UEUF",
+      "bvid": "BV1nhJe6UEUF",
+      "cid": 42814867892,
+      "owner_mid": 1744580599,
+      "title": "10月17日NBA十佳球：外星人降临！文班亚马自己砸板自己扣！",
+      "date": "2026-10-17",
+      "pubdate": 1792222986,
+      "duration": 154,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1nhJe6UEUF/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42814867892,
+          "duration": 154,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-30T15:48:48+00:00"
+    },
+    {
+      "id": "BV1bjJ16ZEjT",
+      "bvid": "BV1bjJ16ZEjT",
+      "cid": 42761716940,
+      "owner_mid": 1744580599,
+      "title": "10月15日NBA十佳球：马刺双星闪耀上演暴扣好戏",
+      "date": "2026-10-15",
+      "pubdate": 1792052729,
+      "duration": 139,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1bjJ16ZEjT/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42761716940,
+          "duration": 139,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-11-30T15:48:48+00:00"
     },
     {
       "id": "BV1iTHz64ExW",
