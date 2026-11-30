@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T13:49:44+00:00",
+  "checked_at": "2026-11-30T16:16:23+00:00",
   "decoded_count": 5,
   "recent_count": 0,
   "discovery": {
@@ -22,6 +22,11 @@
       },
       {
         "source": "https://www.nba.com/news/inside-the-sixers-surprising-start",
+        "status": "ok",
+        "candidates": 0
+      },
+      {
+        "source": "https://www.nba.com/news/nba-fantasy-salary-cap-edition-week-6-recap",
         "status": "ok",
         "candidates": 0
       }

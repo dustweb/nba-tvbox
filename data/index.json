@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-11-30T19:40:34+08:00",
+  "updated_at": "2026-12-01T00:16:25+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/11/29/VIDEuqEG6J2fFyZDnRhxscIF261129.shtml",
@@ -106,9 +106,9 @@
       "kind": "long",
       "duration": 6179,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-29T21:49:46+08:00",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
+      "failures": 3,
       "last_error": "http_403"
     },
     {
@@ -302,7 +302,7 @@
       "kind": "highlight",
       "duration": 264,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T14:00:42+08:00",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1256,9 +1256,9 @@
       "kind": "long",
       "duration": 5817,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-29T21:49:46+08:00",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
+      "failures": 3,
       "last_error": "http_403"
     },
     {
@@ -1645,9 +1645,9 @@
       "kind": "long",
       "duration": 5042,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-29T21:49:46+08:00",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
+      "failures": 3,
       "last_error": "http_403"
     },
     {
@@ -2562,7 +2562,7 @@
       "kind": "top",
       "duration": 75,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:43:03+08:00",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2593,11 +2593,10 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/11/03/2ad6938646b14cc7ae4e5c262c5748f3-64502255-1.jpg",
       "kind": "highlight",
       "duration": 125,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-28T13:59:01+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDE210jM0E2oXuynvJNR6Bb261103.shtml",
@@ -2606,11 +2605,10 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/0fa4b04f15954aa086b2278d049ba407-64501851-1.jpg",
       "kind": "highlight",
       "duration": 152,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-28T13:59:01+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDEObC7UWkGjTYEV2XM0XUs261103.shtml",
@@ -2619,11 +2617,10 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/11/03/d6490ea5f2e741e9b43a20e4108728c6-64501695-1.jpg",
       "kind": "highlight",
       "duration": 168,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-28T13:59:01+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDEstyUZcTgdq3wMzJUDMJK261103.shtml",
@@ -2641,7 +2638,7 @@
       "kind": "highlight",
       "duration": 133,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:59:01+08:00",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2652,7 +2649,7 @@
       "kind": "highlight",
       "duration": 141,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:59:01+08:00",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2679,7 +2676,7 @@
       "kind": "highlight",
       "duration": 139,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:59:01+08:00",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2722,7 +2719,7 @@
       "kind": "highlight",
       "duration": 109,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:59:01+08:00",
+      "checked_at": "2026-12-01T00:16:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2737,223 +2734,6 @@
       "url": "https://tv.cctv.com/2026/11/01/VIDEhdEvghj23GNiMOnAetwp261101.shtml",
       "title": "[NBA]开拓者大胜爵士 杨瀚森得到肯定",
       "date": "2026-11-01",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/10/31/VIDEGTYddaPWI6CAxIly7CKQ261031.shtml",
-      "title": "[NBA]勇士25分逆转湖人",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDExmShQnrd8HOGeYvSqcB8261031.shtml",
-      "title": "[NBA]NBA杯10月31日：湖人VS勇士 东契奇集锦",
-      "date": "2026-10-31",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/10/31/b03b229366104b2bb06020728846399d-64388771-1.jpg",
-      "kind": "highlight",
-      "duration": 63,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:59:01+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEVNALhmB1pODDMjUCsckN261031.shtml",
-      "title": "[NBA]NBA杯10月31日：湖人VS勇士",
-      "date": "2026-10-31",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/10/31/1d3168ddddcb42ee8f0f3e2e61d6515f-64388547-1.jpg",
-      "kind": "long",
-      "duration": 6439,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-30T08:21:37+08:00",
-      "duration_source": "official_metadata",
-      "failures": 2,
-      "last_error": "http_403"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEhUuwMN973w5T1lw4mnoz261031.shtml",
-      "title": "[NBA]NBA杯10月31日：湖人VS勇士 库里集锦",
-      "date": "2026-10-31",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/10/31/7d397a9f1cd64b3b9a0492719453feab-64388497-1.jpg",
-      "kind": "highlight",
-      "duration": 95,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:59:01+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEdBWcHwUwv2alm08pCxrq261031.shtml",
-      "title": "[NBA]NBA杯10月31日：湖人VS勇士 集锦",
-      "date": "2026-10-31",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/10/31/4bbbb11e883e4e07adefb0e8e23a2d36-64388459-1.jpg",
-      "kind": "highlight",
-      "duration": 169,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:59:01+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEAg8ZznMUtEd39H2eAr1p261031.shtml",
-      "title": "[NBA]勇士打出进攻高潮 库里中距离再中",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEVdehjE2ODx9DtlWn3S1L261031.shtml",
-      "title": "[NBA]常规赛10月29日：尼克斯VS公牛 比赛回顾",
-      "date": "2026-10-31",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/10/31/573aa4c2415e49bb864b559a6567fb2c-64387489-1.jpg",
-      "kind": "highlight",
-      "duration": 99,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:59:01+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDENyKI7f1BZCMpEMHABsBA261031.shtml",
-      "title": "[NBA]常规赛10月29日：76人VS步行者 比赛回顾",
-      "date": "2026-10-31",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/10/31/fc403d5a8dd04aa5a78be69f728a0802-64386923-1.jpg",
-      "kind": "highlight",
-      "duration": 105,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T13:59:01+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDECfrIjCJnAJyLViuZIQOC261031.shtml",
-      "title": "[NBA]常规赛10月29日：勇士VS森林狼 比赛回顾",
-      "date": "2026-10-31",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/10/31/c19ebe30895148dc881a1eb145692f02-64386611-1.jpg",
-      "kind": "highlight",
-      "duration": 105,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-28T14:00:42+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEgLJYwwAe30B1AesZdy3G261031.shtml",
-      "title": "[NBA]里夫斯一对一单挑 上下步抛投稳稳打进",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDETXVfmO2jKAoFRx8rttcL261031.shtml",
-      "title": "[NBA]库里吸引包夹分外线 波杰姆斯基空位三分追平比分",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEF8Q9dPShoyzeLSja84Ok261031.shtml",
-      "title": "[NBA]常规赛10月29日：湖人VS快船 比赛回顾",
-      "date": "2026-10-31",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/10/31/f8ff881a0ae041e59292887638dd0ead-64385745-1.jpg",
-      "kind": "highlight",
-      "duration": 95,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-28T14:00:42+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEZoNFg8hKLqFkcjRbJ7Hh261031.shtml",
-      "title": "[NBA]梅尔顿快攻高抛 伦德博格跟进飞身暴扣",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEFz8cS6xepHes038D1oMq261031.shtml",
-      "title": "[NBA]常规赛10月30日：骑士VS老鹰 比赛回顾",
-      "date": "2026-10-31",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/10/31/cd506da26cb943ba9e0b80999af3efab-64385529-1.jpg",
-      "kind": "highlight",
-      "duration": 155,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-28T14:00:42+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDE4tkHvEWKG6DhJY7BizRs261031.shtml",
-      "title": "[NBA]库里无球跑位 漂移三分追近比分",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDELPeESJbkFzUrBfpwnYAk261031.shtml",
-      "title": "[NBA]东契奇予取予求 后撤步三分手起刀落",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDExwX8drhKlYw3pbubMRYg261031.shtml",
-      "title": "[NBA]常规赛10月30日：灰熊VS开拓者 比赛回顾",
-      "date": "2026-10-31",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/10/31/2ad2d45077044058803ad55817ce51bb-64385025-1.jpg",
-      "kind": "highlight",
-      "duration": 175,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T14:00:42+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEqDzMDBQFy2DTjEgE1gpV261031.shtml",
-      "title": "[NBA]东契奇火力全开 后撤步三分一箭穿心",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEOqD8Ndcp7kLIhcGZHIWF261031.shtml",
-      "title": "[NBA]常规赛10月30日：国王VS鹈鹕 比赛回顾",
-      "date": "2026-10-31",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/10/31/25e02e43602a4855933e8301380dffdf-64384989-1.jpg",
-      "kind": "highlight",
-      "duration": 169,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T14:00:42+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEIPRRLMU5hNDys4U3b3ZH261031.shtml",
-      "title": "[NBA]东契奇推反击 连线凯斯勒空接暴扣",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEsj22GISOy3zGJM1QrVsG261031.shtml",
-      "title": "[NBA]东契奇强行突破 失衡抛投打进加罚",
-      "date": "2026-10-31",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/10/31/VIDEhTYrOkYLpi70gkowiHsj261031.shtml",
-      "title": "[NBA]勇士快速反击 库里追身三分稳稳命中",
-      "date": "2026-10-31",
       "image": "",
       "kind": "other",
       "duration": 0
