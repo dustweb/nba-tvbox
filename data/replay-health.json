@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T15:48:48+00:00",
+  "checked_at": "2026-12-01T22:52:25+00:00",
   "status": "no_verified_long_media",
   "checks": {
     "BV1GT7h6DEFB": {
@@ -24,18 +24,7 @@
       "title": "篮球最残忍的剧本｜19年东部半决赛抢七倒在四弹筐绝杀下"
     }
   },
-  "this_run": [
-    {
-      "bvid": "BV1YpKU6VE8x",
-      "expected_owner": "费城76人",
-      "checked_at": "2026-11-30T15:48:48+00:00",
-      "status": "not_explicit_full_game_or_owner",
-      "owner": "费城76人",
-      "owner_mid": 1743958900,
-      "duration": 6152,
-      "title": "篮球最残忍的剧本｜19年东部半决赛抢七倒在四弹筐绝杀下"
-    }
-  ],
+  "this_run": [],
   "verified_long_media": 0,
   "complete_game_content_verified": 0,
   "media_sample_budget_used": 0,

@@ -1,72 +1,27 @@
 {
-  "checked_at": "2026-11-30T15:48:48+00:00",
-  "status": "cooldown",
+  "checked_at": "2026-12-01T22:52:25+00:00",
+  "status": "upstream_stopped",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV1bG4F6EEqx",
+      "bvid": "BV1xyp96HEJf",
       "status": "decode_ok",
-      "date": "2026-11-02",
+      "date": "2026-10-12",
       "kind": "top",
       "duration": 61,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV19Jxs6dEaw",
-      "status": "decode_ok",
-      "date": "2026-11-01",
-      "kind": "top",
-      "duration": 146,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1CQso6cE7x",
-      "status": "decode_ok",
-      "date": "2026-10-29",
-      "kind": "top",
-      "duration": 164,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV17Bnb6aENR",
-      "status": "decode_ok",
-      "date": "2026-10-23",
-      "kind": "top",
-      "duration": 91,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1nhJe6UEUF",
-      "status": "decode_ok",
-      "date": "2026-10-17",
-      "kind": "top",
-      "duration": 154,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1bjJ16ZEjT",
-      "status": "decode_ok",
-      "date": "2026-10-15",
-      "kind": "top",
-      "duration": 139,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1Jpp26WE8V",
+      "bvid": "BV1uupj6DEcC",
       "status": "http_403",
-      "date": "2026-10-14",
+      "date": "2026-10-11",
       "kind": "top",
-      "duration": 139,
+      "duration": 152,
       "parts": 1
     }
   ],
-  "verified": 19,
+  "verified": 20,
   "recent": 6,
   "replay_audit": {
     "status": "no_verified_long_media",
@@ -79,7 +34,7 @@
       "type": "seasons_list",
       "id": 8218969,
       "name": "合集·十佳球",
-      "total": 50
+      "total": 51
     },
     {
       "type": "seasons_list",
@@ -216,44 +171,42 @@
       "count": 20
     },
     {
-      "name": "合集·威少专属频道",
+      "name": "合集·NBA赛场特笑",
       "page": 1,
       "status": "ok",
-      "count": 6
+      "count": 14
     },
     {
-      "name": "合集·控球特辑",
-      "page": 1,
+      "name": "合集·“心脏受不了”系列",
+      "page": 2,
       "status": "ok",
-      "count": 7
+      "count": 20
     },
     {
-      "name": "合集·助攻特辑",
-      "page": 1,
+      "name": "合集·扣篮特辑",
+      "page": 2,
       "status": "ok",
-      "count": 9
+      "count": 15
     }
   ],
-  "candidate_count": 137,
+  "candidate_count": 176,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
-    "fragment": 4,
+    "fragment": 8,
     "top": 23,
-    "highlight": 66,
-    "other": 44
+    "highlight": 87,
+    "other": 58
   },
-  "added": 0,
+  "added": 1,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 3,
-  "archive_cursor_count": 6,
-  "previously_verified": 13,
+  "archive_cursor_count": 9,
+  "previously_verified": 19,
   "verified_multipart": 0,
-  "verified_parts": 19,
-  "media_budget_used": 7,
-  "cooldown_until": "2026-12-01T15:49:16+00:00",
-  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.",
-  "previous_status": "upstream_stopped",
-  "last_run_at": "2026-12-01T07:03:54+00:00"
+  "verified_parts": 20,
+  "media_budget_used": 2,
+  "cooldown_until": "2026-12-02T22:52:36+00:00",
+  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }
