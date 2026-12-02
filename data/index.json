@@ -1,7 +1,276 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-02T07:15:25+08:00",
+  "updated_at": "2026-12-03T00:11:49+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/02/VIDEKbx4uoaN9csOwALMVupV261202.shtml",
+      "title": "[NBA]森林狼客场战胜开拓者",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEr5LfAg2nKLzsVjNIxhG4261202.shtml",
+      "title": "[NBA]常规赛12月2日：森林狼VS开拓者 库明加集锦",
+      "date": "2026-12-02",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/02/d09501e22d824432bdecc112d93d7004-65580545-1.jpg",
+      "kind": "highlight",
+      "duration": 70,
+      "checked_at": "2026-12-03T00:11:49+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEC0PkPuEHmEgOH8Uk3BSc261202.shtml",
+      "title": "[NBA]常规赛12月2日：森林狼VS开拓者 阿夫迪亚集锦",
+      "date": "2026-12-02",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/02/8a1a9f6a3bf94aabb8ebe359d2754432-65580481-1.jpg",
+      "kind": "highlight",
+      "duration": 28,
+      "checked_at": "2026-12-03T00:11:49+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEJdkuc4T5xC0ZVuAu6qw4261202.shtml",
+      "title": "[NBA]常规赛12月2日：森林狼VS开拓者 麦克丹尼尔斯集锦",
+      "date": "2026-12-02",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/02/eb2683f8d52d431285a1ab2765e0ba31-65580421-1.jpg",
+      "kind": "highlight",
+      "duration": 32,
+      "checked_at": "2026-12-03T00:11:49+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEi7lDdSl30f5cotTU5BwX261202.shtml",
+      "title": "[NBA]常规赛12月2日：森林狼VS开拓者",
+      "date": "2026-12-02",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/02/aca80dc92d1e4ffc97a3dab8d0af8a7c-65580077-1.jpg",
+      "kind": "long",
+      "duration": 5849,
+      "checked_at": "2026-12-03T00:11:49+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEsn3rySD4iSpPY3whP7Um261202.shtml",
+      "title": "[NBA]常规赛12月2日：森林狼VS开拓者 集锦",
+      "date": "2026-12-02",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/02/50c64a8fa6f841e5aa74e0c881a58e19-65580045-1.jpg",
+      "kind": "highlight",
+      "duration": 193,
+      "checked_at": "2026-12-03T00:11:49+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEtlJHER1f20oAA6985Zbh261202.shtml",
+      "title": "[NBA]常规赛12月1日：马刺VS雄鹿 比赛回顾",
+      "date": "2026-12-02",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/02/78d9937c1e434242904c300355379beb-65579491-1.jpg",
+      "kind": "highlight",
+      "duration": 152,
+      "checked_at": "2026-12-03T00:11:49+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDESrKwrnS31qWUPTjYNYMc261202.shtml",
+      "title": "[NBA]常规赛12月2日：森林狼VS开拓者 莫兰特集锦",
+      "date": "2026-12-02",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/02/be36e22e01d046759a8d6072cfe9ee39-65579307-1.jpg",
+      "kind": "highlight",
+      "duration": 100,
+      "checked_at": "2026-12-03T00:11:49+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEGIbZQ80jNQ0TpmqKcDnr261202.shtml",
+      "title": "[NBA]海兰德妙传 戈贝尔空接暴扣得手",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEkKtAkUnMQ3GOdVjGWNwy261202.shtml",
+      "title": "[NBA]莫兰特空中作业 折叠上篮得手",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEFRn7YfCGdG9N9U61xYiS261202.shtml",
+      "title": "[NBA]海兰德顶倒阿夫迪亚 后撤步三分命中",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEvqztBnS1QRMnyMqEiPnq261202.shtml",
+      "title": "[NBA]三分神准！卡马拉三分应声入网",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDE0sOK4WMmDVkkp8Sj8ad0261202.shtml",
+      "title": "[NBA]常规赛12月1日：奇才VS黄蜂 比赛回顾",
+      "date": "2026-12-02",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/02/4c743a0723714d33b4f3ca85d7011ea0-65577999-1.jpg",
+      "kind": "highlight",
+      "duration": 153,
+      "checked_at": "2026-12-03T00:11:49+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDE5Sm32B9xoJvRPAgzy8wN261202.shtml",
+      "title": "[NBA]常规赛12月1日：凯尔特人VS独行侠 比赛回顾",
+      "date": "2026-12-02",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/02/abc8e3ef461842839a0d6d80b8aa7431-65577679-1.jpg",
+      "kind": "highlight",
+      "duration": 154,
+      "checked_at": "2026-12-03T00:11:49+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDE8EONSnwAd0n6uwFi0IgG261202.shtml",
+      "title": "[NBA]手感回归！麦克丹尼尔斯干拔三分命中",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEErfcjCA6aDvNSRmh1TBV261202.shtml",
+      "title": "[NBA]常规赛12月1日：掘金VS活塞 比赛回顾",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEnfhqbD44AUunl3UbRPVB261202.shtml",
+      "title": "[NBA]阿夫迪亚单手妙传 克林根双手暴扣得手",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEjYf7F8t2OCTBfbWRzNKp261202.shtml",
+      "title": "[NBA]麦克丹尼尔斯妙传 库明加三分应声入网",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDESABJUCaaOSHsV7GGFj6x261202.shtml",
+      "title": "[NBA]阿夫迪亚妙传 莫兰特干拔三分命中",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEI06OwGVvriKAlYTvnssX261202.shtml",
+      "title": "[NBA]常规赛12月1日：鹈鹕VS国王 比赛回顾",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEIcpzsqNhVndDBHyyCFnm261202.shtml",
+      "title": "[NBA]莫兰特空中盖帽 多森姆二次上篮得手",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEVLAKy4sl6AS2ssB9N9dt261202.shtml",
+      "title": "[NBA]亨德森妙传 克林根空接暴扣得手",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEPx3ILeZrmTcEYR25fsXu261202.shtml",
+      "title": "[NBA]霍乐迪突破妙传 卡尔森吃饼暴扣",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDE4ql5CUe50ONYSVc339ng261202.shtml",
+      "title": "[NBA]常规赛12月1日：湖人VS火箭 比赛回顾",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEKkYsbU311j7WwYExqIHp261202.shtml",
+      "title": "[NBA]回头望月！亨德森突破上反篮得手",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEft7yWP4Ncj4Z8LhQjc8v261202.shtml",
+      "title": "[NBA]常规赛12月1日：雷霆VS篮网 比赛回顾",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEGriMOtPj36YPWUUqRfB7261202.shtml",
+      "title": "[NBA]阿夫迪亚强突内线 急停跳投命中",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEfmjoXNt33ud7AJ8ehGqz261202.shtml",
+      "title": "[NBA]莫兰特突破 高难度后仰抛投命中",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDEZBGC3EiziXUfNPKFnrB6261202.shtml",
+      "title": "[NBA]莫兰特反击妙传 卡马拉三分应声入网",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/02/VIDE9I5VDeXJCc4To5bRyuu7261202.shtml",
+      "title": "[NBA]戈贝尔脑后传球 库明加跟进上篮得手",
+      "date": "2026-12-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2026/11/29/VIDEuqEG6J2fFyZDnRhxscIF261129.shtml",
       "title": "[NBA]雷霆遭遇四连败",
@@ -1967,9 +2236,9 @@
       "kind": "long",
       "duration": 5629,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-01T10:13:53+08:00",
+      "checked_at": "2026-12-03T00:11:49+08:00",
       "duration_source": "official_metadata",
-      "failures": 3,
+      "failures": 4,
       "last_error": "http_403"
     },
     {
@@ -2232,9 +2501,9 @@
       "kind": "long",
       "duration": 7452,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-01T10:13:53+08:00",
+      "checked_at": "2026-12-03T00:11:49+08:00",
       "duration_source": "official_metadata",
-      "failures": 3,
+      "failures": 4,
       "last_error": "http_403"
     },
     {
@@ -2575,11 +2844,10 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/55677fe8366046cab082b34cc7356d7f-64502331-1.jpg",
       "kind": "long",
       "duration": 6264,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-01T10:13:53+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-03T00:11:49+08:00",
       "duration_source": "official_metadata",
-      "failures": 3,
-      "last_error": "http_403"
+      "failures": 3
     },
     {
       "url": "https://sports.cctv.com/2026/11/03/VIDEqmZfFRXWss65IBBiZFfJ261103.shtml",
