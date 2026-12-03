@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-03T04:23:45+00:00",
+  "checked_at": "2026-12-03T18:14:32+00:00",
   "status": "no_verified_media",
   "verified_mp4": 0,
   "categories": {},
   "counts": {
-    "completed_events": 23,
+    "completed_events": 25,
     "scoreboard_days_ok": 4,
     "summaries_attempted": 10,
     "eligible_candidates": 0
@@ -16,12 +16,12 @@
     "20261130": "ok"
   },
   "filter_reasons": {
-    "videos_seen": 82,
-    "explicit_access_restriction": 82
+    "videos_seen": 88,
+    "explicit_access_restriction": 88
   },
   "summary_schema": [
     {
-      "event_id": "401910076",
+      "event_id": "401910083",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -44,7 +44,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 5,
+      "videos_count": 3,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "event_id": "401910077",
+      "event_id": "401910084",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -87,7 +87,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 11,
+      "videos_count": 15,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "event_id": "401910078",
+      "event_id": "401910068",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -130,7 +130,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 6,
+      "videos_count": 3,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "event_id": "401910079",
+      "event_id": "401910069",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -173,7 +173,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 4,
+      "videos_count": 14,
       "first_video_fields": [
         "ad",
         "cerebroId",

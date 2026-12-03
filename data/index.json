@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-03T12:24:02+08:00",
+  "updated_at": "2026-12-04T02:14:41+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/03/VIDEJ5Uhh2nY0vvuJO8KyIvs261203.shtml",
@@ -9,9 +9,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/12/03/ee843ee104084ab3abd0a77a494a3427-65609823-1.jpg",
       "kind": "top",
       "duration": 68,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-03T12:24:02+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/12/03/VIDEoHqO8MigZsoiqkUHAFNP261203.shtml",
@@ -32,6 +32,25 @@
     {
       "url": "https://tv.cctv.com/2026/12/03/VIDEjFtysqA6pFSHZQynTX3p261203.shtml",
       "title": "[NBA]热队主场战胜鹰队取得三连胜",
+      "date": "2026-12-03",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/03/VIDEHyNznyVkxhdTn0t1EZcE261203.shtml",
+      "title": "[NBA]海兰绝杀领衔12月3日NBA五佳球",
+      "date": "2026-12-03",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/03/92843771c95643e5b6b94111a310b1a5-65629919-1.jpg",
+      "kind": "top",
+      "duration": 80,
+      "checked_at": "2026-12-04T02:14:41+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/03/VIDEsS8hg4dNpRxoj6iFkY3M261203.shtml",
+      "title": "[NBA]文班亚马、哈珀合砍65分 马刺主场胜猛龙",
       "date": "2026-12-03",
       "image": "",
       "kind": "other",
@@ -86,9 +105,9 @@
       "kind": "long",
       "duration": 5849,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-03T00:11:49+08:00",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
+      "failures": 2,
       "last_error": "http_403"
     },
     {
@@ -193,9 +212,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/12/02/682f734838b245b299215e5c2fa5967c-65576797-1.jpg",
       "kind": "highlight",
       "duration": 156,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-03T12:24:02+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://sports.cctv.com/2026/12/02/VIDEnfhqbD44AUunl3UbRPVB261202.shtml",
@@ -228,9 +247,9 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/02/070d3dcee4444d0eb953eaaba92f5661-65576557-1.jpg",
       "kind": "highlight",
       "duration": 158,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-03T12:24:02+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://sports.cctv.com/2026/12/02/VIDEIcpzsqNhVndDBHyyCFnm261202.shtml",
@@ -263,9 +282,9 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/02/2c0ce3d2ef6844138b1bddf4ab72a112-65575753-1.jpg",
       "kind": "highlight",
       "duration": 163,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-03T12:24:02+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://sports.cctv.com/2026/12/02/VIDEKkYsbU311j7WwYExqIHp261202.shtml",
@@ -282,9 +301,9 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/02/02c78d8fe0d2477e8f513c410eca6361-65575397-1.jpg",
       "kind": "highlight",
       "duration": 165,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-03T12:24:02+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://sports.cctv.com/2026/12/02/VIDEGriMOtPj36YPWUUqRfB7261202.shtml",
@@ -422,7 +441,7 @@
       "kind": "long",
       "duration": 6179,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-03T12:24:02+08:00",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata",
       "failures": 4
     },
@@ -1566,7 +1585,7 @@
       "kind": "long",
       "duration": 5817,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-03T12:24:02+08:00",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata",
       "failures": 4
     },
@@ -1589,7 +1608,7 @@
       "kind": "highlight",
       "duration": 205,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T19:41:34+08:00",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1600,7 +1619,7 @@
       "kind": "highlight",
       "duration": 59,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T19:41:34+08:00",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1611,7 +1630,7 @@
       "kind": "highlight",
       "duration": 192,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T19:41:34+08:00",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1621,11 +1640,10 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/11/14/520b2a55819348a0b1feeecb62e3b95b-64962463-1.jpg",
       "kind": "highlight",
       "duration": 111,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-28T23:35:38+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://sports.cctv.com/2026/11/14/VIDE49B3JJk5mGm6ThP970g1261114.shtml",
@@ -1774,11 +1792,10 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/11/14/33041a3e484c4ffa933d88e7eba6b0f9-64957687-1.jpg",
       "kind": "highlight",
       "duration": 144,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-28T23:35:38+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://sports.cctv.com/2026/11/14/VIDEwXar6U7Aa9In9tD3FNOT261114.shtml",
@@ -1954,7 +1971,7 @@
       "kind": "long",
       "duration": 5042,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-03T12:24:02+08:00",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata",
       "failures": 4
     },
@@ -2280,9 +2297,9 @@
       "kind": "long",
       "duration": 5629,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-03T00:11:49+08:00",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata",
-      "failures": 4,
+      "failures": 5,
       "last_error": "http_403"
     },
     {
@@ -2545,9 +2562,9 @@
       "kind": "long",
       "duration": 7452,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-03T00:11:49+08:00",
+      "checked_at": "2026-12-04T02:14:41+08:00",
       "duration_source": "official_metadata",
-      "failures": 4,
+      "failures": 5,
       "last_error": "http_403"
     },
     {
@@ -2847,192 +2864,6 @@
       "url": "https://tv.cctv.com/2026/11/05/VIDEI3hCOE7i4wkTKopxrne9261105.shtml",
       "title": "[NBA]文班亚马生涯之夜 马刺一分险胜独行侠",
       "date": "2026-11-05",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/03/VIDEHb8FdzZRlOUONpjlwy8a261103.shtml",
-      "title": "[NBA]德罗赞写意助攻领衔11月3日NBA十佳球",
-      "date": "2026-11-03",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/e2a6ae0035644bd789b9b23790cf25d5-64524451-1.jpg",
-      "kind": "top",
-      "duration": 152,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-30T19:40:34+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/03/VIDEaqmEO0MZCL5JbBHMYjgS261103.shtml",
-      "title": "[NBA]德罗赞写意助攻领衔11月3日NBA五佳球",
-      "date": "2026-11-03",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/b76211bbf58f4239a098a4a43ecc6620-64510259-1.jpg",
-      "kind": "top",
-      "duration": 75,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T00:16:25+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/03/VIDEbEzQc856T9fd6Y6rPipH261103.shtml",
-      "title": "[NBA]东契奇轰出42分 湖人取得两连胜",
-      "date": "2026-11-03",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEFEoD2Il4oTYBkJk0P1lc261103.shtml",
-      "title": "[NBA]常规赛11月3日：热火VS湖人",
-      "date": "2026-11-03",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/55677fe8366046cab082b34cc7356d7f-64502331-1.jpg",
-      "kind": "long",
-      "duration": 6264,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-03T12:24:02+08:00",
-      "duration_source": "official_metadata",
-      "failures": 3
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEqmZfFRXWss65IBBiZFfJ261103.shtml",
-      "title": "[NBA]常规赛11月3日：热火VS湖人 集锦",
-      "date": "2026-11-03",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/11/03/2ad6938646b14cc7ae4e5c262c5748f3-64502255-1.jpg",
-      "kind": "highlight",
-      "duration": 125,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T00:16:25+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDE210jM0E2oXuynvJNR6Bb261103.shtml",
-      "title": "[NBA]常规赛11月3日：热火VS湖人 字母哥集锦",
-      "date": "2026-11-03",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/03/0fa4b04f15954aa086b2278d049ba407-64501851-1.jpg",
-      "kind": "highlight",
-      "duration": 152,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T00:16:25+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEObC7UWkGjTYEV2XM0XUs261103.shtml",
-      "title": "[NBA]常规赛11月3日：热火VS湖人 东契奇集锦",
-      "date": "2026-11-03",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/03/d6490ea5f2e741e9b43a20e4108728c6-64501695-1.jpg",
-      "kind": "highlight",
-      "duration": 168,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T00:16:25+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEstyUZcTgdq3wMzJUDMJK261103.shtml",
-      "title": "[NBA]阿德巴约推反击 杀入篮下打成2+1",
-      "date": "2026-11-03",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDE82YxwZA3qw6CExNkvkcr261103.shtml",
-      "title": "[NBA]常规赛11月1日：国王VS灰熊 比赛回顾",
-      "date": "2026-11-03",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/03/d043ae434a5740eebaf82eaff11812fc-64500699-1.jpg",
-      "kind": "highlight",
-      "duration": 133,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T00:16:25+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEyOdEa54ntJcFSyOmtEJN261103.shtml",
-      "title": "[NBA]常规赛11月1日：骑士VS雄鹿 比赛回顾",
-      "date": "2026-11-03",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/03/3a546f6955d44d72b714b1bf61f51518-64500141-1.jpg",
-      "kind": "highlight",
-      "duration": 141,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T00:16:25+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDELabDU6z3xtRzOwGlbPA7261103.shtml",
-      "title": "[NBA]东契奇火力全开 强投三分打停热火",
-      "date": "2026-11-03",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDE3ZPFEDvhgwTnYIye4uOb261103.shtml",
-      "title": "[NBA]东契奇强行突破 点飞防守打成2+1",
-      "date": "2026-11-03",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEptYlNXHPfxm8iJonUgY8261103.shtml",
-      "title": "[NBA]常规赛11月1日：雷霆VS火箭 比赛回顾",
-      "date": "2026-11-03",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/03/ba770cdd81e846509dac0572908d576c-64499339-1.jpg",
-      "kind": "highlight",
-      "duration": 139,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T00:16:25+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEPSx4w4mgW4htTduc9t21261103.shtml",
-      "title": "[NBA]热火抢断反击 字母哥一条龙上篮得手",
-      "date": "2026-11-03",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDE2RKidOGhqRGcgDJBZCHV261103.shtml",
-      "title": "[NBA]热火耐心传导球 阿德巴约暴扣终结",
-      "date": "2026-11-03",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEYyn4URskm6SpMYgak97e261103.shtml",
-      "title": "[NBA]凯斯勒篮下强吃得手 克莱追身三分还以颜色",
-      "date": "2026-11-03",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEF3bm9XXahIVwTb8NC4Bq261103.shtml",
-      "title": "[NBA]东契奇不看人直塞 凯斯勒吃饼暴扣2+1",
-      "date": "2026-11-03",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEIn3ZI7uLdBgfXubtjhr3261103.shtml",
-      "title": "[NBA]常规赛10月31日：步行者VS热火 比赛回顾",
-      "date": "2026-11-03",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/03/1b6f917adf5443e996b31f0e56401f4b-64498541-1.jpg",
-      "kind": "highlight",
-      "duration": 109,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T00:16:25+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/03/VIDEa80ZAT6J2KA6pj4SCyLZ261103.shtml",
-      "title": "[NBA]东契奇手感火热 转身三分一箭穿心",
-      "date": "2026-11-03",
       "image": "",
       "kind": "other",
       "duration": 0
