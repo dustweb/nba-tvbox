@@ -1,28 +1,46 @@
 {
-  "checked_at": "2026-12-01T22:52:25+00:00",
-  "status": "cooldown",
+  "checked_at": "2026-12-03T04:00:50+00:00",
+  "status": "upstream_stopped",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV1xyp96HEJf",
+      "bvid": "BV1Jpp26WE8V",
       "status": "decode_ok",
-      "date": "2026-10-12",
+      "date": "2026-10-14",
+      "kind": "top",
+      "duration": 139,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1AVHS6PE8b",
+      "status": "decode_ok",
+      "date": "2026-10-08",
+      "kind": "top",
+      "duration": 151,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1UipM6FE6z",
+      "status": "decode_ok",
+      "date": "2026-10-07",
       "kind": "top",
       "duration": 61,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1uupj6DEcC",
+      "bvid": "BV12Xhe6XE7M",
       "status": "http_403",
-      "date": "2026-10-11",
+      "date": "2026-09-21",
       "kind": "top",
-      "duration": 152,
+      "duration": 204,
       "parts": 1
     }
   ],
-  "verified": 20,
-  "recent": 6,
+  "verified": 23,
+  "recent": 4,
   "replay_audit": {
     "status": "no_verified_long_media",
     "verified_long_media": 0,
@@ -76,7 +94,7 @@
       "type": "seasons_list",
       "id": 8687010,
       "name": "合集·“心脏受不了”系列",
-      "total": 97
+      "total": 98
     },
     {
       "type": "seasons_list",
@@ -112,7 +130,7 @@
       "type": "seasons_list",
       "id": 8686920,
       "name": "合集·詹姆斯专属频道",
-      "total": 28
+      "total": 29
     },
     {
       "type": "seasons_list",
@@ -171,44 +189,42 @@
       "count": 20
     },
     {
-      "name": "合集·NBA赛场特笑",
+      "name": "合集·库里专属频道",
       "page": 1,
       "status": "ok",
-      "count": 14
+      "count": 15
     },
     {
-      "name": "合集·“心脏受不了”系列",
+      "name": "合集·乔丹专属频道",
+      "page": 1,
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "name": "合集·名场面研究所",
       "page": 2,
       "status": "ok",
       "count": 20
-    },
-    {
-      "name": "合集·扣篮特辑",
-      "page": 2,
-      "status": "ok",
-      "count": 15
     }
   ],
-  "candidate_count": 176,
+  "candidate_count": 163,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
-    "fragment": 8,
+    "fragment": 5,
     "top": 23,
-    "highlight": 87,
-    "other": 58
+    "highlight": 78,
+    "other": 57
   },
-  "added": 0,
+  "added": 3,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 3,
-  "archive_cursor_count": 9,
-  "previously_verified": 19,
+  "archive_cursor_count": 12,
+  "previously_verified": 20,
   "verified_multipart": 0,
-  "verified_parts": 20,
-  "media_budget_used": 2,
-  "cooldown_until": "2026-12-02T22:52:36+00:00",
-  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.",
-  "previous_status": "upstream_stopped",
-  "last_run_at": "2026-12-02T13:59:37+00:00"
+  "verified_parts": 23,
+  "media_budget_used": 4,
+  "cooldown_until": "2026-12-04T04:01:06+00:00",
+  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }

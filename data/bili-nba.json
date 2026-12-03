@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:52:25+00:00",
+  "updated_at": "2026-12-03T04:00:50+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -246,6 +246,29 @@
       "checked_at": "2026-11-30T15:48:48+00:00"
     },
     {
+      "id": "BV1Jpp26WE8V",
+      "bvid": "BV1Jpp26WE8V",
+      "cid": 42733733784,
+      "owner_mid": 1744580599,
+      "title": "10月14日NBA十佳球：博伊尔斯滑翔隔扣怀斯曼",
+      "date": "2026-10-14",
+      "pubdate": 1791971297,
+      "duration": 139,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1Jpp26WE8V/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42733733784,
+          "duration": 139,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-03T04:00:50+00:00"
+    },
+    {
       "id": "BV1xyp96HEJf",
       "bvid": "BV1xyp96HEJf",
       "cid": 42679144005,
@@ -267,6 +290,52 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-01T22:52:25+00:00"
+    },
+    {
+      "id": "BV1AVHS6PE8b",
+      "bvid": "BV1AVHS6PE8b",
+      "cid": 42560850220,
+      "owner_mid": 1744580599,
+      "title": "10月8日季前赛十佳球：亨德森教科书式追身大帽  沃克抛板助攻赫夫暴扣",
+      "date": "2026-10-08",
+      "pubdate": 1791441354,
+      "duration": 151,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1AVHS6PE8b/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42560850220,
+          "duration": 151,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-03T04:00:50+00:00"
+    },
+    {
+      "id": "BV1UipM6FE6z",
+      "bvid": "BV1UipM6FE6z",
+      "cid": 42534635568,
+      "owner_mid": 1744580599,
+      "title": "10月7日季前赛五佳球：蒂埃罗单臂劈扣 JJJ大帽守卫禁区",
+      "date": "2026-10-07",
+      "pubdate": 1791356474,
+      "duration": 61,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1UipM6FE6z/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42534635568,
+          "duration": 61,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-03T04:00:50+00:00"
     },
     {
       "id": "BV1iTHz64ExW",
