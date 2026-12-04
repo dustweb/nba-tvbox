@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-04T09:44:13+00:00",
+  "checked_at": "2026-12-04T19:08:12+00:00",
   "status": "no_verified_media",
   "verified_mp4": 0,
   "categories": {},
   "counts": {
     "completed_events": 21,
     "scoreboard_days_ok": 4,
-    "summaries_attempted": 2,
+    "summaries_attempted": 9,
     "eligible_candidates": 0
   },
   "scoreboard_days": {
@@ -16,12 +16,12 @@
     "20261201": "ok"
   },
   "filter_reasons": {
-    "videos_seen": 16,
-    "explicit_access_restriction": 16
+    "videos_seen": 78,
+    "explicit_access_restriction": 78
   },
   "summary_schema": [
     {
-      "event_id": "401910085",
+      "event_id": "401910083",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "event_id": "401910088",
+      "event_id": "401910084",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -87,7 +87,93 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 13,
+      "videos_count": 15,
+      "first_video_fields": [
+        "ad",
+        "cerebroId",
+        "description",
+        "deviceRestrictions",
+        "duration",
+        "geoRestrictions",
+        "headline",
+        "id",
+        "lastModified",
+        "links",
+        "originalPublishDate",
+        "source",
+        "thumbnail",
+        "timeRestrictions",
+        "tracking"
+      ]
+    },
+    {
+      "event_id": "401910068",
+      "summary_fields": [
+        "againstTheSpread",
+        "article",
+        "boxscore",
+        "broadcasts",
+        "format",
+        "gameInfo",
+        "header",
+        "injuries",
+        "leaders",
+        "meta",
+        "news",
+        "odds",
+        "pickcenter",
+        "plays",
+        "seasonseries",
+        "standings",
+        "videos",
+        "wallclockAvailable",
+        "winprobability"
+      ],
+      "videos_type": "list",
+      "videos_count": 3,
+      "first_video_fields": [
+        "ad",
+        "cerebroId",
+        "description",
+        "deviceRestrictions",
+        "duration",
+        "geoRestrictions",
+        "headline",
+        "id",
+        "lastModified",
+        "links",
+        "originalPublishDate",
+        "source",
+        "thumbnail",
+        "timeRestrictions",
+        "tracking"
+      ]
+    },
+    {
+      "event_id": "401910069",
+      "summary_fields": [
+        "againstTheSpread",
+        "article",
+        "boxscore",
+        "broadcasts",
+        "format",
+        "gameInfo",
+        "header",
+        "injuries",
+        "leaders",
+        "meta",
+        "news",
+        "odds",
+        "pickcenter",
+        "plays",
+        "seasonseries",
+        "standings",
+        "videos",
+        "wallclockAvailable",
+        "winprobability"
+      ],
+      "videos_type": "list",
+      "videos_count": 14,
       "first_video_fields": [
         "ad",
         "cerebroId",
