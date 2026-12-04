@@ -1,7 +1,23 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-04T02:14:41+08:00",
+  "updated_at": "2026-12-04T13:37:26+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/04/VIDEWtWGrR6TOMFxyiPxKQOV261204.shtml",
+      "title": "[NBA]海兰准绝杀 森林狼客胜快船",
+      "date": "2026-12-04",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/04/VIDE6Dns4WBLH1AWA6W1S9Lb261204.shtml",
+      "title": "[NBA]东契奇40+三双 湖人客胜鹈鹕",
+      "date": "2026-12-04",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2026/12/03/VIDEJ5Uhh2nY0vvuJO8KyIvs261203.shtml",
       "title": "[NBA]布兰登·威廉姆斯双手背扣领衔12月2日五佳球",
@@ -44,9 +60,9 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/03/92843771c95643e5b6b94111a310b1a5-65629919-1.jpg",
       "kind": "top",
       "duration": 80,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-04T02:14:41+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/12/03/VIDEsS8hg4dNpRxoj6iFkY3M261203.shtml",
@@ -441,7 +457,7 @@
       "kind": "long",
       "duration": 6179,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-04T02:14:41+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata",
       "failures": 4
     },
@@ -549,9 +565,9 @@
       "kind": "long",
       "duration": 5554,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-03T12:24:02+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 5,
+      "failures": 6,
       "last_error": "http_403"
     },
     {
@@ -972,9 +988,9 @@
       "kind": "long",
       "duration": 5749,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-03T12:24:02+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 5,
+      "failures": 6,
       "last_error": "http_403"
     },
     {
@@ -1122,9 +1138,9 @@
       "kind": "long",
       "duration": 5897,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-03T12:24:02+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 5,
+      "failures": 6,
       "last_error": "http_403"
     },
     {
@@ -1585,7 +1601,7 @@
       "kind": "long",
       "duration": 5817,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-04T02:14:41+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata",
       "failures": 4
     },
@@ -1812,11 +1828,10 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/13/6ab1268e3b0044b1b4f43e8586af041a-64924301-1.jpg",
       "kind": "top",
       "duration": 62,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-11-28T23:35:38+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://tv.cctv.com/2026/11/13/VIDE7a6nJiLUqoTqaCM2GyUl261113.shtml",
@@ -1866,7 +1881,7 @@
       "kind": "top",
       "duration": 135,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T23:35:38+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1925,7 +1940,7 @@
       "kind": "top",
       "duration": 148,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T23:35:38+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1952,7 +1967,7 @@
       "kind": "top",
       "duration": 60,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T23:35:38+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1971,7 +1986,7 @@
       "kind": "long",
       "duration": 5042,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-04T02:14:41+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata",
       "failures": 4
     },
@@ -1983,7 +1998,7 @@
       "kind": "highlight",
       "duration": 69,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T23:35:38+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1994,7 +2009,7 @@
       "kind": "highlight",
       "duration": 76,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-28T23:35:38+08:00",
+      "checked_at": "2026-12-04T13:37:26+08:00",
       "duration_source": "official_metadata"
     },
     {
