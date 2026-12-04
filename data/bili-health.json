@@ -1,45 +1,45 @@
 {
-  "checked_at": "2026-12-03T04:00:50+00:00",
-  "status": "cooldown",
+  "checked_at": "2026-12-04T05:23:22+00:00",
+  "status": "upstream_stopped",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV1Jpp26WE8V",
+      "bvid": "BV1uupj6DEcC",
       "status": "decode_ok",
-      "date": "2026-10-14",
+      "date": "2026-10-11",
       "kind": "top",
-      "duration": 139,
+      "duration": 152,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1AVHS6PE8b",
+      "bvid": "BV1z2Ys6QEB8",
       "status": "decode_ok",
-      "date": "2026-10-08",
+      "date": "2026-09-09",
       "kind": "top",
-      "duration": 151,
+      "duration": 403,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1UipM6FE6z",
+      "bvid": "BV1Bmbr6WE8E",
       "status": "decode_ok",
-      "date": "2026-10-07",
+      "date": "2026-08-18",
       "kind": "top",
-      "duration": 61,
+      "duration": 755,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV12Xhe6XE7M",
+      "bvid": "BV1hvg365E8Y",
       "status": "http_403",
-      "date": "2026-09-21",
+      "date": "2026-08-15",
       "kind": "top",
-      "duration": 204,
+      "duration": 168,
       "parts": 1
     }
   ],
-  "verified": 23,
+  "verified": 26,
   "recent": 4,
   "replay_audit": {
     "status": "no_verified_long_media",
@@ -52,7 +52,7 @@
       "type": "seasons_list",
       "id": 8218969,
       "name": "合集·十佳球",
-      "total": 51
+      "total": 52
     },
     {
       "type": "seasons_list",
@@ -94,7 +94,7 @@
       "type": "seasons_list",
       "id": 8687010,
       "name": "合集·“心脏受不了”系列",
-      "total": 98
+      "total": 99
     },
     {
       "type": "seasons_list",
@@ -189,44 +189,42 @@
       "count": 20
     },
     {
-      "name": "合集·库里专属频道",
+      "name": "合集·杜兰特专属频道",
       "page": 1,
       "status": "ok",
-      "count": 15
+      "count": 10
     },
     {
-      "name": "合集·乔丹专属频道",
-      "page": 1,
-      "status": "ok",
-      "count": 7
-    },
-    {
-      "name": "合集·名场面研究所",
+      "name": "合集·詹姆斯专属频道",
       "page": 2,
       "status": "ok",
-      "count": 20
+      "count": 9
+    },
+    {
+      "name": "合集·科比专属频道",
+      "page": 1,
+      "status": "ok",
+      "count": 12
     }
   ],
-  "candidate_count": 163,
+  "candidate_count": 152,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
-    "fragment": 5,
-    "top": 23,
-    "highlight": 78,
-    "other": 57
+    "fragment": 4,
+    "top": 24,
+    "highlight": 68,
+    "other": 56
   },
-  "added": 0,
+  "added": 3,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 3,
-  "archive_cursor_count": 12,
-  "previously_verified": 20,
+  "archive_cursor_count": 15,
+  "previously_verified": 23,
   "verified_multipart": 0,
-  "verified_parts": 23,
+  "verified_parts": 26,
   "media_budget_used": 4,
-  "cooldown_until": "2026-12-04T04:01:06+00:00",
-  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.",
-  "previous_status": "upstream_stopped",
-  "last_run_at": "2026-12-03T18:18:45+00:00"
+  "cooldown_until": "2026-12-05T05:23:41+00:00",
+  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }

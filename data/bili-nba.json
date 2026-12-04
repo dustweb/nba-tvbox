@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:00:50+00:00",
+  "updated_at": "2026-12-04T05:23:22+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -292,6 +292,29 @@
       "checked_at": "2026-12-01T22:52:25+00:00"
     },
     {
+      "id": "BV1uupj6DEcC",
+      "bvid": "BV1uupj6DEcC",
+      "cid": 42647814884,
+      "owner_mid": 1744580599,
+      "title": "10月11日季前赛五佳球：内史密斯超难压哨命中 海兰晃倒对手撤步三分！",
+      "date": "2026-10-11",
+      "pubdate": 1791702696,
+      "duration": 152,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1uupj6DEcC/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42647814884,
+          "duration": 152,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-04T05:23:22+00:00"
+    },
+    {
       "id": "BV1AVHS6PE8b",
       "bvid": "BV1AVHS6PE8b",
       "cid": 42560850220,
@@ -366,6 +389,52 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    {
+      "id": "BV1z2Ys6QEB8",
+      "bvid": "BV1z2Ys6QEB8",
+      "cid": 41710584342,
+      "owner_mid": 1744580599,
+      "title": "个个经典！科比8号&24号时期十佳球！",
+      "date": "2026-09-09",
+      "pubdate": 1788944400,
+      "duration": 403,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1z2Ys6QEB8/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41710584342,
+          "duration": 403,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-04T05:23:22+00:00"
+    },
+    {
+      "id": "BV1Bmbr6WE8E",
+      "bvid": "BV1Bmbr6WE8E",
+      "cid": 41012431889,
+      "owner_mid": 1744580599,
+      "title": "太多名场面了！库里生涯精华35佳球🔥库蜜们快收藏起来！",
+      "date": "2026-08-18",
+      "pubdate": 1787036400,
+      "duration": 755,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1Bmbr6WE8E/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41012431889,
+          "duration": 755,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-04T05:23:22+00:00"
     },
     {
       "id": "BV1xyGc6LEkJ",
