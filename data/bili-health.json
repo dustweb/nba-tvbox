@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-04T05:23:22+00:00",
-  "status": "upstream_stopped",
+  "status": "cooldown",
   "collections": "ok",
   "samples": [
     {
@@ -216,7 +216,7 @@
     "highlight": 68,
     "other": 56
   },
-  "added": 3,
+  "added": 0,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 3,
@@ -226,5 +226,7 @@
   "verified_parts": 26,
   "media_budget_used": 4,
   "cooldown_until": "2026-12-05T05:23:41+00:00",
-  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
+  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.",
+  "previous_status": "upstream_stopped",
+  "last_run_at": "2026-12-04T23:21:11+00:00"
 }
