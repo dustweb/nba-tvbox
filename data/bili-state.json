@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:23:22+00:00",
+  "updated_at": "2026-12-05T13:30:55+00:00",
   "checks": {
     "BV1xyGc6LEkJ": {
       "status": "decode_ok",
@@ -7,19 +7,19 @@
     },
     "BV1joWv6sE5h": {
       "status": "decode_ok",
-      "checked_at": "2026-11-28T07:57:32+00:00"
+      "checked_at": "2026-12-05T13:30:55+00:00"
     },
     "BV1XppK6cEX5": {
-      "status": "decode_failed",
-      "checked_at": "2026-11-28T07:57:32+00:00"
+      "status": "decode_ok",
+      "checked_at": "2026-12-05T13:30:55+00:00"
     },
     "BV1r8HZ6WErE": {
-      "status": "decode_failed",
-      "checked_at": "2026-11-28T07:57:32+00:00"
+      "status": "decode_ok",
+      "checked_at": "2026-12-05T13:30:55+00:00"
     },
     "BV1iTHz64ExW": {
       "status": "decode_ok",
-      "checked_at": "2026-11-28T07:57:32+00:00"
+      "checked_at": "2026-12-05T13:30:55+00:00"
     },
     "BV11EYN63Edg": {
       "status": "decode_ok",
@@ -114,8 +114,8 @@
       "checked_at": "2026-12-03T04:00:50+00:00"
     },
     "BV12Xhe6XE7M": {
-      "status": "http_403",
-      "checked_at": "2026-12-03T04:00:50+00:00"
+      "status": "decode_ok",
+      "checked_at": "2026-12-05T13:30:55+00:00"
     },
     "BV1z2Ys6QEB8": {
       "status": "decode_ok",
@@ -128,6 +128,34 @@
     "BV1hvg365E8Y": {
       "status": "http_403",
       "checked_at": "2026-12-04T05:23:22+00:00"
+    },
+    "BV1XaJA62ED9": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    "BV1K5Ev6xE99": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    "BV1eNEj6UEKu": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    "BV12zkpzAEzR": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    "BV1pEab6vEve": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    "BV1FZhD6sEjL": {
+      "status": "not_public_or_not_official",
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    "BV15DaA6mE37": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-05T13:30:55+00:00"
     }
   },
   "archive_progress": {
@@ -190,7 +218,19 @@
     "seasons_list:8687274": {
       "next_page": 1,
       "last_read": "2026-12-04T05:23:28+00:00"
+    },
+    "seasons_list:8475926": {
+      "next_page": 3,
+      "last_read": "2026-12-05T13:30:58+00:00"
+    },
+    "series_list:5146282": {
+      "next_page": 1,
+      "last_read": "2026-12-05T13:30:59+00:00"
+    },
+    "seasons_list:8319570": {
+      "next_page": 1,
+      "last_read": "2026-12-05T13:31:00+00:00"
     }
   },
-  "blocked_until": "2026-12-05T05:23:41+00:00"
+  "blocked_until": null
 }

@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-04T05:23:22+00:00",
+  "updated_at": "2026-12-05T13:30:55+00:00",
   "owner_mid": 1744580599,
   "items": [
+    {
+      "id": "BV12zkpzAEzR",
+      "bvid": "BV12zkpzAEzR",
+      "cid": 44158224222,
+      "owner_mid": 1744580599,
+      "title": "下赛季没人想遇到我们！库里2022夺冠高燃混剪",
+      "date": "2026-12-04",
+      "pubdate": 1796374800,
+      "duration": 151,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV12zkpzAEzR/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44158224222,
+          "duration": 151,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
     {
       "id": "BV1JCy6z3Enh",
       "bvid": "BV1JCy6z3Enh",
@@ -58,9 +81,17 @@
       "duration": 144,
       "kind": "highlight",
       "source": "https://www.bilibili.com/video/BV1joWv6sE5h/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 26034773976,
+          "duration": 144,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T07:57:32+00:00"
+      "checked_at": "2026-12-05T13:30:55+00:00"
     },
     {
       "id": "BV1bG4F6EEqx",
@@ -338,6 +369,29 @@
       "checked_at": "2026-12-03T04:00:50+00:00"
     },
     {
+      "id": "BV1XppK6cEX5",
+      "bvid": "BV1XppK6cEX5",
+      "cid": 42528672006,
+      "owner_mid": 1744580599,
+      "title": "杜兰特高强度上网中🔥猜猜他刷到了什么👀",
+      "date": "2026-10-07",
+      "pubdate": 1791370800,
+      "duration": 35,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1XppK6cEX5/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42528672006,
+          "duration": 35,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
       "id": "BV1UipM6FE6z",
       "bvid": "BV1UipM6FE6z",
       "cid": 42534635568,
@@ -361,6 +415,29 @@
       "checked_at": "2026-12-03T04:00:50+00:00"
     },
     {
+      "id": "BV1r8HZ6WErE",
+      "bvid": "BV1r8HZ6WErE",
+      "cid": 42500950668,
+      "owner_mid": 1744580599,
+      "title": "谁还记得王治郅送给诺维斯基的那把吉他🎸......",
+      "date": "2026-10-06",
+      "pubdate": 1791284400,
+      "duration": 42,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1r8HZ6WErE/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42500950668,
+          "duration": 42,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
       "id": "BV1iTHz64ExW",
       "bvid": "BV1iTHz64ExW",
       "cid": 42443279331,
@@ -371,9 +448,17 @@
       "duration": 300,
       "kind": "highlight",
       "source": "https://www.bilibili.com/video/BV1iTHz64ExW/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42443279331,
+          "duration": 300,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T07:57:32+00:00"
+      "checked_at": "2026-12-05T13:30:55+00:00"
     },
     {
       "id": "BV11EYN63Edg",
@@ -389,6 +474,75 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-11-28T07:57:32+00:00"
+    },
+    {
+      "id": "BV1pEab6vEve",
+      "bvid": "BV1pEab6vEve",
+      "cid": 42238150411,
+      "owner_mid": 1744580599,
+      "title": "腰王，略懂拉杆",
+      "date": "2026-09-27",
+      "pubdate": 1790510400,
+      "duration": 306,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1pEab6vEve/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42238150411,
+          "duration": 306,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
+      "id": "BV15DaA6mE37",
+      "bvid": "BV15DaA6mE37",
+      "cid": 42158459918,
+      "owner_mid": 1744580599,
+      "title": "詹姆斯，只是略懂“火锅”！",
+      "date": "2026-09-24",
+      "pubdate": 1790251200,
+      "duration": 1195,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV15DaA6mE37/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42158459918,
+          "duration": 1195,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
+      "id": "BV12Xhe6XE7M",
+      "bvid": "BV12Xhe6XE7M",
+      "cid": 42068346697,
+      "owner_mid": 1744580599,
+      "title": "篮球之神的季后赛模式！乔丹季后赛生涯十佳球",
+      "date": "2026-09-21",
+      "pubdate": 1789963200,
+      "duration": 204,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV12Xhe6XE7M/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42068346697,
+          "duration": 204,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T13:30:55+00:00"
     },
     {
       "id": "BV1z2Ys6QEB8",
@@ -467,6 +621,52 @@
       "checked_at": "2026-11-28T10:33:41+00:00"
     },
     {
+      "id": "BV1XaJA62ED9",
+      "bvid": "BV1XaJA62ED9",
+      "cid": 39107889919,
+      "owner_mid": 1744580599,
+      "title": "总决赛G5十佳球：哈特命中高难度2+1 文班突破暴力劈扣",
+      "date": "2026-06-14",
+      "pubdate": 1781420400,
+      "duration": 167,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1XaJA62ED9/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39107889919,
+          "duration": 167,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
+      "id": "BV1K5Ev6xE99",
+      "bvid": "BV1K5Ev6xE99",
+      "cid": 39032848548,
+      "owner_mid": 1744580599,
+      "title": "总决赛G4十佳球：布伦森强突抛投 阿努诺比补篮绝杀",
+      "date": "2026-06-11",
+      "pubdate": 1781163856,
+      "duration": 181,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1K5Ev6xE99/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39032848548,
+          "duration": 181,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
       "id": "BV16WEY66Eug",
       "bvid": "BV16WEY66Eug",
       "cid": 39028852151,
@@ -495,6 +695,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-11-28T10:33:41+00:00"
+    },
+    {
+      "id": "BV1eNEj6UEKu",
+      "bvid": "BV1eNEj6UEKu",
+      "cid": 38979307903,
+      "owner_mid": 1744580599,
+      "title": "总决赛G3十佳球：布伦森神奇2+1、哈珀双手滑翔暴扣",
+      "date": "2026-06-09",
+      "pubdate": 1780990200,
+      "duration": 158,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1eNEj6UEKu/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 38979307903,
+          "duration": 158,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T13:30:55+00:00"
     }
   ]
 }
