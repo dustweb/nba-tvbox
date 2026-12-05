@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-05T21:50:44+08:00",
+  "updated_at": "2026-12-06T05:55:52+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/04/VIDEWtWGrR6TOMFxyiPxKQOV261204.shtml",
@@ -121,9 +121,9 @@
       "kind": "long",
       "duration": 5849,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-05T03:08:22+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata",
-      "failures": 3,
+      "failures": 4,
       "last_error": "http_403"
     },
     {
@@ -472,7 +472,7 @@
       "kind": "highlight",
       "duration": 228,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T10:13:53+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -492,7 +492,7 @@
       "kind": "highlight",
       "duration": 102,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T10:13:53+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -654,7 +654,7 @@
       "kind": "highlight",
       "duration": 264,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T00:16:25+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -665,7 +665,7 @@
       "kind": "highlight",
       "duration": 131,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-01T10:13:53+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2313,9 +2313,9 @@
       "kind": "long",
       "duration": 5629,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-05T03:08:22+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata",
-      "failures": 6,
+      "failures": 7,
       "last_error": "http_403"
     },
     {
@@ -2578,9 +2578,9 @@
       "kind": "long",
       "duration": 7452,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-05T03:08:22+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata",
-      "failures": 6,
+      "failures": 7,
       "last_error": "http_403"
     },
     {
@@ -2722,7 +2722,7 @@
       "kind": "highlight",
       "duration": 171,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-30T19:40:34+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2733,7 +2733,7 @@
       "kind": "highlight",
       "duration": 179,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-30T19:40:34+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2784,7 +2784,7 @@
       "kind": "highlight",
       "duration": 166,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-30T19:40:34+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2827,7 +2827,7 @@
       "kind": "highlight",
       "duration": 157,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-30T19:40:34+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2854,32 +2854,13 @@
       "kind": "top",
       "duration": 69,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-11-30T19:40:34+08:00",
+      "checked_at": "2026-12-06T05:55:52+08:00",
       "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/11/06/VIDE8uB19CKNkwiXPBcrrS2z261106.shtml",
       "title": "[NBA]库里砍出29分 勇士取得六连胜",
       "date": "2026-11-06",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/05/VIDEH3tQX3KraORGLHYCnTh5261105.shtml",
-      "title": "[NBA]克莱·汤普森准绝杀领衔11月5日NBA五佳球",
-      "date": "2026-11-05",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/11/05/bee717794e18410797a3f76b340b92a4-64583559-1.jpg",
-      "kind": "top",
-      "duration": 70,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-11-30T19:40:34+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/05/VIDEI3hCOE7i4wkTKopxrne9261105.shtml",
-      "title": "[NBA]文班亚马生涯之夜 马刺一分险胜独行侠",
-      "date": "2026-11-05",
       "image": "",
       "kind": "other",
       "duration": 0

@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-05T13:50:32+00:00",
+  "checked_at": "2026-12-05T21:55:48+00:00",
   "status": "no_verified_media",
   "verified_mp4": 0,
   "categories": {},
   "counts": {
     "completed_events": 16,
     "scoreboard_days_ok": 4,
-    "summaries_attempted": 4,
+    "summaries_attempted": 2,
     "eligible_candidates": 0
   },
   "scoreboard_days": {
@@ -16,98 +16,12 @@
     "20261202": "ok"
   },
   "filter_reasons": {
-    "videos_seen": 40,
-    "explicit_access_restriction": 40
+    "videos_seen": 18,
+    "explicit_access_restriction": 18
   },
   "summary_schema": [
     {
-      "event_id": "401910081",
-      "summary_fields": [
-        "againstTheSpread",
-        "article",
-        "boxscore",
-        "broadcasts",
-        "format",
-        "gameInfo",
-        "header",
-        "injuries",
-        "leaders",
-        "meta",
-        "news",
-        "odds",
-        "pickcenter",
-        "plays",
-        "seasonseries",
-        "standings",
-        "videos",
-        "wallclockAvailable",
-        "winprobability"
-      ],
-      "videos_type": "list",
-      "videos_count": 15,
-      "first_video_fields": [
-        "ad",
-        "cerebroId",
-        "description",
-        "deviceRestrictions",
-        "duration",
-        "geoRestrictions",
-        "headline",
-        "id",
-        "lastModified",
-        "links",
-        "originalPublishDate",
-        "source",
-        "thumbnail",
-        "timeRestrictions",
-        "tracking"
-      ]
-    },
-    {
-      "event_id": "401910082",
-      "summary_fields": [
-        "againstTheSpread",
-        "article",
-        "boxscore",
-        "broadcasts",
-        "format",
-        "gameInfo",
-        "header",
-        "injuries",
-        "leaders",
-        "meta",
-        "news",
-        "odds",
-        "pickcenter",
-        "plays",
-        "seasonseries",
-        "standings",
-        "videos",
-        "wallclockAvailable",
-        "winprobability"
-      ],
-      "videos_type": "list",
-      "videos_count": 9,
-      "first_video_fields": [
-        "ad",
-        "cerebroId",
-        "description",
-        "deviceRestrictions",
-        "duration",
-        "geoRestrictions",
-        "headline",
-        "id",
-        "lastModified",
-        "links",
-        "originalPublishDate",
-        "source",
-        "thumbnail",
-        "timeRestrictions",
-        "tracking"
-      ]
-    },
-    {
-      "event_id": "401910085",
+      "event_id": "401910083",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -150,7 +64,7 @@
       ]
     },
     {
-      "event_id": "401910088",
+      "event_id": "401910084",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -173,7 +87,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 13,
+      "videos_count": 15,
       "first_video_fields": [
         "ad",
         "cerebroId",
