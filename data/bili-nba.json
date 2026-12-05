@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:30:55+00:00",
+  "updated_at": "2026-12-05T22:44:20+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -471,9 +471,17 @@
       "duration": 115,
       "kind": "other",
       "source": "https://www.bilibili.com/video/BV11EYN63Edg/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42356573344,
+          "duration": 115,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T07:57:32+00:00"
+      "checked_at": "2026-12-05T22:44:20+00:00"
     },
     {
       "id": "BV1pEab6vEve",
@@ -545,6 +553,29 @@
       "checked_at": "2026-12-05T13:30:55+00:00"
     },
     {
+      "id": "BV1RWYQ6WErG",
+      "bvid": "BV1RWYQ6WErG",
+      "cid": 41814462444,
+      "owner_mid": 1744580599,
+      "title": "46岁生日快乐！重温姚明41分16篮板7助攻的生涯之夜！",
+      "date": "2026-09-12",
+      "pubdate": 1789200000,
+      "duration": 404,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1RWYQ6WErG/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41814462444,
+          "duration": 404,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
       "id": "BV1z2Ys6QEB8",
       "bvid": "BV1z2Ys6QEB8",
       "cid": 41710584342,
@@ -566,6 +597,121 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-04T05:23:22+00:00"
+    },
+    {
+      "id": "BV1U9bG6dE5W",
+      "bvid": "BV1U9bG6dE5W",
+      "cid": 41683978017,
+      "owner_mid": 1744580599,
+      "title": "篮球之神历史级统治！乔丹季后赛高光合集🔥",
+      "date": "2026-09-08",
+      "pubdate": 1788858000,
+      "duration": 352,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1U9bG6dE5W/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41683978017,
+          "duration": 352,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV1QbtT6yELn",
+      "bvid": "BV1QbtT6yELn",
+      "cid": 41479309254,
+      "owner_mid": 1744580599,
+      "title": "见证历史三双王诞生！重温威少创造历史的高光表现",
+      "date": "2026-09-01",
+      "pubdate": 1788260400,
+      "duration": 214,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1QbtT6yELn/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41479309254,
+          "duration": 214,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV1R5tA6qEC8",
+      "bvid": "BV1R5tA6qEC8",
+      "cid": 41364491473,
+      "owner_mid": 1744580599,
+      "title": "笑到捶桌！当库里滑倒发生在不同的年代😂",
+      "date": "2026-08-29",
+      "pubdate": 1788004800,
+      "duration": 44,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1R5tA6qEC8/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41364491473,
+          "duration": 44,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV1H6466HEQN",
+      "bvid": "BV1H6466HEQN",
+      "cid": 41381006272,
+      "owner_mid": 1744580599,
+      "title": "全联盟都知道他要投，就是没人能防得住KD这些神仙球！",
+      "date": "2026-08-29",
+      "pubdate": 1787997600,
+      "duration": 475,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1H6466HEQN/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41381006272,
+          "duration": 475,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV1oC4f6wEiv",
+      "bvid": "BV1oC4f6wEiv",
+      "cid": 41344305862,
+      "owner_mid": 1744580599,
+      "title": "小皇帝绝杀名场面👑！盘点詹姆斯生涯高燃关键球时刻！",
+      "date": "2026-08-28",
+      "pubdate": 1787907600,
+      "duration": 530,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1oC4f6wEiv/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41344305862,
+          "duration": 530,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T22:44:20+00:00"
     },
     {
       "id": "BV1Bmbr6WE8E",
@@ -601,9 +747,17 @@
       "duration": 599,
       "kind": "highlight",
       "source": "https://www.bilibili.com/video/BV1xyGc6LEkJ/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40460553198,
+          "duration": 599,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T07:57:32+00:00"
+      "checked_at": "2026-12-05T22:44:20+00:00"
     },
     {
       "id": "BV1AkN76KEAT",
@@ -718,6 +872,75 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
+      "id": "BV1AzEF6HEG7",
+      "bvid": "BV1AzEF6HEG7",
+      "cid": 38845874233,
+      "owner_mid": 1744580599,
+      "title": "总决赛G1五佳球：文班亚马一飞冲天，布伦森失衡关键抛投杀死比赛！",
+      "date": "2026-06-04",
+      "pubdate": 1780563600,
+      "duration": 86,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1AzEF6HEG7/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 38845874233,
+          "duration": 86,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV122Vn6BE2k",
+      "bvid": "BV122Vn6BE2k",
+      "cid": 38739773386,
+      "owner_mid": 1744580599,
+      "title": "今日五佳球：科内特关键钉板血帽哈腾，文班泰山压顶隔扣切特！",
+      "date": "2026-05-31",
+      "pubdate": 1780210800,
+      "duration": 95,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV122Vn6BE2k/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 38739773386,
+          "duration": 95,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV1a3Vb6vEFa",
+      "bvid": "BV1a3Vb6vEFa",
+      "cid": 38690752257,
+      "owner_mid": 1744580599,
+      "title": "5月29日五佳球：双方互送大帽+卡布突破滑翔暴扣",
+      "date": "2026-05-29",
+      "pubdate": 1780038000,
+      "duration": 77,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1a3Vb6vEFa/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 38690752257,
+          "duration": 77,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-05T22:44:20+00:00"
     }
   ]
 }
