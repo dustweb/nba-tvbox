@@ -1,30 +1,29 @@
 {
-  "checked_at": "2026-12-05T21:55:48+00:00",
+  "checked_at": "2026-12-06T03:17:05+00:00",
   "status": "no_verified_media",
   "verified_mp4": 0,
   "categories": {},
   "counts": {
-    "completed_events": 16,
+    "completed_events": 6,
     "scoreboard_days_ok": 4,
-    "summaries_attempted": 2,
+    "summaries_attempted": 1,
     "eligible_candidates": 0
   },
   "scoreboard_days": {
+    "20261206": "ok",
     "20261205": "ok",
     "20261204": "ok",
-    "20261203": "ok",
-    "20261202": "ok"
+    "20261203": "ok"
   },
   "filter_reasons": {
-    "videos_seen": 18,
-    "explicit_access_restriction": 18
+    "videos_seen": 6,
+    "explicit_access_restriction": 6
   },
   "summary_schema": [
     {
-      "event_id": "401910083",
+      "event_id": "401909452",
       "summary_fields": [
         "againstTheSpread",
-        "article",
         "boxscore",
         "broadcasts",
         "format",
@@ -44,50 +43,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 3,
-      "first_video_fields": [
-        "ad",
-        "cerebroId",
-        "description",
-        "deviceRestrictions",
-        "duration",
-        "geoRestrictions",
-        "headline",
-        "id",
-        "lastModified",
-        "links",
-        "originalPublishDate",
-        "source",
-        "thumbnail",
-        "timeRestrictions",
-        "tracking"
-      ]
-    },
-    {
-      "event_id": "401910084",
-      "summary_fields": [
-        "againstTheSpread",
-        "article",
-        "boxscore",
-        "broadcasts",
-        "format",
-        "gameInfo",
-        "header",
-        "injuries",
-        "leaders",
-        "meta",
-        "news",
-        "odds",
-        "pickcenter",
-        "plays",
-        "seasonseries",
-        "standings",
-        "videos",
-        "wallclockAvailable",
-        "winprobability"
-      ],
-      "videos_type": "list",
-      "videos_count": 15,
+      "videos_count": 6,
       "first_video_fields": [
         "ad",
         "cerebroId",
