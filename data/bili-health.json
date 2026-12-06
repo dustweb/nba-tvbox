@@ -1,118 +1,96 @@
 {
-  "checked_at": "2026-12-05T22:44:20+00:00",
+  "checked_at": "2026-12-06T13:44:11+00:00",
   "status": "ok",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV11EYN63Edg",
+      "bvid": "BV1TMxY6TEgs",
       "status": "decode_ok",
-      "date": "2026-10-01",
-      "kind": "other",
-      "duration": 115,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1xyGc6LEkJ",
-      "status": "decode_ok",
-      "date": "2026-07-31",
-      "kind": "highlight",
-      "duration": 599,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1AzEF6HEG7",
-      "status": "decode_ok",
-      "date": "2026-06-04",
+      "date": "2026-10-30",
       "kind": "top",
-      "duration": 86,
+      "duration": 172,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV122Vn6BE2k",
+      "bvid": "BV1MVHG6BEd4",
       "status": "decode_ok",
-      "date": "2026-05-31",
+      "date": "2026-10-25",
       "kind": "top",
-      "duration": 95,
+      "duration": 148,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1a3Vb6vEFa",
+      "bvid": "BV1WmCMzsE5X",
       "status": "decode_ok",
-      "date": "2026-05-29",
+      "date": "2026-12-06",
       "kind": "top",
-      "duration": 77,
+      "duration": 101,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1E2eQ6aEMj",
-      "status": "not_public_or_not_official"
-    },
-    {
-      "bvid": "BV1RWYQ6WErG",
+      "bvid": "BV1F3kpzpEv4",
       "status": "decode_ok",
-      "date": "2026-09-12",
-      "kind": "other",
-      "duration": 404,
+      "date": "2026-12-04",
+      "kind": "top",
+      "duration": 146,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1U9bG6dE5W",
+      "bvid": "BV1MGkkzWEMc",
       "status": "decode_ok",
-      "date": "2026-09-08",
-      "kind": "highlight",
-      "duration": 352,
+      "date": "2026-12-03",
+      "kind": "top",
+      "duration": 162,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1QbtT6yELn",
+      "bvid": "BV1T61azNEav",
       "status": "decode_ok",
-      "date": "2026-09-01",
-      "kind": "highlight",
-      "duration": 214,
+      "date": "2026-12-01",
+      "kind": "top",
+      "duration": 147,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1R5tA6qEC8",
+      "bvid": "BV1si1jzQEef",
       "status": "decode_ok",
-      "date": "2026-08-29",
-      "kind": "other",
-      "duration": 44,
+      "date": "2026-11-29",
+      "kind": "top",
+      "duration": 140,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1H6466HEQN",
+      "bvid": "BV19A1MzGEoK",
       "status": "decode_ok",
-      "date": "2026-08-29",
-      "kind": "other",
-      "duration": 475,
+      "date": "2026-11-28",
+      "kind": "top",
+      "duration": 168,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1oC4f6wEiv",
+      "bvid": "BV1Moymz1ESK",
       "status": "decode_ok",
-      "date": "2026-08-28",
-      "kind": "highlight",
-      "duration": 530,
+      "date": "2026-11-26",
+      "kind": "top",
+      "duration": 148,
       "parts": 1,
       "frames": 12
     }
   ],
-  "verified": 44,
-  "recent": 5,
+  "verified": 51,
+  "recent": 12,
   "replay_audit": {
-    "status": "no_verified_long_media",
-    "verified_long_media": 0,
-    "media_sample_budget_used": 0
+    "status": "ok",
+    "verified_long_media": 1,
+    "media_sample_budget_used": 3
   },
   "collection_pages": 2,
   "collections_found": [
@@ -120,7 +98,7 @@
       "type": "seasons_list",
       "id": 8218969,
       "name": "合集·十佳球",
-      "total": 53
+      "total": 54
     },
     {
       "type": "seasons_list",
@@ -162,7 +140,7 @@
       "type": "seasons_list",
       "id": 8687010,
       "name": "合集·“心脏受不了”系列",
-      "total": 99
+      "total": 100
     },
     {
       "type": "seasons_list",
@@ -263,55 +241,41 @@
       "count": 20
     },
     {
-      "name": "合集·防守特辑",
-      "page": 1,
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "name": "合集·姚明专属频道",
-      "page": 1,
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "name": "合集·NBA漫游记",
+      "name": "合集·2026名人堂",
       "page": 1,
       "status": "ok",
       "count": 2
+    },
+    {
+      "name": "合集·球星封神录",
+      "page": 1,
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "name": "合集·十佳球",
+      "page": 3,
+      "status": "ok",
+      "count": 14
     }
   ],
-  "candidate_count": 134,
+  "candidate_count": 148,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
     "fragment": 4,
-    "top": 23,
+    "top": 37,
     "highlight": 63,
     "other": 44
   },
-  "classic_metadata": {
-    "status": "not_checked"
-  },
-  "team_metadata": {
-    "bvid": "BV1iAgY61E9y",
-    "owner": "金州勇士",
-    "owner_mid": 1006662958,
-    "title": "Wiggins In Flight！维金斯勇士生涯炸裂扣篮集锦🤯",
-    "duration": 570,
-    "no_reprint": false,
-    "restricted": false,
-    "checked_at": "2026-12-05T13:30:55+00:00",
-    "status": "metadata_only_identity_review"
-  },
-  "added": 9,
+  "added": 7,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 3,
-  "archive_cursor_count": 21,
-  "previously_verified": 35,
+  "archive_cursor_count": 23,
+  "previously_verified": 44,
   "verified_multipart": 0,
-  "verified_parts": 44,
-  "media_budget_used": 11,
+  "verified_parts": 51,
+  "media_budget_used": 12,
   "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }

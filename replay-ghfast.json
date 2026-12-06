@@ -1,0 +1,19 @@
+{
+  "sites": [
+    {
+      "key": "nba_bili_replay",
+      "name": "NBA｜B站经典长时录像",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/bili/official.py",
+      "ext": "{\"mode\": \"replay\", \"index_url\": \"https://ghfast.top/https://raw.githubusercontent.com/dustweb/nba-tvbox/main/data/bili-replays.json\", \"spoiler\": true}",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 60,
+      "style": {
+        "type": "rect",
+        "ratio": 1.78
+      }
+    }
+  ]
+}

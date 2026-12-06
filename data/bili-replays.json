@@ -1,4 +1,31 @@
 {
-  "updated_at": "2026-12-05T22:44:20+00:00",
-  "items": []
+  "updated_at": "2026-12-06T13:44:11+00:00",
+  "items": [
+    {
+      "id": "BV1GT7h6DEFB",
+      "bvid": "BV1GT7h6DEFB",
+      "cid": 39391726909,
+      "owner_mid": 1057134095,
+      "title": "绝境反击！2019年东决G3猛龙vs雄鹿全场回放",
+      "date": "2026-06-25",
+      "pubdate": 1782385200,
+      "duration": 5876,
+      "kind": "replay",
+      "source": "https://www.bilibili.com/video/BV1GT7h6DEFB/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39391726909,
+          "duration": 5876,
+          "frames": 36,
+          "seek_samples": 3
+        }
+      ],
+      "owner_name": "多伦多猛龙",
+      "frames": 36,
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T13:44:11+00:00",
+      "identity_verified": true
+    }
+  ]
 }

@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-05T22:44:20+00:00",
+  "updated_at": "2026-12-06T13:44:11+00:00",
   "owner_mid": 1744580599,
   "items": [
+    {
+      "id": "BV1WmCMzsE5X",
+      "bvid": "BV1WmCMzsE5X",
+      "cid": 44221598525,
+      "owner_mid": 1744580599,
+      "title": "12月6日NBA杯五佳球：埃迪霸气隔扣克林根、泡椒滑步2+1！",
+      "date": "2026-12-06",
+      "pubdate": 1796548566,
+      "duration": 101,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1WmCMzsE5X/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44221598525,
+          "duration": 101,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T13:44:11+00:00"
+    },
     {
       "id": "BV12zkpzAEzR",
       "bvid": "BV12zkpzAEzR",
@@ -24,6 +47,144 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
+      "id": "BV1F3kpzpEv4",
+      "bvid": "BV1F3kpzpEv4",
+      "cid": 44159862370,
+      "owner_mid": 1744580599,
+      "title": "12月4日十佳球：克莱创三分纪录 迪班萨空接展示天赋！",
+      "date": "2026-12-04",
+      "pubdate": 1796371545,
+      "duration": 146,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1F3kpzpEv4/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44159862370,
+          "duration": 146,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T13:44:11+00:00"
+    },
+    {
+      "id": "BV1MGkkzWEMc",
+      "bvid": "BV1MGkkzWEMc",
+      "cid": 44130438195,
+      "owner_mid": 1744580599,
+      "title": "12月3日十佳球：马拉一飞冲天无视防守、海兰漂移中投绝杀老东家！",
+      "date": "2026-12-03",
+      "pubdate": 1796283691,
+      "duration": 162,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1MGkkzWEMc/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44130438195,
+          "duration": 162,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T13:44:11+00:00"
+    },
+    {
+      "id": "BV1T61azNEav",
+      "bvid": "BV1T61azNEav",
+      "cid": 44071913624,
+      "owner_mid": 1744580599,
+      "title": "12月1日十佳球：东契奇脑后妙传 里德隔扣萨尔",
+      "date": "2026-12-01",
+      "pubdate": 1796115600,
+      "duration": 147,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1T61azNEav/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44071913624,
+          "duration": 147,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T13:44:11+00:00"
+    },
+    {
+      "id": "BV1si1jzQEef",
+      "bvid": "BV1si1jzQEef",
+      "cid": 44018303058,
+      "owner_mid": 1744580599,
+      "title": "11月29日十佳球：科比-怀特小防大逆天封盖 申京顺下暴扣无视防守！",
+      "date": "2026-11-29",
+      "pubdate": 1795935201,
+      "duration": 140,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1si1jzQEef/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44018303058,
+          "duration": 140,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T13:44:11+00:00"
+    },
+    {
+      "id": "BV19A1MzGEoK",
+      "bvid": "BV19A1MzGEoK",
+      "cid": 43992878295,
+      "owner_mid": 1744580599,
+      "title": "11月28日十佳球：伦德伯格戏耍霍勒迪！乌布雷正面血帽大帝",
+      "date": "2026-11-28",
+      "pubdate": 1795857086,
+      "duration": 168,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV19A1MzGEoK/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43992878295,
+          "duration": 168,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T13:44:11+00:00"
+    },
+    {
+      "id": "BV1Moymz1ESK",
+      "bvid": "BV1Moymz1ESK",
+      "cid": 43938811100,
+      "owner_mid": 1744580599,
+      "title": "11月26日十佳球：迪亚巴特双手飞冲天重扣，西索科炸裂隔扣文班亚马！",
+      "date": "2026-11-26",
+      "pubdate": 1795690800,
+      "duration": 148,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1Moymz1ESK/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43938811100,
+          "duration": 148,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T13:44:11+00:00"
     },
     {
       "id": "BV1JCy6z3Enh",
@@ -150,9 +311,17 @@
       "duration": 172,
       "kind": "top",
       "source": "https://www.bilibili.com/video/BV1TMxY6TEgs/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43173414980,
+          "duration": 172,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T10:33:41+00:00"
+      "checked_at": "2026-12-06T13:44:11+00:00"
     },
     {
       "id": "BV1CQso6cE7x",
@@ -188,9 +357,17 @@
       "duration": 148,
       "kind": "top",
       "source": "https://www.bilibili.com/video/BV1MVHG6BEd4/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43039723244,
+          "duration": 148,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T10:33:41+00:00"
+      "checked_at": "2026-12-06T13:44:11+00:00"
     },
     {
       "id": "BV16RHP6qEd4",
