@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T13:44:11+00:00",
+  "checked_at": "2026-12-06T22:50:18+00:00",
   "status": "ok",
   "checks": {
     "BV1GT7h6DEFB": {
@@ -26,23 +26,9 @@
       "title": "篮球最残忍的剧本｜19年东部半决赛抢七倒在四弹筐绝杀下"
     }
   },
-  "this_run": [
-    {
-      "bvid": "BV1GT7h6DEFB",
-      "expected_owner": "多伦多猛龙",
-      "checked_at": "2026-12-06T13:44:11+00:00",
-      "status": "long_media_sample_ok",
-      "owner": "多伦多猛龙",
-      "owner_mid": 1057134095,
-      "duration": 5876,
-      "title": "绝境反击！2019年东决G3猛龙vs雄鹿全场回放",
-      "identity_verified": true,
-      "frames": 36,
-      "seek_samples": 3
-    }
-  ],
+  "this_run": [],
   "verified_long_media": 1,
   "complete_game_content_verified": 0,
-  "media_sample_budget_used": 3,
+  "media_sample_budget_used": 0,
   "note": "Title/metadata plus beginning, midpoint and near-end frame samples; not proof all basketball possessions are present. No restricted or no-reprint samples admitted."
 }

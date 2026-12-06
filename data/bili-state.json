@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:44:11+00:00",
+  "updated_at": "2026-12-06T22:50:18+00:00",
   "checks": {
     "BV1xyGc6LEkJ": {
       "status": "decode_ok",
@@ -27,7 +27,7 @@
     },
     "BV1AkN76KEAT": {
       "status": "decode_ok",
-      "checked_at": "2026-11-28T10:33:41+00:00"
+      "checked_at": "2026-12-06T22:50:18+00:00"
     },
     "BV16WEY66Eug": {
       "status": "decode_ok",
@@ -63,7 +63,7 @@
     },
     "BV16RHP6qEd4": {
       "status": "decode_ok",
-      "checked_at": "2026-11-28T10:33:41+00:00"
+      "checked_at": "2026-12-06T22:50:18+00:00"
     },
     "BV17Bnb6aENR": {
       "status": "decode_ok",
@@ -126,8 +126,8 @@
       "checked_at": "2026-12-04T05:23:22+00:00"
     },
     "BV1hvg365E8Y": {
-      "status": "http_403",
-      "checked_at": "2026-12-04T05:23:22+00:00"
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T22:50:18+00:00"
     },
     "BV1XaJA62ED9": {
       "status": "decode_ok",
@@ -224,6 +224,42 @@
     "BV1Moymz1ESK": {
       "status": "decode_ok",
       "checked_at": "2026-12-06T13:44:11+00:00"
+    },
+    "BV1papR6JEEW": {
+      "status": "not_public_or_not_official",
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    "BV1FzhM6qEss": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    "BV1s18Y61EsH": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    "BV18i8Y6QEPg": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    "BV1of8k6oErp": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    "BV1P48C6zE3x": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    "BV1vB8T6sE2E": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    "BV1TjbZ6UEqb": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    "BV17b8j6pE9x": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-06T22:50:18+00:00"
     }
   },
   "archive_progress": {
@@ -233,15 +269,15 @@
     },
     "seasons_list:9115100": {
       "next_page": 1,
-      "last_read": "2026-11-28T10:58:48+00:00"
+      "last_read": "2026-12-06T22:50:22+00:00"
     },
     "seasons_list:8908023": {
       "next_page": 1,
-      "last_read": "2026-11-28T10:58:49+00:00"
+      "last_read": "2026-12-06T22:50:23+00:00"
     },
     "seasons_list:8821373": {
       "next_page": 1,
-      "last_read": "2026-11-30T15:48:52+00:00"
+      "last_read": "2026-12-06T22:50:24+00:00"
     },
     "seasons_list:8779257": {
       "next_page": 1,

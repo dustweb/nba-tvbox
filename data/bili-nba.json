@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:44:11+00:00",
+  "updated_at": "2026-12-06T22:50:18+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -380,9 +380,17 @@
       "duration": 151,
       "kind": "top",
       "source": "https://www.bilibili.com/video/BV16RHP6qEd4/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43009510351,
+          "duration": 151,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T10:33:41+00:00"
+      "checked_at": "2026-12-06T22:50:18+00:00"
     },
     {
       "id": "BV17Bnb6aENR",
@@ -891,6 +899,190 @@
       "checked_at": "2026-12-05T22:44:20+00:00"
     },
     {
+      "id": "BV1FzhM6qEss",
+      "bvid": "BV1FzhM6qEss",
+      "cid": 41237417121,
+      "owner_mid": 1744580599,
+      "title": "61岁生日快乐！重温雷吉-米勒生涯最炸裂一投！",
+      "date": "2026-08-25",
+      "pubdate": 1787648400,
+      "duration": 66,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1FzhM6qEss/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41237417121,
+          "duration": 66,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV1s18Y61EsH",
+      "bvid": "BV1s18Y61EsH",
+      "cid": 41206940192,
+      "owner_mid": 1744580599,
+      "title": "丹子？华子！长大后，我变成了你！",
+      "date": "2026-08-24",
+      "pubdate": 1787562000,
+      "duration": 15,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1s18Y61EsH/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41206940192,
+          "duration": 15,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV18i8Y6QEPg",
+      "bvid": "BV18i8Y6QEPg",
+      "cid": 41206090195,
+      "owner_mid": 1744580599,
+      "title": "关键时刻，把球给他！盘点科比那些英雄绝杀时刻！",
+      "date": "2026-08-24",
+      "pubdate": 1787554800,
+      "duration": 213,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV18i8Y6QEPg/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41206090195,
+          "duration": 213,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV1of8k6oErp",
+      "bvid": "BV1of8k6oErp",
+      "cid": 41151826254,
+      "owner_mid": 1744580599,
+      "title": "心中的火永不熄灭！见证库里一路走来的荣耀与重生",
+      "date": "2026-08-22",
+      "pubdate": 1787400000,
+      "duration": 194,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1of8k6oErp/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41151826254,
+          "duration": 194,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV1P48C6zE3x",
+      "bvid": "BV1P48C6zE3x",
+      "cid": 41149595696,
+      "owner_mid": 1744580599,
+      "title": "超长盖帽盛宴纯享！还有不知道吃饭看什么的兄弟吗",
+      "date": "2026-08-22",
+      "pubdate": 1787392800,
+      "duration": 1841,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1P48C6zE3x/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41149595696,
+          "duration": 1841,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV1vB8T6sE2E",
+      "bvid": "BV1vB8T6sE2E",
+      "cid": 41122005895,
+      "owner_mid": 1744580599,
+      "title": "魔性循环停不下来｜NBA特笑：库里正太扭腰😄",
+      "date": "2026-08-21",
+      "pubdate": 1787302800,
+      "duration": 22,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1vB8T6sE2E/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41122005895,
+          "duration": 22,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV1TjbZ6UEqb",
+      "bvid": "BV1TjbZ6UEqb",
+      "cid": 41082883680,
+      "owner_mid": 1744580599,
+      "title": "历史最强后卫盖帽王！韦德生涯超燃盖帽混剪！",
+      "date": "2026-08-20",
+      "pubdate": 1787227200,
+      "duration": 63,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1TjbZ6UEqb/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41082883680,
+          "duration": 63,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV17b8j6pE9x",
+      "bvid": "BV17b8j6pE9x",
+      "cid": 41052537413,
+      "owner_mid": 1744580599,
+      "title": "最极致的肉搏对抗！科比09年西决G1和安东尼上演巅峰攻防对决",
+      "date": "2026-08-19",
+      "pubdate": 1787137200,
+      "duration": 960,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV17b8j6pE9x/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41052537413,
+          "duration": 960,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
       "id": "BV1Bmbr6WE8E",
       "bvid": "BV1Bmbr6WE8E",
       "cid": 41012431889,
@@ -912,6 +1104,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-04T05:23:22+00:00"
+    },
+    {
+      "id": "BV1hvg365E8Y",
+      "bvid": "BV1hvg365E8Y",
+      "cid": 40923105604,
+      "owner_mid": 1744580599,
+      "title": "姚明“一生之敌”！小霸王斯塔德迈尔生涯十佳球",
+      "date": "2026-08-15",
+      "pubdate": 1786791600,
+      "duration": 168,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1hvg365E8Y/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40923105604,
+          "duration": 168,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-06T22:50:18+00:00"
     },
     {
       "id": "BV1xyGc6LEkJ",
@@ -947,9 +1162,17 @@
       "duration": 1394,
       "kind": "fragment",
       "source": "https://www.bilibili.com/video/BV1AkN76KEAT/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39816269686,
+          "duration": 1394,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T10:33:41+00:00"
+      "checked_at": "2026-12-06T22:50:18+00:00"
     },
     {
       "id": "BV1XaJA62ED9",
