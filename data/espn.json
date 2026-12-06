@@ -1,7 +1,7 @@
 {
   "source": "ESPN public NBA game summaries",
   "status": "no_verified_media",
-  "updated_at": "2026-12-06T03:17:05+00:00",
+  "updated_at": "2026-12-06T13:34:05+00:00",
   "items": [],
   "events": {
     "401909326": {
@@ -348,37 +348,43 @@
     },
     "401910086": {
       "date": "2026-12-04",
-      "checked_at": "2026-12-05T13:24:34+00:00",
+      "checked_at": "2026-12-06T13:34:05+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401910087": {
       "date": "2026-12-04",
-      "checked_at": "2026-12-05T13:24:34+00:00",
+      "checked_at": "2026-12-06T13:34:05+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401910089": {
       "date": "2026-12-04",
-      "checked_at": "2026-12-05T13:24:34+00:00",
+      "checked_at": "2026-12-06T13:34:05+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401909450": {
       "date": "2026-12-05",
-      "checked_at": "2026-12-05T13:24:34+00:00",
+      "checked_at": "2026-12-06T13:34:05+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401909451": {
       "date": "2026-12-05",
-      "checked_at": "2026-12-05T13:24:34+00:00",
+      "checked_at": "2026-12-06T13:34:05+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401909452": {
       "date": "2026-12-06",
       "checked_at": "2026-12-06T03:17:05+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401909453": {
+      "date": "2026-12-06",
+      "checked_at": "2026-12-06T13:34:05+00:00",
       "schema_revision": 2,
       "denied": false
     }
