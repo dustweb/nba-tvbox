@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-06T22:50:18+00:00",
+  "updated_at": "2026-12-07T15:47:29+00:00",
   "owner_mid": 1744580599,
   "items": [
+    {
+      "id": "BV197kXzfECn",
+      "bvid": "BV197kXzfECn",
+      "cid": 44251745306,
+      "owner_mid": 1744580599,
+      "title": "我是湖人！卡鲁索2020夺冠季高光集锦",
+      "date": "2026-12-07",
+      "pubdate": 1796641200,
+      "duration": 714,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV197kXzfECn/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44251745306,
+          "duration": 714,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
+    },
     {
       "id": "BV1WmCMzsE5X",
       "bvid": "BV1WmCMzsE5X",
@@ -95,6 +118,29 @@
       "checked_at": "2026-12-06T13:44:11+00:00"
     },
     {
+      "id": "BV17i1kzmEoD",
+      "bvid": "BV17i1kzmEoD",
+      "cid": 44104355620,
+      "owner_mid": 1744580599,
+      "title": "统治时刻！詹姆斯40岁后扣篮合集",
+      "date": "2026-12-02",
+      "pubdate": 1796205600,
+      "duration": 417,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV17i1kzmEoD/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44104355620,
+          "duration": 417,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
+    },
+    {
       "id": "BV1T61azNEav",
       "bvid": "BV1T61azNEav",
       "cid": 44071913624,
@@ -116,6 +162,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-06T13:44:11+00:00"
+    },
+    {
+      "id": "BV1Sb1DzsEjR",
+      "bvid": "BV1Sb1DzsEjR",
+      "cid": 44045962156,
+      "owner_mid": 1744580599,
+      "title": "把球给我我要回家！文班生涯封盖集锦",
+      "date": "2026-11-30",
+      "pubdate": 1796036400,
+      "duration": 419,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1Sb1DzsEjR/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44045962156,
+          "duration": 419,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
     },
     {
       "id": "BV1si1jzQEef",
@@ -1083,6 +1152,29 @@
       "checked_at": "2026-12-06T22:50:18+00:00"
     },
     {
+      "id": "BV1Fkbr6oEed",
+      "bvid": "BV1Fkbr6oEed",
+      "cid": 41012955897,
+      "owner_mid": 1744580599,
+      "title": "10年代NBA最佳60大封盖！猜猜21世纪最佳封盖球是哪一记？",
+      "date": "2026-08-18",
+      "pubdate": 1787050800,
+      "duration": 843,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1Fkbr6oEed/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41012955897,
+          "duration": 843,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
+    },
+    {
       "id": "BV1Bmbr6WE8E",
       "bvid": "BV1Bmbr6WE8E",
       "cid": 41012431889,
@@ -1106,6 +1198,98 @@
       "checked_at": "2026-12-04T05:23:22+00:00"
     },
     {
+      "id": "BV1yLbh6eEg7",
+      "bvid": "BV1yLbh6eEg7",
+      "cid": 40981106403,
+      "owner_mid": 1744580599,
+      "title": "生涯巅峰一战！2021年东部半决赛G5，杜兰特超级三双率队逆转拿下天王山！",
+      "date": "2026-08-17",
+      "pubdate": 1786957200,
+      "duration": 288,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1yLbh6eEg7/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40981106403,
+          "duration": 288,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
+    },
+    {
+      "id": "BV1kEbh6aEkv",
+      "bvid": "BV1kEbh6aEkv",
+      "cid": 40981434197,
+      "owner_mid": 1744580599,
+      "title": "去你的篮球梦！奥尼尔单场送出残暴15次盖帽！",
+      "date": "2026-08-17",
+      "pubdate": 1786950000,
+      "duration": 258,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1kEbh6aEkv/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40981434197,
+          "duration": 258,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
+    },
+    {
+      "id": "BV1QBbQ6uEAr",
+      "bvid": "BV1QBbQ6uEAr",
+      "cid": 40956463252,
+      "owner_mid": 1744580599,
+      "title": "荣耀时刻！姚明名人堂演讲十周年回顾！",
+      "date": "2026-08-16",
+      "pubdate": 1786870800,
+      "duration": 888,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1QBbQ6uEAr/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40956463252,
+          "duration": 888,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
+    },
+    {
+      "id": "BV1s3bQ6ZE58",
+      "bvid": "BV1s3bQ6ZE58",
+      "cid": 40957511800,
+      "owner_mid": 1744580599,
+      "title": "篮球之神的专属BGM！乔丹×天狼星经典镜头混剪！",
+      "date": "2026-08-16",
+      "pubdate": 1786863600,
+      "duration": 191,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1s3bQ6ZE58/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40957511800,
+          "duration": 191,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
+    },
+    {
       "id": "BV1hvg365E8Y",
       "bvid": "BV1hvg365E8Y",
       "cid": 40923105604,
@@ -1127,6 +1311,52 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV1aYg361Enx",
+      "bvid": "BV1aYg361Enx",
+      "cid": 40923170020,
+      "owner_mid": 1744580599,
+      "title": "“黑白魔兽”争霸！小斯&格里芬的扣篮对决",
+      "date": "2026-08-15",
+      "pubdate": 1786784400,
+      "duration": 378,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1aYg361Enx/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40923170020,
+          "duration": 378,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
+    },
+    {
+      "id": "BV1a7gA69E59",
+      "bvid": "BV1a7gA69E59",
+      "cid": 40895512772,
+      "owner_mid": 1744580599,
+      "title": "以为库里只会三分？这控球技巧同样也是降维打击！",
+      "date": "2026-08-14",
+      "pubdate": 1786705200,
+      "duration": 211,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1a7gA69E59/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40895512772,
+          "duration": 211,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-07T15:47:29+00:00"
     },
     {
       "id": "BV1xyGc6LEkJ",
@@ -1231,9 +1461,17 @@
       "duration": 143,
       "kind": "fragment",
       "source": "https://www.bilibili.com/video/BV16WEY66Eug/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39028852151,
+          "duration": 143,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T10:33:41+00:00"
+      "checked_at": "2026-12-07T15:47:29+00:00"
     },
     {
       "id": "BV14SEY6XEkQ",
@@ -1246,9 +1484,17 @@
       "duration": 61,
       "kind": "fragment",
       "source": "https://www.bilibili.com/video/BV14SEY6XEkQ/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39027672521,
+          "duration": 61,
+          "frames": 12
+        }
+      ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-28T10:33:41+00:00"
+      "checked_at": "2026-12-07T15:47:29+00:00"
     },
     {
       "id": "BV1eNEj6UEKu",
