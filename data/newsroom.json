@@ -1,6 +1,6 @@
 {
   "source": "NBA public newsroom MP4",
-  "updated_at": "2026-12-06T13:59:26+00:00",
+  "updated_at": "2026-12-07T16:25:06+00:00",
   "items": [
     {
       "id": "stew_queta",
@@ -10,7 +10,7 @@
       "source": "https://www.nba.com/news/the-athletic-secret-to-isaiah-stewarts-shot-blocking-prowess",
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-06T13:59:26+00:00",
+      "checked_at": "2026-12-07T16:25:06+00:00",
       "kind": "history"
     },
     {
@@ -21,7 +21,7 @@
       "source": "https://www.nba.com/news/the-athletic-secret-to-isaiah-stewarts-shot-blocking-prowess",
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-06T13:59:26+00:00",
+      "checked_at": "2026-12-07T16:25:06+00:00",
       "kind": "history"
     },
     {
@@ -32,7 +32,7 @@
       "source": "https://www.nba.com/news/the-athletic-lakers-reveal-their-blueprint",
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-06T13:59:26+00:00",
+      "checked_at": "2026-12-07T16:25:06+00:00",
       "kind": "history"
     },
     {
@@ -43,7 +43,7 @@
       "source": "https://www.nba.com/news/the-athletic-klay-thompson-love-for-the-game-keeps-him-going",
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-06T13:59:26+00:00",
+      "checked_at": "2026-12-07T16:25:06+00:00",
       "kind": "history"
     },
     {
@@ -54,7 +54,7 @@
       "source": "https://www.nba.com/news/the-athletic-lakers-reveal-their-blueprint",
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-06T13:59:26+00:00",
+      "checked_at": "2026-12-07T16:25:06+00:00",
       "kind": "history"
     }
   ]
