@@ -1,7 +1,34 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-08T13:04:56+08:00",
+  "updated_at": "2026-12-09T00:00:00+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/08/VIDEOZPyuRGjsNLjuEp2R2mM261208.shtml",
+      "title": "[NBA]斯劳森霸气隔扣领衔12月8日五佳球",
+      "date": "2026-12-08",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/08/65848a5aef7e4714a1b1674f49c0c40e-65825735-1.jpg",
+      "kind": "top",
+      "duration": 81,
+      "checked_at": "2026-12-09T00:00:00+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/08/VIDEwFH1GLqoi6T3EIl2IPzu261208.shtml",
+      "title": "[NBA]巴恩斯狂砍54分 猛龙战胜黄蜂",
+      "date": "2026-12-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/08/VIDE4AREBTLxGvwHj1PvDy1P261208.shtml",
+      "title": "[NBA]库里复出砍47分 勇士一分险胜鹈鹕",
+      "date": "2026-12-08",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2026/12/07/VIDELKdpQqpfLiewg0FgPaDN261207.shtml",
       "title": "[NBA]库明加滑翔劈扣领衔12月7日五佳球",
@@ -200,9 +227,9 @@
       "kind": "long",
       "duration": 5739,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-07T23:28:41+08:00",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
+      "failures": 3,
       "last_error": "http_403"
     },
     {
@@ -628,11 +655,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/b5c44a24dafe4bf78733c3d5cc8c5840-65410301-1.jpg",
       "kind": "highlight",
       "duration": 179,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-05T10:28:17+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
-      "last_error": "http_403"
+      "failures": 2
     },
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDEYAXH5ZkrgG23MRfwqiQe261128.shtml",
@@ -641,11 +667,10 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/11/28/77d689d04f9d405e86a30329ba3af2df-65410115-1.jpg",
       "kind": "highlight",
       "duration": 91,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-05T10:28:17+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
-      "last_error": "http_403"
+      "failures": 2
     },
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDExWcbkxKOkKRM7KENA3zu261128.shtml",
@@ -804,9 +829,9 @@
       "kind": "long",
       "duration": 5554,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-07T23:28:41+08:00",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
-      "failures": 9,
+      "failures": 10,
       "last_error": "http_403"
     },
     {
@@ -816,11 +841,10 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/25/f96bea078b2e47e7acb85b846bd20927-65299481-1.jpg",
       "kind": "top",
       "duration": 79,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-05T10:28:17+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
-      "last_error": "http_403"
+      "failures": 2
     },
     {
       "url": "https://tv.cctv.com/2026/11/25/VIDEpziKtvJ3LzYjO537WVee261125.shtml",
@@ -854,7 +878,7 @@
       "kind": "highlight",
       "duration": 28,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T10:28:17+08:00",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -866,7 +890,7 @@
       "kind": "highlight",
       "duration": 36,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T10:28:17+08:00",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -878,7 +902,7 @@
       "kind": "highlight",
       "duration": 55,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T10:28:17+08:00",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -1101,7 +1125,7 @@
       "kind": "highlight",
       "duration": 88,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T10:28:17+08:00",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -1228,9 +1252,9 @@
       "kind": "long",
       "duration": 5749,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-07T23:28:41+08:00",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
-      "failures": 9,
+      "failures": 10,
       "last_error": "http_403"
     },
     {
@@ -1569,7 +1593,7 @@
       "kind": "top",
       "duration": 68,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T10:28:17+08:00",
+      "checked_at": "2026-12-09T00:00:00+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2517,287 +2541,6 @@
       "url": "https://tv.cctv.com/2026/11/09/VIDEE8XoSGJREJIGhlfy7pP8261109.shtml",
       "title": "[NBA]里夫斯单核带队 湖人战胜活塞",
       "date": "2026-11-09",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/08/VIDEO9qAAhNh48AJI62BEiKm261108.shtml",
-      "title": "[NBA]布伦森、唐斯双星闪耀 尼克斯客场击败骑士",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/08/VIDEt856LFDp5uB8r0o5OohM261108.shtml",
-      "title": "[NBA]杨瀚森迎来NBA生涯首个“两双”",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDENk0oZLB5L0TQDcUSAf3U261108.shtml",
-      "title": "[NBA]杨瀚森独砍12分10板 斩获NBA生涯首个两双",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEyuaxXVQBIAYHfzvzvcD6261108.shtml",
-      "title": "[NBA]常规赛11月8日：尼克斯VS骑士",
-      "date": "2026-11-08",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/08/aa54ba687e9942debc7ca7442ca9f8c6-64690681-1.jpg",
-      "kind": "long",
-      "duration": 5629,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-08T13:04:56+08:00",
-      "duration_source": "official_metadata",
-      "failures": 9,
-      "last_error": "http_403"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEgJhHFn3VKAztvHV8Cy5q261108.shtml",
-      "title": "[NBA]常规赛11月8日：尼克斯VS骑士 集锦",
-      "date": "2026-11-08",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/08/55924f8768c64c04a4772eca738b526b-64690547-1.jpg",
-      "kind": "highlight",
-      "duration": 244,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-08T13:04:56+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEQ3wzVO1rB4MSpbDMcysA261108.shtml",
-      "title": "[NBA]常规赛11月8日：尼克斯VS骑士 米切尔集锦",
-      "date": "2026-11-08",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/08/b4f2afbca6f9474e9b9c19fa1d3a5c70-64690561-1.jpg",
-      "kind": "highlight",
-      "duration": 72,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-08T13:04:56+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEbkdhVGs8t89qTPMDaRZj261108.shtml",
-      "title": "[NBA]常规赛11月8日：尼克斯VS骑士 布伦森集锦",
-      "date": "2026-11-08",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/08/ce218f012c144d048f8840309cd1817e-64690229-1.jpg",
-      "kind": "highlight",
-      "duration": 93,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-08T13:04:56+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEquNnQ4VgQnQ45Xi7d0ys261108.shtml",
-      "title": "[NBA]哈登顶着防守 突破抛投拿下两分",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEdLR0f4AMm2RmrHVLyKqD261108.shtml",
-      "title": "[NBA]常规赛11月8日：尼克斯VS骑士 唐斯集锦",
-      "date": "2026-11-08",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/08/273a8acadf974bfb9a088f63d7c13f56-64690207-1.jpg",
-      "kind": "highlight",
-      "duration": 97,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T21:24:42+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEXEKWSfQqvyIr4FTWCi3e261108.shtml",
-      "title": "[NBA]NBA杯11月7日：开拓者VS湖人 比赛回顾",
-      "date": "2026-11-08",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/08/0c8b109f00f8469aba3bdfc47d625d47-64689413-1.jpg",
-      "kind": "highlight",
-      "duration": 139,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T21:24:42+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEcQXQEmpBDiZUqWDeCwvG261108.shtml",
-      "title": "[NBA]米切尔突破妙传 莫布里空接暴扣得手",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEKi4D9h68UYN2dFpu4E98261108.shtml",
-      "title": "[NBA]米切尔率队追分 追身三分命中打停尼克斯",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEBzp8fZXemdU7Gdz2tnR1261108.shtml",
-      "title": "[NBA]NBA杯11月7日：马刺VS国王 比赛回顾",
-      "date": "2026-11-08",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/11/08/742ec90167fe4ddab204fa9da97d20e2-64688913-1.jpg",
-      "kind": "highlight",
-      "duration": 89,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T21:50:44+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDE3hM58wlEBmbmuyrPHLFt261108.shtml",
-      "title": "[NBA]顶着防守 布伦森后撤步两分命中",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDE1IbQV9nE3ozYZA4dmoZV261108.shtml",
-      "title": "[NBA]NBA杯11月7日：爵士VS独行侠 比赛回顾",
-      "date": "2026-11-08",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/08/644790b24baa40c885a7f181cd8cd503-64688541-1.jpg",
-      "kind": "highlight",
-      "duration": 121,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-08T13:04:56+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEWXKRQHbIV377E6a3h3SJ261108.shtml",
-      "title": "[NBA]莫布里欧洲步突入篮下 单臂暴扣得手",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDESAApnyU9s6dDalIcbKZT261108.shtml",
-      "title": "[NBA]一人带起进攻 布伦森无解三分打成3+1",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEtKGYT0COaovoQNXAvTgs261108.shtml",
-      "title": "[NBA]NBA杯11月7日：猛龙VS雄鹿 比赛回顾",
-      "date": "2026-11-08",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/08/e4d849fe0fa143208680d39442ed337e-64686931-1.jpg",
-      "kind": "highlight",
-      "duration": 99,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-08T13:04:56+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDE245ZwBz3btdGzKjaKGl4261108.shtml",
-      "title": "[NBA]状态回暖！布伦森追身三分再次入网",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEfxRlvcsXOCO6QOBLc7Yt261108.shtml",
-      "title": "[NBA]NBA杯11月7日：森林狼VS鹈鹕 比赛回顾",
-      "date": "2026-11-08",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/08/fca78e391df54cb7a0cabd6a38e1aca8-64686559-1.jpg",
-      "kind": "highlight",
-      "duration": 121,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T03:08:22+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDE4JKuJnY2s8PrZPtcSZge261108.shtml",
-      "title": "[NBA]布里奇斯助攻 布伦森三分空心入网",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEqqLgMfAsmoU8HWrTB83r261108.shtml",
-      "title": "[NBA]科勒克反击妙传 布里奇斯快攻暴扣得手",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDECgjpr2MTAut1oxg6sX39261108.shtml",
-      "title": "[NBA]势不可挡！唐斯突入内线单手劈扣打成2+1",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDERhb8YgG1ob0zbeBi0YF6261108.shtml",
-      "title": "[NBA]面对克内克特 米切尔干拔打成3+1",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDE2cxsJRY651MiT3AFnWzR261108.shtml",
-      "title": "[NBA]唐斯展现强硬一面 自投自抢拿下两分",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEv2jYQnwdlMjoROoyGvWA261108.shtml",
-      "title": "[NBA]NBA杯11月7日：雷霆VS灰熊 比赛回顾",
-      "date": "2026-11-08",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/08/1558f627890a4ac9a4b33f695227878d-64685697-1.jpg",
-      "kind": "highlight",
-      "duration": 108,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T03:08:22+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEBnNcn1tlwqkGB0Y65pXR261108.shtml",
-      "title": "[NBA]NBA杯11月7日：76人VS骑士 比赛回顾",
-      "date": "2026-11-08",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/08/e612e0ad7a2a44f4998ab827ec2e9e93-64685663-1.jpg",
-      "kind": "highlight",
-      "duration": 133,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-05T03:08:22+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDE0HlPW4qwqnDtI1kg41l5261108.shtml",
-      "title": "[NBA]哈登妙传 沃特森底角三分应声入网",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEPSfgtc2W7C6j7QdjuLOM261108.shtml",
-      "title": "[NBA]面对米切尔 布伦森后撤步两分命中",
-      "date": "2026-11-08",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/08/VIDEqDrEE7xOxuzzlvqI0ngW261108.shtml",
-      "title": "[NBA]面对哈登 阿努诺比干拔三分应声入网",
-      "date": "2026-11-08",
       "image": "",
       "kind": "other",
       "duration": 0
