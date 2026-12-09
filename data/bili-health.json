@@ -1,114 +1,119 @@
 {
-  "checked_at": "2026-12-08T15:43:52+00:00",
+  "checked_at": "2026-12-09T01:57:03+00:00",
   "status": "ok",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV1JKyHz9EQd",
+      "bvid": "BV19Jxs6dEaw",
       "status": "decode_ok",
-      "date": "2026-11-23",
+      "date": "2026-11-01",
       "kind": "top",
-      "duration": 86,
+      "duration": 146,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1bG4F6EEqx",
+      "bvid": "BV1CQso6cE7x",
       "status": "decode_ok",
-      "date": "2026-11-02",
+      "date": "2026-10-29",
       "kind": "top",
-      "duration": 61,
+      "duration": 164,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1vnyGzpEV4",
+      "bvid": "BV1KuCczME3b",
       "status": "decode_ok",
-      "date": "2026-11-22",
-      "kind": "other",
-      "duration": 36,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV13MWs67En2",
-      "status": "decode_ok",
-      "date": "2026-11-09",
+      "date": "2026-12-08",
       "kind": "highlight",
-      "duration": 101,
+      "duration": 460,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1hbxP6FEGv",
+      "bvid": "BV1uT1SzDE7n",
       "status": "decode_ok",
-      "date": "2026-10-30",
+      "date": "2026-11-30",
       "kind": "highlight",
-      "duration": 179,
+      "duration": 307,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1U7nQ65EpT",
+      "bvid": "BV1YAYN6HEjT",
       "status": "decode_ok",
-      "date": "2026-10-26",
+      "date": "2026-10-01",
+      "kind": "other",
+      "duration": 280,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1rUau6VEbY",
+      "status": "decode_ok",
+      "date": "2026-09-25",
+      "kind": "other",
+      "duration": 513,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1Ebhe6gEZv",
+      "status": "decode_ok",
+      "date": "2026-09-21",
       "kind": "highlight",
-      "duration": 183,
+      "duration": 1461,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1UDnm6KEro",
+      "bvid": "BV19hej6RE4b",
       "status": "decode_ok",
-      "date": "2026-10-22",
+      "date": "2026-09-15",
       "kind": "other",
-      "duration": 125,
+      "duration": 53,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1ASnE65EFJ",
+      "bvid": "BV1n7ej6vErS",
       "status": "decode_ok",
-      "date": "2026-10-19",
+      "date": "2026-09-15",
       "kind": "other",
-      "duration": 23,
+      "duration": 51,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1rMJY6yEyR",
-      "status": "not_public_or_not_official"
-    },
-    {
-      "bvid": "BV1NqJk62Er4",
+      "bvid": "BV13zYY6hE7k",
       "status": "decode_ok",
-      "date": "2026-10-15",
+      "date": "2026-09-13",
       "kind": "other",
-      "duration": 534,
+      "duration": 218,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1wrJ66KEEQ",
+      "bvid": "BV1VZYV62ESw",
       "status": "decode_ok",
-      "date": "2026-10-15",
+      "date": "2026-09-11",
       "kind": "highlight",
-      "duration": 1017,
+      "duration": 33,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1V2pr6aEjw",
+      "bvid": "BV1vG4Q6gEmG",
       "status": "decode_ok",
-      "date": "2026-10-14",
+      "date": "2026-08-30",
       "kind": "other",
-      "duration": 474,
+      "duration": 288,
       "parts": 1,
       "frames": 12
     }
   ],
-  "verified": 89,
-  "recent": 18,
+  "verified": 99,
+  "recent": 20,
   "replay_audit": {
     "status": "ok",
     "verified_long_media": 1,
@@ -226,6 +231,12 @@
     },
     {
       "type": "seasons_list",
+      "id": 9746889,
+      "name": "合集·统治时刻",
+      "total": 4
+    },
+    {
+      "type": "seasons_list",
       "id": 8856217,
       "name": "合集·防守特辑",
       "total": 4
@@ -235,12 +246,6 @@
       "id": 8848940,
       "name": "合集·姚明专属频道",
       "total": 4
-    },
-    {
-      "type": "seasons_list",
-      "id": 9746889,
-      "name": "合集·统治时刻",
-      "total": 3
     },
     {
       "type": "seasons_list",
@@ -269,55 +274,41 @@
       "count": 20
     },
     {
-      "name": "合集·库里专属频道",
+      "name": "合集·杜兰特专属频道",
       "page": 1,
       "status": "ok",
-      "count": 15
+      "count": 10
     },
     {
-      "name": "合集·乔丹专属频道",
+      "name": "合集·詹姆斯专属频道",
       "page": 1,
       "status": "ok",
-      "count": 7
+      "count": 20
     },
     {
-      "name": "合集·名场面研究所",
-      "page": 3,
+      "name": "合集·科比专属频道",
+      "page": 1,
       "status": "ok",
-      "count": 6
+      "count": 12
     }
   ],
-  "candidate_count": 153,
+  "candidate_count": 162,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
     "fragment": 4,
-    "top": 23,
-    "highlight": 74,
-    "other": 52
+    "top": 24,
+    "highlight": 81,
+    "other": 53
   },
-  "classic_metadata": {
-    "status": "not_checked"
-  },
-  "team_metadata": {
-    "bvid": "BV1iAgY61E9y",
-    "owner": "金州勇士",
-    "owner_mid": 1006662958,
-    "title": "Wiggins In Flight！维金斯勇士生涯炸裂扣篮集锦🤯",
-    "duration": 570,
-    "no_reprint": false,
-    "restricted": false,
-    "checked_at": "2026-12-08T15:43:52+00:00",
-    "status": "metadata_only_identity_review"
-  },
-  "added": 9,
+  "added": 10,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 5,
   "archive_cursor_count": 24,
-  "previously_verified": 80,
+  "previously_verified": 89,
   "verified_multipart": 0,
-  "verified_parts": 89,
-  "media_budget_used": 11,
+  "verified_parts": 99,
+  "media_budget_used": 12,
   "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }

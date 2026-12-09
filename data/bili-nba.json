@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-08T15:43:52+00:00",
+  "updated_at": "2026-12-09T01:57:03+00:00",
   "owner_mid": 1744580599,
   "items": [
+    {
+      "id": "BV1KuCczME3b",
+      "bvid": "BV1KuCczME3b",
+      "cid": 44279204302,
+      "owner_mid": 1744580599,
+      "title": "追梦普尔世纪大和解👬回顾2022年普尔季后赛集锦🎬",
+      "date": "2026-12-08",
+      "pubdate": 1796734800,
+      "duration": 460,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1KuCczME3b/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44279204302,
+          "duration": 460,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
+    },
     {
       "id": "BV197kXzfECn",
       "bvid": "BV197kXzfECn",
@@ -162,6 +185,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-06T13:44:11+00:00"
+    },
+    {
+      "id": "BV1uT1SzDE7n",
+      "bvid": "BV1uT1SzDE7n",
+      "cid": 44040520498,
+      "owner_mid": 1744580599,
+      "title": "最后一舞！科比15-16赛季高光集锦回顾🎬",
+      "date": "2026-11-30",
+      "pubdate": 1796040000,
+      "duration": 307,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1uT1SzDE7n/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44040520498,
+          "duration": 307,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
     },
     {
       "id": "BV1Sb1DzsEjR",
@@ -460,7 +506,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-30T15:48:48+00:00"
+      "checked_at": "2026-12-09T01:57:03+00:00"
     },
     {
       "id": "BV1hbxP6FEGv",
@@ -529,7 +575,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-30T15:48:48+00:00"
+      "checked_at": "2026-12-09T01:57:03+00:00"
     },
     {
       "id": "BV1U7nQ65EpT",
@@ -1015,6 +1061,29 @@
       "checked_at": "2026-12-05T22:44:20+00:00"
     },
     {
+      "id": "BV1YAYN6HEjT",
+      "bvid": "BV1YAYN6HEjT",
+      "cid": 42356378963,
+      "owner_mid": 1744580599,
+      "title": "全明星+最佳二阵！37岁的杜兰特，在火箭续写了属于7号的传奇",
+      "date": "2026-10-01",
+      "pubdate": 1790827200,
+      "duration": 280,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1YAYN6HEjT/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42356378963,
+          "duration": 280,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
+    },
+    {
       "id": "BV1pEab6vEve",
       "bvid": "BV1pEab6vEve",
       "cid": 42238150411,
@@ -1061,6 +1130,29 @@
       "checked_at": "2026-12-08T05:11:51+00:00"
     },
     {
+      "id": "BV1rUau6VEbY",
+      "bvid": "BV1rUau6VEbY",
+      "cid": 42181330757,
+      "owner_mid": 1744580599,
+      "title": "死神降临！8分钟看完杜兰特17年生涯最无解进球",
+      "date": "2026-09-25",
+      "pubdate": 1790330400,
+      "duration": 513,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1rUau6VEbY/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42181330757,
+          "duration": 513,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
+    },
+    {
       "id": "BV15DaA6mE37",
       "bvid": "BV15DaA6mE37",
       "cid": 42158459918,
@@ -1082,6 +1174,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
+      "id": "BV1Ebhe6gEZv",
+      "bvid": "BV1Ebhe6gEZv",
+      "cid": 42070510384,
+      "owner_mid": 1744580599,
+      "title": "传奇落幕，曼巴永恒♾️24分钟回顾科比最后一个赛季",
+      "date": "2026-09-21",
+      "pubdate": 1789988400,
+      "duration": 1461,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1Ebhe6gEZv/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42070510384,
+          "duration": 1461,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
     },
     {
       "id": "BV12Xhe6XE7M",
@@ -1130,6 +1245,52 @@
       "checked_at": "2026-12-08T05:11:51+00:00"
     },
     {
+      "id": "BV19hej6RE4b",
+      "bvid": "BV19hej6RE4b",
+      "cid": 41903524977,
+      "owner_mid": 1744580599,
+      "title": "萨日朗！球迷中场投篮一掷千金，詹姆斯送上“擒抱”祝福！",
+      "date": "2026-09-15",
+      "pubdate": 1789470000,
+      "duration": 53,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV19hej6RE4b/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41903524977,
+          "duration": 53,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
+    },
+    {
+      "id": "BV1n7ej6vErS",
+      "bvid": "BV1n7ej6vErS",
+      "cid": 41906274629,
+      "owner_mid": 1744580599,
+      "title": "死神的镰刀会转弯！杜兰特空中闪躲之后招牌中距离准绝杀公牛！",
+      "date": "2026-09-15",
+      "pubdate": 1789466400,
+      "duration": 51,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1n7ej6vErS/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41906274629,
+          "duration": 51,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
+    },
+    {
       "id": "BV1QVYr6nE3s",
       "bvid": "BV1QVYr6nE3s",
       "cid": 41875670670,
@@ -1151,6 +1312,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-08T05:11:51+00:00"
+    },
+    {
+      "id": "BV13zYY6hE7k",
+      "bvid": "BV13zYY6hE7k",
+      "cid": 41846047582,
+      "owner_mid": 1744580599,
+      "title": "曼巴精神永存！致敬科比MV-because of you！",
+      "date": "2026-09-13",
+      "pubdate": 1789297200,
+      "duration": 218,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV13zYY6hE7k/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41846047582,
+          "duration": 218,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
     },
     {
       "id": "BV1fPYe6VE1H",
@@ -1243,6 +1427,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV1VZYV62ESw",
+      "bvid": "BV1VZYV62ESw",
+      "cid": 41778218687,
+      "owner_mid": 1744580599,
+      "title": "这把真是父子局！NBA历史首次父子连线！",
+      "date": "2026-09-11",
+      "pubdate": 1789128000,
+      "duration": 33,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1VZYV62ESw/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41778218687,
+          "duration": 33,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
     },
     {
       "id": "BV1YFY56LEeE",
@@ -1358,6 +1565,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV1vG4Q6gEmG",
+      "bvid": "BV1vG4Q6gEmG",
+      "cid": 41416199172,
+      "owner_mid": 1744580599,
+      "title": "宛如死神降临！杜兰特生涯50+得分时刻！",
+      "date": "2026-08-30",
+      "pubdate": 1788091200,
+      "duration": 288,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1vG4Q6gEmG/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41416199172,
+          "duration": 288,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T01:57:03+00:00"
     },
     {
       "id": "BV1R5tA6qEC8",
