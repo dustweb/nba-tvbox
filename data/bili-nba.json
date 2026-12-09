@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:57:03+00:00",
+  "updated_at": "2026-12-09T18:04:39+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -690,7 +690,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-30T15:48:48+00:00"
+      "checked_at": "2026-12-09T18:04:39+00:00"
     },
     {
       "id": "BV1UDnm6KEro",
@@ -759,7 +759,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-30T15:48:48+00:00"
+      "checked_at": "2026-12-09T18:04:39+00:00"
     },
     {
       "id": "BV1NqJk62Er4",
@@ -1567,6 +1567,29 @@
       "checked_at": "2026-12-05T22:44:20+00:00"
     },
     {
+      "id": "BV1qYt46kEPR",
+      "bvid": "BV1qYt46kEPR",
+      "cid": 41446869795,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：雷-阿伦｜历史级射手的传奇生涯！",
+      "date": "2026-08-31",
+      "pubdate": 1788148800,
+      "duration": 397,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1qYt46kEPR/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41446869795,
+          "duration": 397,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
+    },
+    {
       "id": "BV1vG4Q6gEmG",
       "bvid": "BV1vG4Q6gEmG",
       "cid": 41416199172,
@@ -1588,6 +1611,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-09T01:57:03+00:00"
+    },
+    {
+      "id": "BV1wr4Q6nEE9",
+      "bvid": "BV1wr4Q6nEE9",
+      "cid": 41414362175,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：罗伯特-帕里什｜绿军永远的酋长！",
+      "date": "2026-08-30",
+      "pubdate": 1788062400,
+      "duration": 339,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1wr4Q6nEE9/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41414362175,
+          "duration": 339,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
     },
     {
       "id": "BV1R5tA6qEC8",
@@ -1636,6 +1682,29 @@
       "checked_at": "2026-12-05T22:44:20+00:00"
     },
     {
+      "id": "BV1pB466XEAA",
+      "bvid": "BV1pB466XEAA",
+      "cid": 41381134813,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：韦斯-昂塞尔德｜2米01抢下联盟篮板王的“碎骨机”！",
+      "date": "2026-08-29",
+      "pubdate": 1787976000,
+      "duration": 369,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1pB466XEAA/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41381134813,
+          "duration": 369,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
+    },
+    {
       "id": "BV1oC4f6wEiv",
       "bvid": "BV1oC4f6wEiv",
       "cid": 41344305862,
@@ -1659,6 +1728,75 @@
       "checked_at": "2026-12-05T22:44:20+00:00"
     },
     {
+      "id": "BV1aQ4f6dEo4",
+      "bvid": "BV1aQ4f6dEo4",
+      "cid": 41344176070,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：戴夫-宾｜NBA历史第一位夺得赛季得分王的后卫！",
+      "date": "2026-08-28",
+      "pubdate": 1787889600,
+      "duration": 231,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1aQ4f6dEo4/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41344176070,
+          "duration": 231,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
+    },
+    {
+      "id": "BV1FPhc6EEmn",
+      "bvid": "BV1FPhc6EEmn",
+      "cid": 41310749843,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：内特-瑟蒙德｜NBA历史首位四双数据缔造者！",
+      "date": "2026-08-27",
+      "pubdate": 1787803200,
+      "duration": 397,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1FPhc6EEmn/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41310749843,
+          "duration": 397,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
+    },
+    {
+      "id": "BV1YP8X6LELt",
+      "bvid": "BV1YP8X6LELt",
+      "cid": 41271561168,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：沃尔特·弗雷泽 | 优雅与统治力并存的“侠盗”",
+      "date": "2026-08-26",
+      "pubdate": 1787716800,
+      "duration": 391,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1YP8X6LELt/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41271561168,
+          "duration": 391,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
+    },
+    {
       "id": "BV1FzhM6qEss",
       "bvid": "BV1FzhM6qEss",
       "cid": 41237417121,
@@ -1680,6 +1818,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV1LUhM6hEYN",
+      "bvid": "BV1LUhM6hEYN",
+      "cid": 41238135571,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：兰尼-威尔肯斯｜史上第一位千胜教练",
+      "date": "2026-08-25",
+      "pubdate": 1787630400,
+      "duration": 390,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1LUhM6hEYN/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41238135571,
+          "duration": 390,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
     },
     {
       "id": "BV1s18Y61EsH",
@@ -1728,6 +1889,52 @@
       "checked_at": "2026-12-06T22:50:18+00:00"
     },
     {
+      "id": "BV16o8Y6ME4Y",
+      "bvid": "BV16o8Y6ME4Y",
+      "cid": 41206482268,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：科比-布莱恩特｜曼巴精神永存",
+      "date": "2026-08-24",
+      "pubdate": 1787544000,
+      "duration": 713,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV16o8Y6ME4Y/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41206482268,
+          "duration": 713,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
+    },
+    {
+      "id": "BV1eR8s6qET1",
+      "bvid": "BV1eR8s6qET1",
+      "cid": 41176270993,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：皮特-马拉维奇｜华丽球风的鼻祖",
+      "date": "2026-08-23",
+      "pubdate": 1787457600,
+      "duration": 465,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1eR8s6qET1/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41176270993,
+          "duration": 465,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
+    },
+    {
       "id": "BV1of8k6oErp",
       "bvid": "BV1of8k6oErp",
       "cid": 41151826254,
@@ -1772,6 +1979,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV1aS8C6XEZq",
+      "bvid": "BV1aS8C6XEZq",
+      "cid": 41148745616,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：贾森-基德 | 球场大脑，洞悉全局",
+      "date": "2026-08-22",
+      "pubdate": 1787371200,
+      "duration": 510,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1aS8C6XEZq/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41148745616,
+          "duration": 510,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-09T18:04:39+00:00"
     },
     {
       "id": "BV1vB8T6sE2E",
