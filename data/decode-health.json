@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T15:59:57+00:00",
+  "checked_at": "2026-12-09T18:31:08+00:00",
   "decoded_count": 5,
   "recent_count": 0,
   "discovery": {
@@ -26,7 +26,17 @@
         "candidates": 0
       },
       {
-        "source": "https://www.nba.com/news/nba-fantasy-salary-cap-edition-week-7-recap",
+        "source": "https://www.nba.com/news/4-takeaways-spurs-grizzlies-emirates-nba-cup-semifinals",
+        "status": "ok",
+        "candidates": 0
+      },
+      {
+        "source": "https://www.nba.com/news/4-takeaways-celtics-hawks-emirates-nba-cup-semifinals",
+        "status": "ok",
+        "candidates": 0
+      },
+      {
+        "source": "https://www.nba.com/news/visualizing-the-game-players-making-leap",
         "status": "ok",
         "candidates": 0
       }

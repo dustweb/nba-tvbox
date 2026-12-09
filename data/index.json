@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-09T12:50:01+08:00",
+  "updated_at": "2026-12-10T02:31:11+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/12/09/VIDEmPe9xTZipkOVzmvxtKEn261209.shtml",
@@ -13,6 +13,157 @@
     {
       "url": "https://sports.cctv.com/2026/12/09/VIDEIwwlBjsRWxNsgfPzVKo2261209.shtml",
       "title": "[NBA]哈珀溜底线突进去 拉杆上篮滞空打进",
+      "date": "2026-12-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/09/VIDEssardt3YbpdEY23UvT97261209.shtml",
+      "title": "[NBA]申京、弗朗茨·瓦格纳当选NBA上周最佳球员",
+      "date": "2026-12-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/09/VIDEg1GUZ3Pgjnk76h5JpZOa261209.shtml",
+      "title": "[NBA]文班亚马隔人暴扣领衔12月9日NBA五佳球",
+      "date": "2026-12-09",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/09/1768845e26ef47b38d6c6d3a0fec24a7-65865051-1.jpg",
+      "kind": "top",
+      "duration": 69,
+      "checked_at": "2026-12-10T02:31:11+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/09/VIDER8ZGikoGV6AxJ1h4AmAh261209.shtml",
+      "title": "[NBA]文班亚马35分 马刺晋级NBA杯决赛",
+      "date": "2026-12-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/09/VIDEOvyZOxArZDEHsB0JvmyQ261209.shtml",
+      "title": "[NBA]凯尔特人战胜鹰队 晋级NBA杯决赛",
+      "date": "2026-12-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDE3sKqpLT2GJ8WB9azq7Km261209.shtml",
+      "title": "[NBA]NBA杯12月9日：马刺VS灰熊",
+      "date": "2026-12-09",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/09/b03abe4e3b394b18b1606b4bd85e9b91-65856243-1.jpg",
+      "kind": "long",
+      "duration": 6021,
+      "checked_at": "2026-12-10T02:31:11+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDE6LR87S2mz18dJSdJpWxv261209.shtml",
+      "title": "[NBA]NBA杯12月9日：马刺VS灰熊 集锦",
+      "date": "2026-12-09",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/09/735aaf7220614acf9d01dea355db5da1-65856265-1.jpg",
+      "kind": "highlight",
+      "duration": 195,
+      "checked_at": "2026-12-10T02:31:11+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDEBMyWvy98y5AqfLRZ90rP261209.shtml",
+      "title": "[NBA]卡斯尔弧顶三分球 抬手命中稳定三军",
+      "date": "2026-12-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDESwzkH3zosG2Flm9dx8Vq261209.shtml",
+      "title": "[NBA]NBA杯12月9日：马刺VS灰熊 斯潘塞集锦",
+      "date": "2026-12-09",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/09/c6649270d6e448868664ee9252312dd0-65855455-1.jpg",
+      "kind": "highlight",
+      "duration": 65,
+      "checked_at": "2026-12-10T02:31:11+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDENUqBfDRO9kKCHhWjCRHp261209.shtml",
+      "title": "[NBA]NBA杯12月9日：马刺VS灰熊 考沃德集锦",
+      "date": "2026-12-09",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/09/b5eeebe1abfa4ba0999cf72c02a20412-65855429-1.jpg",
+      "kind": "highlight",
+      "duration": 48,
+      "checked_at": "2026-12-10T02:31:11+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDEW9t0W8K8dWb5hLfX1OQF261209.shtml",
+      "title": "[NBA]NBA杯12月9日：马刺VS灰熊 文班亚马集锦",
+      "date": "2026-12-09",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/09/253675c18b0940f18275d231a4a7e048-65855301-1.jpg",
+      "kind": "highlight",
+      "duration": 123,
+      "checked_at": "2026-12-10T02:31:11+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDEznTlFJxmV8Y5qzuwgqsN261209.shtml",
+      "title": "[NBA]埃迪前场回抢助攻 科沃德飙射三分球",
+      "date": "2026-12-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDEiXPVhjFSN7ELz8Wv5yxp261209.shtml",
+      "title": "[NBA]NBA杯12月9日：马刺VS灰熊 福克斯集锦",
+      "date": "2026-12-09",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/09/60b47838010f432fb5042bf74fa72325-65855261-1.jpg",
+      "kind": "highlight",
+      "duration": 57,
+      "checked_at": "2026-12-10T02:31:11+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDE6UueAg75OjGbd5Cj8x9z261209.shtml",
+      "title": "[NBA]文班亚马内线单打 后仰跳投轻松命中",
+      "date": "2026-12-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDEKtOWRlnFRPPhPj8psOBX261209.shtml",
+      "title": "[NBA]斯潘塞绕掩护侧突 单手抛投打板得分",
+      "date": "2026-12-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDEVRcy59jZapLQ5aWDcMZ7261209.shtml",
+      "title": "[NBA]皮蓬启动突三秒区 转身虚晃抛投2+1",
+      "date": "2026-12-09",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/09/VIDEfwkxa5z80UXYBhtnzBYu261209.shtml",
+      "title": "[NBA]斯潘塞左路强突内线 小拉杆抛投得分",
       "date": "2026-12-09",
       "image": "",
       "kind": "other",
@@ -239,11 +390,10 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/12/06/4aa484d1ea4a4aac9135496ea4b45384-65737577-1.jpg",
       "kind": "long",
       "duration": 5739,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-09T00:00:00+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-10T02:31:11+08:00",
       "duration_source": "official_metadata",
-      "failures": 3,
-      "last_error": "http_403"
+      "failures": 3
     },
     {
       "url": "https://sports.cctv.com/2026/12/06/VIDEb8zIs6FvL9e8MMvf5MUD261206.shtml",
@@ -397,9 +547,9 @@
       "kind": "long",
       "duration": 5849,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-08T13:04:56+08:00",
+      "checked_at": "2026-12-10T02:31:11+08:00",
       "duration_source": "official_metadata",
-      "failures": 6,
+      "failures": 7,
       "last_error": "http_403"
     },
     {
@@ -842,11 +992,10 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/25/2d6c492f82ea4ad9b3d891b336bf9048-65292291-1.jpg",
       "kind": "long",
       "duration": 5554,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-09T00:00:00+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-10T02:31:11+08:00",
       "duration_source": "official_metadata",
-      "failures": 10,
-      "last_error": "http_403"
+      "failures": 10
     },
     {
       "url": "https://tv.cctv.com/2026/11/25/VIDE5iDpQoCs3gjgLXTeeQJT261125.shtml",
@@ -1269,11 +1418,10 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/11/22/724ab0ee30ce4b9bbe982c0208b7914e-65234457-1.jpg",
       "kind": "long",
       "duration": 5749,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-09T00:00:00+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-10T02:31:11+08:00",
       "duration_source": "official_metadata",
-      "failures": 10,
-      "last_error": "http_403"
+      "failures": 10
     },
     {
       "url": "https://sports.cctv.com/2026/11/22/VIDEuwzdTmgbt9QVZcqlBHUO261122.shtml",
@@ -1420,9 +1568,9 @@
       "kind": "long",
       "duration": 5897,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-08T13:04:56+08:00",
+      "checked_at": "2026-12-10T02:31:11+08:00",
       "duration_source": "official_metadata",
-      "failures": 9,
+      "failures": 10,
       "last_error": "http_403"
     },
     {
@@ -2543,22 +2691,6 @@
       "url": "https://tv.cctv.com/2026/11/10/VIDE0HEX2K5tsUQKEp8kEPQi261110.shtml",
       "title": "[NBA]文班亚马砍下40分 马刺取得九连胜",
       "date": "2026-11-10",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/09/VIDEmUX4rKb7eqGsuAEZ24pW261109.shtml",
-      "title": "[NBA]詹姆斯拿下本赛季个人新高 76人客场取胜",
-      "date": "2026-11-09",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/09/VIDEE8XoSGJREJIGhlfy7pP8261109.shtml",
-      "title": "[NBA]里夫斯单核带队 湖人战胜活塞",
-      "date": "2026-11-09",
       "image": "",
       "kind": "other",
       "duration": 0
