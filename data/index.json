@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-10T18:27:32+08:00",
+  "updated_at": "2026-12-11T04:20:03+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/12/09/VIDEmPe9xTZipkOVzmvxtKEn261209.shtml",
@@ -61,9 +61,9 @@
       "kind": "long",
       "duration": 6021,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-10T02:31:11+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
+      "failures": 2,
       "last_error": "http_403"
     },
     {
@@ -515,7 +515,7 @@
       "kind": "highlight",
       "duration": 70,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -526,7 +526,7 @@
       "kind": "highlight",
       "duration": 28,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -537,7 +537,7 @@
       "kind": "highlight",
       "duration": 32,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -548,9 +548,9 @@
       "kind": "long",
       "duration": 5849,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-10T02:31:11+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata",
-      "failures": 7,
+      "failures": 8,
       "last_error": "http_403"
     },
     {
@@ -561,7 +561,7 @@
       "kind": "highlight",
       "duration": 193,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -572,7 +572,7 @@
       "kind": "highlight",
       "duration": 152,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1571,9 +1571,9 @@
       "kind": "long",
       "duration": 5897,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-10T02:31:11+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata",
-      "failures": 10,
+      "failures": 11,
       "last_error": "http_403"
     },
     {
@@ -1691,7 +1691,7 @@
       "kind": "top",
       "duration": 58,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-06T21:59:30+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -1719,7 +1719,7 @@
       "kind": "top",
       "duration": 137,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-06T21:59:30+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1870,7 +1870,7 @@
       "kind": "top",
       "duration": 66,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-06T21:59:30+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1929,7 +1929,7 @@
       "kind": "top",
       "duration": 68,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-06T21:59:30+08:00",
+      "checked_at": "2026-12-11T04:20:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2639,61 +2639,6 @@
       "url": "https://tv.cctv.com/2026/11/11/VIDEv57cNqozdLU3Vhv5nChu261111.shtml",
       "title": "[NBA]库里三节25分 勇士豪取八连胜",
       "date": "2026-11-11",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/10/VIDEYvwttEPXo72lesVov2mm261110.shtml",
-      "title": "[NBA]申京隔人暴扣领衔11月10日NBA十佳球",
-      "date": "2026-11-10",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/10/c849587365464eb3a435d8317057ede0-64794843-1.jpg",
-      "kind": "top",
-      "duration": 148,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-08T13:04:56+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/10/VIDEKFC1XqU9IvFm4OVMSvDN261110.shtml",
-      "title": "[NBA]黄蜂三分准 结束六连败",
-      "date": "2026-11-10",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/10/VIDEO9JeV5q4fwpLyBfFR1PE261110.shtml",
-      "title": "[NBA]东契奇贡献32分 湖人豪取六连胜",
-      "date": "2026-11-10",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/10/VIDEUYKG8IhrUt5AP42Eu4zC261110.shtml",
-      "title": "[NBA]申京隔人暴扣领衔11月10日NBA五佳球",
-      "date": "2026-11-10",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/10/6be7e13a929e4550a39df4afdf9a4c89-64791309-1.jpg",
-      "kind": "top",
-      "duration": 74,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-08T13:04:56+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/10/VIDEcaOa0JMarMNImjekaDSx261110.shtml",
-      "title": "[NBA]弗拉格43+10 独行侠取得三连胜",
-      "date": "2026-11-10",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/10/VIDE0HEX2K5tsUQKEp8kEPQi261110.shtml",
-      "title": "[NBA]文班亚马砍下40分 马刺取得九连胜",
-      "date": "2026-11-10",
       "image": "",
       "kind": "other",
       "duration": 0
