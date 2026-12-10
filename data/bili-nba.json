@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T18:04:39+00:00",
+  "updated_at": "2026-12-10T06:19:29+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -828,7 +828,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-11-30T15:48:48+00:00"
+      "checked_at": "2026-12-10T06:19:29+00:00"
     },
     {
       "id": "BV1V2pr6aEjw",
@@ -897,7 +897,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-01T22:52:25+00:00"
+      "checked_at": "2026-12-10T06:19:29+00:00"
     },
     {
       "id": "BV1uupj6DEcC",
@@ -2278,6 +2278,213 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-07T15:47:29+00:00"
+    },
+    {
+      "id": "BV1PSgF6KEp4",
+      "bvid": "BV1PSgF6KEp4",
+      "cid": 40891712488,
+      "owner_mid": 1744580599,
+      "title": "人球合一！2米11的杜兰特居然这样运球？",
+      "date": "2026-08-14",
+      "pubdate": 1786701600,
+      "duration": 492,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1PSgF6KEp4/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40891712488,
+          "duration": 492,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-10T06:19:29+00:00"
+    },
+    {
+      "id": "BV11rgE6WETK",
+      "bvid": "BV11rgE6WETK",
+      "cid": 40862812848,
+      "owner_mid": 1744580599,
+      "title": "天空是蔚蓝色！威少炸裂名场面30佳球",
+      "date": "2026-08-13",
+      "pubdate": 1786618800,
+      "duration": 574,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV11rgE6WETK/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40862812848,
+          "duration": 574,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-10T06:19:29+00:00"
+    },
+    {
+      "id": "BV12pgH6AEnq",
+      "bvid": "BV12pgH6AEnq",
+      "cid": 40863862503,
+      "owner_mid": 1744580599,
+      "title": "叫你兄弟进来学技术了！25-26赛季50大控球一次看爽",
+      "date": "2026-08-13",
+      "pubdate": 1786615200,
+      "duration": 1070,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV12pgH6AEnq/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40863862503,
+          "duration": 1070,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-10T06:19:29+00:00"
+    },
+    {
+      "id": "BV1tvgE6tEZ6",
+      "bvid": "BV1tvgE6tEZ6",
+      "cid": 40861238700,
+      "owner_mid": 1744580599,
+      "title": "生死时刻绝不退缩！威少那些挺身而出的关键球混剪",
+      "date": "2026-08-13",
+      "pubdate": 1786611600,
+      "duration": 785,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1tvgE6tEZ6/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40861238700,
+          "duration": 785,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-10T06:19:29+00:00"
+    },
+    {
+      "id": "BV1vwgH61ESW",
+      "bvid": "BV1vwgH61ESW",
+      "cid": 40864710712,
+      "owner_mid": 1744580599,
+      "title": "退役快乐！一直学不会“慢一点”的威少爷",
+      "date": "2026-08-13",
+      "pubdate": 1786597412,
+      "duration": 67,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1vwgH61ESW/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40864710712,
+          "duration": 67,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-10T06:19:29+00:00"
+    },
+    {
+      "id": "BV1eBuC6BEHd",
+      "bvid": "BV1eBuC6BEHd",
+      "cid": 40829650248,
+      "owner_mid": 1744580599,
+      "title": "粗中有细！普拉姆利生涯控球特辑来袭！",
+      "date": "2026-08-12",
+      "pubdate": 1786528800,
+      "duration": 104,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1eBuC6BEHd/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40829650248,
+          "duration": 104,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-10T06:19:29+00:00"
+    },
+    {
+      "id": "BV1UxuQ6UE5n",
+      "bvid": "BV1UxuQ6UE5n",
+      "cid": 40765293615,
+      "owner_mid": 1744580599,
+      "title": "身体天赋与运球技巧的完美融合｜詹姆斯生涯精彩控运时刻",
+      "date": "2026-08-10",
+      "pubdate": 1786356000,
+      "duration": 285,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1UxuQ6UE5n/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40765293615,
+          "duration": 285,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-10T06:19:29+00:00"
+    },
+    {
+      "id": "BV1jsuj6YEBc",
+      "bvid": "BV1jsuj6YEBc",
+      "cid": 40735408323,
+      "owner_mid": 1744580599,
+      "title": "巅峰哈登的运球艺术！2018-19赛季哈登最佳控运集锦",
+      "date": "2026-08-09",
+      "pubdate": 1786269600,
+      "duration": 283,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1jsuj6YEBc/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40735408323,
+          "duration": 283,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-10T06:19:29+00:00"
+    },
+    {
+      "id": "BV1ZmuM6yEGx",
+      "bvid": "BV1ZmuM6yEGx",
+      "cid": 40705592275,
+      "owner_mid": 1744580599,
+      "title": "当格鲁混进了NBA！约基奇赛场化身神偷",
+      "date": "2026-08-08",
+      "pubdate": 1786185000,
+      "duration": 21,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1ZmuM6yEGx/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40705592275,
+          "duration": 21,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-10T06:19:29+00:00"
     },
     {
       "id": "BV1xyGc6LEkJ",
