@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:55:18+00:00",
+  "updated_at": "2026-12-11T08:07:12+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -920,7 +920,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-04T05:23:22+00:00"
+      "checked_at": "2026-12-11T08:07:12+00:00"
     },
     {
       "id": "BV1AVHS6PE8b",
@@ -989,7 +989,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-03T04:00:50+00:00"
+      "checked_at": "2026-12-11T08:07:12+00:00"
     },
     {
       "id": "BV1r8HZ6WErE",
@@ -2717,6 +2717,29 @@
       "checked_at": "2026-12-10T19:55:18+00:00"
     },
     {
+      "id": "BV1gDGu6VEEg",
+      "bvid": "BV1gDGu6VEEg",
+      "cid": 40489452596,
+      "owner_mid": 1744580599,
+      "title": "NBA特笑：庄神“弄鬼”｜篮板王的搞笑副本开启😂",
+      "date": "2026-08-01",
+      "pubdate": 1785580200,
+      "duration": 35,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1gDGu6VEEg/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40489452596,
+          "duration": 35,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
       "id": "BV1xyGc6LEkJ",
       "bvid": "BV1xyGc6LEkJ",
       "cid": 40460553198,
@@ -2738,6 +2761,213 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV1HC3p6aEf7",
+      "bvid": "BV1HC3p6aEf7",
+      "cid": 40425950886,
+      "owner_mid": 1744580599,
+      "title": "“小飞侠”横空出世！科比1997夺得扣篮大赛冠军",
+      "date": "2026-07-30",
+      "pubdate": 1785412800,
+      "duration": 193,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1HC3p6aEf7/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40425950886,
+          "duration": 193,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
+      "id": "BV1XC3W6nEZf",
+      "bvid": "BV1XC3W6nEZf",
+      "cid": 40424311764,
+      "owner_mid": 1744580599,
+      "title": "天马行空！NBA赛场上那些想象力十足的杂耍妙传",
+      "date": "2026-07-30",
+      "pubdate": 1785409200,
+      "duration": 575,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1XC3W6nEZf/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40424311764,
+          "duration": 575,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
+      "id": "BV1UU3y6qErK",
+      "bvid": "BV1UU3y6qErK",
+      "cid": 40397704181,
+      "owner_mid": 1744580599,
+      "title": "从8号到24号，从小飞侠到黑曼巴！科比生涯40佳球回顾！",
+      "date": "2026-07-29",
+      "pubdate": 1785315600,
+      "duration": 655,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1UU3y6qErK/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40397704181,
+          "duration": 655,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
+      "id": "BV1Sb3e6rEim",
+      "bvid": "BV1Sb3e6rEim",
+      "cid": 40363557599,
+      "owner_mid": 1744580599,
+      "title": "伤病无法困住圣保罗｜抢七大战保罗拖着伤腿抛投绝杀马刺",
+      "date": "2026-07-28",
+      "pubdate": 1785222000,
+      "duration": 68,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1Sb3e6rEim/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40363557599,
+          "duration": 68,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
+      "id": "BV1vegf6nEz7",
+      "bvid": "BV1vegf6nEz7",
+      "cid": 40334000869,
+      "owner_mid": 1744580599,
+      "title": "白马长枪！麦迪职业生涯十佳扣篮，看看有没有你印象中那球？",
+      "date": "2026-07-27",
+      "pubdate": 1785142800,
+      "duration": 183,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1vegf6nEz7/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40334000869,
+          "duration": 183,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
+      "id": "BV1Vqgf6EExH",
+      "bvid": "BV1Vqgf6EExH",
+      "cid": 40332952377,
+      "owner_mid": 1744580599,
+      "title": "暴力美学！锡安职业生涯50大扣篮火热来袭！🔥",
+      "date": "2026-07-27",
+      "pubdate": 1785135600,
+      "duration": 710,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1Vqgf6EExH/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40332952377,
+          "duration": 710,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
+      "id": "BV1dugZ6mEWS",
+      "bvid": "BV1dugZ6mEWS",
+      "cid": 40338459383,
+      "owner_mid": 1744580599,
+      "title": "詹姆斯波普76人重聚——一起来杯好茶摇一摇🥤",
+      "date": "2026-07-27",
+      "pubdate": 1785132780,
+      "duration": 23,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1dugZ6mEWS/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40338459383,
+          "duration": 23,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
+      "id": "BV1jhgf6pEtv",
+      "bvid": "BV1jhgf6pEtv",
+      "cid": 40333804227,
+      "owner_mid": 1744580599,
+      "title": "乔大将军！乔治生涯风车扣篮集锦！",
+      "date": "2026-07-27",
+      "pubdate": 1785128400,
+      "duration": 219,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1jhgf6pEtv/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40333804227,
+          "duration": 219,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
+      "id": "BV1i2gd6yEWS",
+      "bvid": "BV1i2gd6yEWS",
+      "cid": 40331378692,
+      "owner_mid": 1744580599,
+      "title": "躺着投进！德文-布克极限后仰跳投绝杀对手！",
+      "date": "2026-07-27",
+      "pubdate": 1785124800,
+      "duration": 27,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1i2gd6yEWS/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40331378692,
+          "duration": 27,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T08:07:12+00:00"
     },
     {
       "id": "BV1AkN76KEAT",
