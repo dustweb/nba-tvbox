@@ -1,7 +1,15 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-11T04:20:03+08:00",
+  "updated_at": "2026-12-11T13:54:57+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/11/VIDE9CJmFQKxUGWEhQyFyvTV261211.shtml",
+      "title": "[NBA]国际十大候选：两胜马刺 尼克斯终结半世纪冠军荒",
+      "date": "2026-12-11",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://sports.cctv.com/2026/12/09/VIDEmPe9xTZipkOVzmvxtKEn261209.shtml",
       "title": "[NBA]福克斯追身送吊传 文班亚马轻松搁进",
@@ -453,7 +461,7 @@
       "kind": "top",
       "duration": 68,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T11:32:53+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -488,7 +496,7 @@
       "kind": "top",
       "duration": 80,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T11:32:53+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -583,7 +591,7 @@
       "kind": "highlight",
       "duration": 100,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -626,7 +634,7 @@
       "kind": "highlight",
       "duration": 153,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -637,7 +645,7 @@
       "kind": "highlight",
       "duration": 154,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -656,7 +664,7 @@
       "kind": "highlight",
       "duration": 156,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T11:32:53+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -884,9 +892,9 @@
       "kind": "long",
       "duration": 6179,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-10T05:08:21+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata",
-      "failures": 10,
+      "failures": 11,
       "last_error": "http_403"
     },
     {
@@ -1955,11 +1963,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/16/7e3f7679201c46819a53973ca4253833-65095823-1.jpg",
       "kind": "top",
       "duration": 90,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://tv.cctv.com/2026/11/16/VIDEo1dAPCn1QX1Cnz4N5wze261116.shtml",
@@ -2000,11 +2007,10 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/15/d0f0ea2515ef4b63ad7b939d84848b65-65011977-1.jpg",
       "kind": "top",
       "duration": 75,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://tv.cctv.com/2026/11/15/VIDEIIcW2C8VO9pBRiGQwvil261115.shtml",
@@ -2038,9 +2044,9 @@
       "kind": "long",
       "duration": 5817,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-10T05:08:21+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata",
-      "failures": 10,
+      "failures": 11,
       "last_error": "http_403"
     },
     {
@@ -2051,7 +2057,7 @@
       "kind": "highlight",
       "duration": 96,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-07T05:54:40+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2424,9 +2430,9 @@
       "kind": "long",
       "duration": 5042,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-10T05:08:21+08:00",
+      "checked_at": "2026-12-11T13:54:57+08:00",
       "duration_source": "official_metadata",
-      "failures": 10,
+      "failures": 11,
       "last_error": "http_403"
     },
     {
