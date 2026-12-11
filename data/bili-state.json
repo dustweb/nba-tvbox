@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:07:12+00:00",
+  "updated_at": "2026-12-11T21:06:31+00:00",
   "checks": {
     "BV1xyGc6LEkJ": {
       "status": "decode_ok",
@@ -119,11 +119,11 @@
     },
     "BV1z2Ys6QEB8": {
       "status": "decode_ok",
-      "checked_at": "2026-12-04T05:23:22+00:00"
+      "checked_at": "2026-12-11T21:06:31+00:00"
     },
     "BV1Bmbr6WE8E": {
       "status": "decode_ok",
-      "checked_at": "2026-12-04T05:23:22+00:00"
+      "checked_at": "2026-12-11T21:06:31+00:00"
     },
     "BV1hvg365E8Y": {
       "status": "decode_ok",
@@ -580,6 +580,46 @@
     "BV1i2gd6yEWS": {
       "status": "decode_ok",
       "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    "BV1fe356vEz1": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    "BV1cG3L66ETW": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    "BV1Qm356dEfM": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    "BV1tH3T6hEsp": {
+      "status": "not_public_or_not_official",
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    "BV1E63T6EE12": {
+      "status": "not_public_or_not_official",
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    "BV1cMgD6TELF": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    "BV1h6gm62Ejt": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    "BV18Cgm6yEUg": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    "BV1zsgm6oEMj": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    "BV1oqK46WED2": {
+      "status": "decode_ok",
+      "checked_at": "2026-12-11T21:06:31+00:00"
     }
   },
   "archive_progress": {
@@ -597,7 +637,7 @@
     },
     "seasons_list:8821373": {
       "next_page": 1,
-      "last_read": "2026-12-06T22:50:24+00:00"
+      "last_read": "2026-12-11T21:06:34+00:00"
     },
     "seasons_list:8779257": {
       "next_page": 1,
@@ -677,7 +717,7 @@
     },
     "seasons_list:9746889": {
       "next_page": 1,
-      "last_read": "2026-12-07T15:47:33+00:00"
+      "last_read": "2026-12-11T21:06:35+00:00"
     }
   },
   "blocked_until": null

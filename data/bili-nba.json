@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:07:12+00:00",
+  "updated_at": "2026-12-11T21:06:31+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -1518,7 +1518,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-04T05:23:22+00:00"
+      "checked_at": "2026-12-11T21:06:31+00:00"
     },
     {
       "id": "BV1U9bG6dE5W",
@@ -2116,7 +2116,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-04T05:23:22+00:00"
+      "checked_at": "2026-12-11T21:06:31+00:00"
     },
     {
       "id": "BV1yLbh6eEg7",
@@ -2968,6 +2968,190 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-11T08:07:12+00:00"
+    },
+    {
+      "id": "BV1fe356vEz1",
+      "bvid": "BV1fe356vEz1",
+      "cid": 40302874272,
+      "owner_mid": 1744580599,
+      "title": "扣篮特辑：别只知道世纪之扣！卡特每赛季最佳扣篮盘点",
+      "date": "2026-07-26",
+      "pubdate": 1785063600,
+      "duration": 364,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1fe356vEz1/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40302874272,
+          "duration": 364,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    {
+      "id": "BV1cG3L66ETW",
+      "bvid": "BV1cG3L66ETW",
+      "cid": 40302415036,
+      "owner_mid": 1744580599,
+      "title": "闪电侠从不减速！高燃回顾韦德生涯扣篮合集",
+      "date": "2026-07-26",
+      "pubdate": 1785052800,
+      "duration": 220,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1cG3L66ETW/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40302415036,
+          "duration": 220,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    {
+      "id": "BV1Qm356dEfM",
+      "bvid": "BV1Qm356dEfM",
+      "cid": 40304314375,
+      "owner_mid": 1744580599,
+      "title": "扣篮特辑：对抗时间老人！詹姆斯40岁后最佳扣篮合集",
+      "date": "2026-07-26",
+      "pubdate": 1785049200,
+      "duration": 186,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1Qm356dEfM/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40304314375,
+          "duration": 186,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    {
+      "id": "BV1cMgD6TELF",
+      "bvid": "BV1cMgD6TELF",
+      "cid": 40212368236,
+      "owner_mid": 1744580599,
+      "title": "天马行空！来看河村勇辉今年夏联又送出了多少精彩助攻",
+      "date": "2026-07-23",
+      "pubdate": 1784810700,
+      "duration": 88,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1cMgD6TELF/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40212368236,
+          "duration": 88,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    {
+      "id": "BV1h6gm62Ejt",
+      "bvid": "BV1h6gm62Ejt",
+      "cid": 40209092363,
+      "owner_mid": 1744580599,
+      "title": "神迹！二年级迈克尔·乔丹季后赛爆砍63分创纪录",
+      "date": "2026-07-23",
+      "pubdate": 1784793600,
+      "duration": 2557,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1h6gm62Ejt/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40209092363,
+          "duration": 2557,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    {
+      "id": "BV18Cgm6yEUg",
+      "bvid": "BV18Cgm6yEUg",
+      "cid": 40209416969,
+      "owner_mid": 1744580599,
+      "title": "最好看的一届？重温2020全明星决胜第四节",
+      "date": "2026-07-23",
+      "pubdate": 1784790000,
+      "duration": 279,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV18Cgm6yEUg/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40209416969,
+          "duration": 279,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    {
+      "id": "BV1zsgm6oEMj",
+      "bvid": "BV1zsgm6oEMj",
+      "cid": 40210336839,
+      "owner_mid": 1744580599,
+      "title": "首冠之路！斯蒂芬·库里2015季后赛精彩瞬间混剪",
+      "date": "2026-07-23",
+      "pubdate": 1784782800,
+      "duration": 632,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1zsgm6oEMj/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40210336839,
+          "duration": 632,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    {
+      "id": "BV1oqK46WED2",
+      "bvid": "BV1oqK46WED2",
+      "cid": 40152597932,
+      "owner_mid": 1744580599,
+      "title": "詹姆斯39分三双Carry！回顾15年骑勇G2关键时刻！",
+      "date": "2026-07-21",
+      "pubdate": 1784631600,
+      "duration": 393,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1oqK46WED2/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40152597932,
+          "duration": 393,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-11T21:06:31+00:00"
     },
     {
       "id": "BV1AkN76KEAT",
