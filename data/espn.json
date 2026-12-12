@@ -1,7 +1,7 @@
 {
   "source": "ESPN public NBA game summaries",
   "status": "no_verified_media",
-  "updated_at": "2026-12-11T23:36:38+00:00",
+  "updated_at": "2026-12-12T14:51:12+00:00",
   "items": [],
   "events": {
     "401909326": {
@@ -414,55 +414,55 @@
     },
     "401937107": {
       "date": "2026-12-11",
-      "checked_at": "2026-12-11T05:54:45+00:00",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401937108": {
       "date": "2026-12-11",
-      "checked_at": "2026-12-11T05:54:45+00:00",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401937109": {
       "date": "2026-12-11",
-      "checked_at": "2026-12-11T05:54:45+00:00",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401938680": {
       "date": "2026-12-11",
-      "checked_at": "2026-12-11T05:54:45+00:00",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401937110": {
       "date": "2026-12-11",
-      "checked_at": "2026-12-11T05:54:45+00:00",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401937111": {
       "date": "2026-12-11",
-      "checked_at": "2026-12-11T05:54:45+00:00",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401937112": {
       "date": "2026-12-11",
-      "checked_at": "2026-12-11T05:54:45+00:00",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401938765": {
       "date": "2026-12-11",
-      "checked_at": "2026-12-11T05:54:45+00:00",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401937113": {
       "date": "2026-12-11",
-      "checked_at": "2026-12-11T05:54:45+00:00",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     },
@@ -481,6 +481,12 @@
     "401937117": {
       "date": "2026-12-11",
       "checked_at": "2026-12-11T21:29:47+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401909456": {
+      "date": "2026-12-12",
+      "checked_at": "2026-12-12T14:51:12+00:00",
       "schema_revision": 2,
       "denied": false
     }

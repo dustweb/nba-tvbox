@@ -1,7 +1,247 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-12T07:36:41+08:00",
+  "updated_at": "2026-12-12T22:51:21+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/12/VIDELlEmhUZ6cdjp8x9ZdSAt261212.shtml",
+      "title": "[NBA]凯尔特人首次获得NBA杯冠军",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEJE2kZxsX4O2Skhe7CgYq261212.shtml",
+      "title": "[NBA]NBA杯决赛：马刺VS凯尔特人",
+      "date": "2026-12-12",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/12/bdc7543da99b44faab0c68f1d3a2101e-65979219-1.jpg",
+      "kind": "long",
+      "duration": 5713,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEQ8LLoQfFVZNCBF1KbEa2261212.shtml",
+      "title": "[NBA]NBA杯决赛：马刺VS凯尔特人 塔图姆集锦",
+      "date": "2026-12-12",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/12/d3dbee66c4844098893aae34d1ab65d7-65979441-1.jpg",
+      "kind": "highlight",
+      "duration": 82,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDE1HJzMNLiPnQIKhLaOIx5261212.shtml",
+      "title": "[NBA]NBA杯决赛：马刺VS凯尔特人 谢尔曼集锦",
+      "date": "2026-12-12",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/12/7971210915544c2b932ff163cb183972-65979433-1.jpg",
+      "kind": "highlight",
+      "duration": 63,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEbVy6YIFJ0fpwXsnSsJHH261212.shtml",
+      "title": "[NBA]NBA杯决赛：马刺VS凯尔特人 卡斯尔集锦",
+      "date": "2026-12-12",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/12/a20a587ed64d421da6068aa3d83a4810-65979279-1.jpg",
+      "kind": "highlight",
+      "duration": 42,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEa3uVtkJGn8DWMGolM5Mw261212.shtml",
+      "title": "[NBA]NBA杯决赛：马刺VS凯尔特人 文班亚马集锦",
+      "date": "2026-12-12",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/12/d9065958d8bc44a48c843c1168f392bf-65979291-1.jpg",
+      "kind": "highlight",
+      "duration": 127,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDERAt4dB5BfYcPDV1M5pBb261212.shtml",
+      "title": "[NBA]NBA杯决赛：马刺VS凯尔特人 集锦",
+      "date": "2026-12-12",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/12/f51a8951fc8c49a9b277a6b28e036f3c-65979195-1.jpg",
+      "kind": "highlight",
+      "duration": 185,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEMTBHhzzZcInwUARkOrM5261212.shtml",
+      "title": "[NBA]常规赛12月11日：森林狼VS国王 比赛回顾",
+      "date": "2026-12-12",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/12/212764b5c32149f4aaf5d1b19f81419a-65977641-1.jpg",
+      "kind": "highlight",
+      "duration": 91,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEZRoK2YNUHQ5Ie4f9ivkD261212.shtml",
+      "title": "[NBA]文班亚马火力全开 强投三分打进加罚",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEMb3F2UqNUNBPDRMEwCmy261212.shtml",
+      "title": "[NBA]福克斯高抛篮下 文班亚马空接暴扣",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDElo5yP7MvsqIlDxKdI6Xm261212.shtml",
+      "title": "[NBA]常规赛12月11日：爵士VS湖人 比赛回顾",
+      "date": "2026-12-12",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/12/c34fae26aaa14c3e87a978326084d081-65975797-1.jpg",
+      "kind": "highlight",
+      "duration": 128,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEHRoRVpkRUchvz3NnZNny261212.shtml",
+      "title": "[NBA]塔图姆强行突破 欧洲步抛投打成2+1",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEvvHxWERW8usCfF2Sj7IR261212.shtml",
+      "title": "[NBA]常规赛12月11日：尼克斯VS黄蜂 比赛回顾",
+      "date": "2026-12-12",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/12/b3e649282c9743dc9bdd4019a8486933-65975641-1.jpg",
+      "kind": "highlight",
+      "duration": 95,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEdzmbnp3oPgSHgpkAthud261212.shtml",
+      "title": "[NBA]马刺长传快攻 尚帕尼飞身放篮得手",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDE0niY31NYpFV42pvIDzHt261212.shtml",
+      "title": "[NBA]塔图姆强突文班亚马 一步过掉飞身暴扣",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDE1flV1bzTGPJ0Mb9ndKb6261212.shtml",
+      "title": "[NBA]常规赛12月11日：火箭VS快船 比赛回顾",
+      "date": "2026-12-12",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/12/8fe7189832d048b4b33db5f05680a7d3-65975321-1.jpg",
+      "kind": "highlight",
+      "duration": 86,
+      "checked_at": "2026-12-12T22:51:21+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEr6jA8a0jzZuSnzAUi3ak261212.shtml",
+      "title": "[NBA]文班亚马中距离稳稳命中 打破得分荒",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEXnnOOGIwUGBznQYqtfm4261212.shtml",
+      "title": "[NBA]保罗·乔治丝滑突破 拉杆上篮打板命中",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEFFugHOqzoUWZ5mArCVan261212.shtml",
+      "title": "[NBA]常规赛12月11日：掘金VS勇士 比赛回顾",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEzQPxNDu33VbrQ2SByslM261212.shtml",
+      "title": "[NBA]常规赛12月11日：雷霆VS太阳 比赛回顾",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEain1rq8ycgXiLb64YDVr261212.shtml",
+      "title": "[NBA]常规赛12月11日：步行者VS奇才 比赛回顾",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDE5RZBj84vEsW0kdzwBIl5261212.shtml",
+      "title": "[NBA]沃尔什突分内线 罗宾逊吃饼暴扣",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDE6zFT1HNhz2SZ6uk0S6sb261212.shtml",
+      "title": "[NBA]文班亚马手感火热 侧翼三分手起刀落",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/12/VIDEHWVk2eCQczFO2DJpPLOM261212.shtml",
+      "title": "[NBA]哈珀加速突破 长驱直入滑翔劈扣",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/12/VIDEUISJOXBrFWd9DwzioAy7261212.shtml",
+      "title": "[NBA]乔治三分准绝杀 爵士战胜湖人",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/12/VIDEMqbsCGSfxmYPntz0EXDT261212.shtml",
+      "title": "[NBA]库里末节14分 勇士主场大胜掘金",
+      "date": "2026-12-12",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2026/12/11/VIDE9CJmFQKxUGWEhQyFyvTV261211.shtml",
       "title": "[NBA]国际十大候选：两胜马刺 尼克斯终结半世纪冠军荒",
@@ -892,9 +1132,9 @@
       "kind": "long",
       "duration": 6179,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-11T13:54:57+08:00",
+      "checked_at": "2026-12-12T22:51:21+08:00",
       "duration_source": "official_metadata",
-      "failures": 11,
+      "failures": 12,
       "last_error": "http_403"
     },
     {
@@ -2044,9 +2284,9 @@
       "kind": "long",
       "duration": 5817,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-11T13:54:57+08:00",
+      "checked_at": "2026-12-12T22:51:21+08:00",
       "duration_source": "official_metadata",
-      "failures": 11,
+      "failures": 12,
       "last_error": "http_403"
     },
     {
