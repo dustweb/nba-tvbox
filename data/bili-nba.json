@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T08:17:31+00:00",
+  "updated_at": "2026-12-12T19:51:56+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -115,7 +115,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-05T13:30:55+00:00"
+      "checked_at": "2026-12-12T19:51:56+00:00"
     },
     {
       "id": "BV1F3kpzpEv4",
@@ -437,7 +437,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-05T13:30:55+00:00"
+      "checked_at": "2026-12-12T19:51:56+00:00"
     },
     {
       "id": "BV1YcW16kEGL",
@@ -1061,6 +1061,52 @@
       "checked_at": "2026-12-05T13:30:55+00:00"
     },
     {
+      "id": "BV1VzHh6YEL6",
+      "bvid": "BV1VzHh6YEL6",
+      "cid": 42414703298,
+      "owner_mid": 1744580599,
+      "title": "单脚失衡打板三分——暮年韦德绝杀宇宙勇！",
+      "date": "2026-10-03",
+      "pubdate": 1791021600,
+      "duration": 306,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1VzHh6YEL6/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42414703298,
+          "duration": 306,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T19:51:56+00:00"
+    },
+    {
+      "id": "BV1hYa16FEWd",
+      "bvid": "BV1hYa16FEWd",
+      "cid": 42386721161,
+      "owner_mid": 1744580599,
+      "title": "燃尽！哈登49分定乾坤！火箭加时险胜独行侠！",
+      "date": "2026-10-02",
+      "pubdate": 1790938800,
+      "duration": 388,
+      "kind": "fragment",
+      "source": "https://www.bilibili.com/video/BV1hYa16FEWd/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42386721161,
+          "duration": 388,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T19:51:56+00:00"
+    },
+    {
       "id": "BV11EYN63Edg",
       "bvid": "BV11EYN63Edg",
       "cid": 42356573344,
@@ -1082,6 +1128,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-05T22:44:20+00:00"
+    },
+    {
+      "id": "BV1sHYN6uEGd",
+      "bvid": "BV1sHYN6uEGd",
+      "cid": 42356772372,
+      "owner_mid": 1744580599,
+      "title": "心脏受不了系列！哈登58分硬扛21分大坑",
+      "date": "2026-10-01",
+      "pubdate": 1790848800,
+      "duration": 341,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1sHYN6uEGd/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42356772372,
+          "duration": 341,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T19:51:56+00:00"
     },
     {
       "id": "BV1YAYN6HEjT",
@@ -1107,6 +1176,52 @@
       "checked_at": "2026-12-09T01:57:03+00:00"
     },
     {
+      "id": "BV1E3an6MEkZ",
+      "bvid": "BV1E3an6MEkZ",
+      "cid": 42299556696,
+      "owner_mid": 1744580599,
+      "title": "火勇大战经典一役！ 杜兰特绝杀超时火箭1分险胜！",
+      "date": "2026-09-29",
+      "pubdate": 1790676000,
+      "duration": 349,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1E3an6MEkZ/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42299556696,
+          "duration": 349,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T19:51:56+00:00"
+    },
+    {
+      "id": "BV1cfai6HEct",
+      "bvid": "BV1cfai6HEct",
+      "cid": 42265216759,
+      "owner_mid": 1744580599,
+      "title": "军训戈贝尔！东契奇后撤步三分绝杀森林狼",
+      "date": "2026-09-28",
+      "pubdate": 1790596800,
+      "duration": 345,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1cfai6HEct/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42265216759,
+          "duration": 345,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T19:51:56+00:00"
+    },
+    {
       "id": "BV1pEab6vEve",
       "bvid": "BV1pEab6vEve",
       "cid": 42238150411,
@@ -1128,6 +1243,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-05T13:30:55+00:00"
+    },
+    {
+      "id": "BV1nWab6wE2B",
+      "bvid": "BV1nWab6wE2B",
+      "cid": 42238215463,
+      "owner_mid": 1744580599,
+      "title": "NBA自己的黄绿大战！回顾2008湖人绿军总决赛G4🎬",
+      "date": "2026-09-27",
+      "pubdate": 1790503200,
+      "duration": 491,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1nWab6wE2B/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42238215463,
+          "duration": 491,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T19:51:56+00:00"
     },
     {
       "id": "BV1ewag6eEiQ",
@@ -3313,144 +3451,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-12T08:17:31+00:00"
-    },
-    {
-      "id": "BV1BSKv67ERF",
-      "bvid": "BV1BSKv67ERF",
-      "cid": 40088043720,
-      "owner_mid": 1744580599,
-      "title": "篮筐四颠，一投封神！伦纳德19年G7压哨绝杀76人！",
-      "date": "2026-07-19",
-      "pubdate": 1784444400,
-      "duration": 188,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1BSKv67ERF/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40088043720,
-          "duration": 188,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-12T08:17:31+00:00"
-    },
-    {
-      "id": "BV1k7KF6pEvZ",
-      "bvid": "BV1k7KF6pEvZ",
-      "cid": 40059405326,
-      "owner_mid": 1744580599,
-      "title": "三步上篮到底怎么做？NBA教练教你上篮得分技巧！",
-      "date": "2026-07-18",
-      "pubdate": 1784376000,
-      "duration": 157,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1k7KF6pEvZ/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40059405326,
-          "duration": 157,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-12T08:17:31+00:00"
-    },
-    {
-      "id": "BV1u2KF6YEw6",
-      "bvid": "BV1u2KF6YEw6",
-      "cid": 40058949051,
-      "owner_mid": 1744580599,
-      "title": "“神经刀”一脸懵名场面！18年总决赛G1詹姆斯轰下51分，JR-史密斯逆天致命失误！",
-      "date": "2026-07-18",
-      "pubdate": 1784350800,
-      "duration": 293,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1u2KF6YEw6/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40058949051,
-          "duration": 293,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-12T08:17:31+00:00"
-    },
-    {
-      "id": "BV12kKj6gE3k",
-      "bvid": "BV12kKj6gE3k",
-      "cid": 40022901775,
-      "owner_mid": 1744580599,
-      "title": "拆解CJ招牌假动作！下一个中距离大师就是你！",
-      "date": "2026-07-17",
-      "pubdate": 1784289600,
-      "duration": 72,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV12kKj6gE3k/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40022901775,
-          "duration": 72,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-12T08:17:31+00:00"
-    },
-    {
-      "id": "BV17SKg6GE7F",
-      "bvid": "BV17SKg6GE7F",
-      "cid": 39996097789,
-      "owner_mid": 1744580599,
-      "title": "跟着穆雷练运球！NBA首发后卫的控球训练",
-      "date": "2026-07-16",
-      "pubdate": 1784185200,
-      "duration": 1313,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV17SKg6GE7F/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 39996097789,
-          "duration": 1313,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-12T08:17:31+00:00"
-    },
-    {
-      "id": "BV1AkN76KEAT",
-      "bvid": "BV1AkN76KEAT",
-      "cid": 39816269686,
-      "owner_mid": 1744580599,
-      "title": "戏剧性拉满！18西决G7哈登杜兰特神仙打架，勇士逆转火箭！",
-      "date": "2026-07-10",
-      "pubdate": 1783684800,
-      "duration": 1394,
-      "kind": "fragment",
-      "source": "https://www.bilibili.com/video/BV1AkN76KEAT/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 39816269686,
-          "duration": 1394,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-06T22:50:18+00:00"
     }
   ]
 }

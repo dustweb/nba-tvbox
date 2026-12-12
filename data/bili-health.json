@@ -1,113 +1,113 @@
 {
-  "checked_at": "2026-12-12T08:17:31+00:00",
+  "checked_at": "2026-12-12T19:51:56+00:00",
   "status": "ok",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV1YTywzpEph",
+      "bvid": "BV12zkpzAEzR",
       "status": "decode_ok",
-      "date": "2026-12-12",
-      "kind": "highlight",
-      "duration": 483,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1KKut6LEhw",
-      "status": "decode_ok",
-      "date": "2026-08-07",
+      "date": "2026-12-04",
       "kind": "other",
-      "duration": 212,
+      "duration": 151,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1VsMS6UEFS",
+      "bvid": "BV1joWv6sE5h",
       "status": "decode_ok",
-      "date": "2026-08-06",
+      "date": "2026-11-13",
       "kind": "highlight",
-      "duration": 693,
+      "duration": 144,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1v1Mr6wEGU",
+      "bvid": "BV1XaJA62ED9",
       "status": "decode_ok",
-      "date": "2026-08-05",
+      "date": "2026-06-14",
+      "kind": "top",
+      "duration": 167,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1K5Ev6xE99",
+      "status": "decode_ok",
+      "date": "2026-06-11",
+      "kind": "top",
+      "duration": 181,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1eNEj6UEKu",
+      "status": "decode_ok",
+      "date": "2026-06-09",
+      "kind": "top",
+      "duration": 158,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1AzEF6HEG7",
+      "status": "decode_ok",
+      "date": "2026-06-04",
+      "kind": "top",
+      "duration": 86,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1VzHh6YEL6",
+      "status": "decode_ok",
+      "date": "2026-10-03",
       "kind": "highlight",
-      "duration": 75,
+      "duration": 306,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1iLK26gEy4",
+      "bvid": "BV1hYa16FEWd",
       "status": "decode_ok",
-      "date": "2026-07-20",
-      "kind": "highlight",
-      "duration": 54,
+      "date": "2026-10-02",
+      "kind": "fragment",
+      "duration": 388,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1z3KU6DEp2",
+      "bvid": "BV1sHYN6uEGd",
       "status": "decode_ok",
-      "date": "2026-07-20",
+      "date": "2026-10-01",
       "kind": "other",
-      "duration": 541,
+      "duration": 341,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV14YK26ZELh",
+      "bvid": "BV1E3an6MEkZ",
       "status": "decode_ok",
-      "date": "2026-07-20",
+      "date": "2026-09-29",
       "kind": "other",
-      "duration": 893,
+      "duration": 349,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1BSKv67ERF",
+      "bvid": "BV1cfai6HEct",
       "status": "decode_ok",
-      "date": "2026-07-19",
-      "kind": "other",
-      "duration": 188,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1k7KF6pEvZ",
-      "status": "decode_ok",
-      "date": "2026-07-18",
+      "date": "2026-09-28",
       "kind": "highlight",
-      "duration": 157,
+      "duration": 345,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1u2KF6YEw6",
+      "bvid": "BV1nWab6wE2B",
       "status": "decode_ok",
-      "date": "2026-07-18",
+      "date": "2026-09-27",
       "kind": "highlight",
-      "duration": 293,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV12kKj6gE3k",
-      "status": "decode_ok",
-      "date": "2026-07-17",
-      "kind": "other",
-      "duration": 72,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV17SKg6GE7F",
-      "status": "decode_ok",
-      "date": "2026-07-16",
-      "kind": "highlight",
-      "duration": 1313,
+      "duration": 491,
       "parts": 1,
       "frames": 12
     }
@@ -274,33 +274,33 @@
       "count": 20
     },
     {
-      "name": "合集·控球特辑",
+      "name": "合集·NBA赛场特笑",
       "page": 1,
       "status": "ok",
-      "count": 7
+      "count": 14
     },
     {
-      "name": "合集·助攻特辑",
-      "page": 1,
+      "name": "合集·“心脏受不了”系列",
+      "page": 4,
       "status": "ok",
-      "count": 9
+      "count": 20
     }
   ],
-  "candidate_count": 143,
+  "candidate_count": 167,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
-    "fragment": 4,
+    "fragment": 7,
     "top": 23,
-    "highlight": 71,
-    "other": 45
+    "highlight": 75,
+    "other": 62
   },
-  "added": 12,
+  "added": 6,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 3,
   "archive_cursor_count": 24,
-  "previously_verified": 146,
+  "previously_verified": 150,
   "verified_multipart": 0,
   "verified_parts": 150,
   "media_budget_used": 12,
