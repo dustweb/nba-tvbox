@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-11T21:06:31+00:00",
+  "updated_at": "2026-12-12T08:17:31+00:00",
   "owner_mid": 1744580599,
   "items": [
+    {
+      "id": "BV1YTywzpEph",
+      "bvid": "BV1YTywzpEph",
+      "cid": 44384583851,
+      "owner_mid": 1744580599,
+      "title": "今朝冠军加冕，恰似当年锋芒！乔治18-19赛季集锦！",
+      "date": "2026-12-12",
+      "pubdate": 1797054970,
+      "duration": 483,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1YTywzpEph/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44384583851,
+          "duration": 483,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
     {
       "id": "BV1KuCczME3b",
       "bvid": "BV1KuCczME3b",
@@ -2510,6 +2533,52 @@
       "checked_at": "2026-12-10T19:55:18+00:00"
     },
     {
+      "id": "BV1KKut6LEhw",
+      "bvid": "BV1KKut6LEhw",
+      "cid": 40670790479,
+      "owner_mid": 1744580599,
+      "title": "《关于我明明是个中锋，却总能把球传到你想不到的地方这件事》",
+      "date": "2026-08-07",
+      "pubdate": 1786096800,
+      "duration": 212,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1KKut6LEhw/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40670790479,
+          "duration": 212,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
+      "id": "BV1VsMS6UEFS",
+      "bvid": "BV1VsMS6UEFS",
+      "cid": 40639792194,
+      "owner_mid": 1744580599,
+      "title": "将传球演绎成一门艺术｜基德生涯最佳45次助攻合集",
+      "date": "2026-08-06",
+      "pubdate": 1786010400,
+      "duration": 693,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1VsMS6UEFS/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40639792194,
+          "duration": 693,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
       "id": "BV1khMr6rEPR",
       "bvid": "BV1khMr6rEPR",
       "cid": 40605978006,
@@ -2531,6 +2600,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-10T19:55:18+00:00"
+    },
+    {
+      "id": "BV1v1Mr6wEGU",
+      "bvid": "BV1v1Mr6wEGU",
+      "cid": 40607088821,
+      "owner_mid": 1744580599,
+      "title": "控场大师！保罗生涯助攻名场面混剪",
+      "date": "2026-08-05",
+      "pubdate": 1785924000,
+      "duration": 75,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1v1Mr6wEGU/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40607088821,
+          "duration": 75,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
     },
     {
       "id": "BV1iquF6nEeq",
@@ -3154,6 +3246,190 @@
       "checked_at": "2026-12-11T21:06:31+00:00"
     },
     {
+      "id": "BV1iLK26gEy4",
+      "bvid": "BV1iLK26gEy4",
+      "cid": 40117931145,
+      "owner_mid": 1744580599,
+      "title": "一球铺平马刺首次冠军之路｜埃利奥特绝境三分绝杀开拓者",
+      "date": "2026-07-20",
+      "pubdate": 1784538000,
+      "duration": 54,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1iLK26gEy4/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40117931145,
+          "duration": 54,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
+      "id": "BV1z3KU6DEp2",
+      "bvid": "BV1z3KU6DEp2",
+      "cid": 40123698151,
+      "owner_mid": 1744580599,
+      "title": "甲骨文球馆拉开骑勇初代对决序幕｜15年总决赛G1关键时刻",
+      "date": "2026-07-20",
+      "pubdate": 1784534400,
+      "duration": 541,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1z3KU6DEp2/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40123698151,
+          "duration": 541,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
+      "id": "BV14YK26ZELh",
+      "bvid": "BV14YK26ZELh",
+      "cid": 40116421295,
+      "owner_mid": 1744580599,
+      "title": "洗刷08总决赛的遗憾｜09年总决赛G1科比40分封神表演",
+      "date": "2026-07-20",
+      "pubdate": 1784530800,
+      "duration": 893,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV14YK26ZELh/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40116421295,
+          "duration": 893,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
+      "id": "BV1BSKv67ERF",
+      "bvid": "BV1BSKv67ERF",
+      "cid": 40088043720,
+      "owner_mid": 1744580599,
+      "title": "篮筐四颠，一投封神！伦纳德19年G7压哨绝杀76人！",
+      "date": "2026-07-19",
+      "pubdate": 1784444400,
+      "duration": 188,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1BSKv67ERF/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40088043720,
+          "duration": 188,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
+      "id": "BV1k7KF6pEvZ",
+      "bvid": "BV1k7KF6pEvZ",
+      "cid": 40059405326,
+      "owner_mid": 1744580599,
+      "title": "三步上篮到底怎么做？NBA教练教你上篮得分技巧！",
+      "date": "2026-07-18",
+      "pubdate": 1784376000,
+      "duration": 157,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1k7KF6pEvZ/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40059405326,
+          "duration": 157,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
+      "id": "BV1u2KF6YEw6",
+      "bvid": "BV1u2KF6YEw6",
+      "cid": 40058949051,
+      "owner_mid": 1744580599,
+      "title": "“神经刀”一脸懵名场面！18年总决赛G1詹姆斯轰下51分，JR-史密斯逆天致命失误！",
+      "date": "2026-07-18",
+      "pubdate": 1784350800,
+      "duration": 293,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1u2KF6YEw6/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40058949051,
+          "duration": 293,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
+      "id": "BV12kKj6gE3k",
+      "bvid": "BV12kKj6gE3k",
+      "cid": 40022901775,
+      "owner_mid": 1744580599,
+      "title": "拆解CJ招牌假动作！下一个中距离大师就是你！",
+      "date": "2026-07-17",
+      "pubdate": 1784289600,
+      "duration": 72,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV12kKj6gE3k/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40022901775,
+          "duration": 72,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
+      "id": "BV17SKg6GE7F",
+      "bvid": "BV17SKg6GE7F",
+      "cid": 39996097789,
+      "owner_mid": 1744580599,
+      "title": "跟着穆雷练运球！NBA首发后卫的控球训练",
+      "date": "2026-07-16",
+      "pubdate": 1784185200,
+      "duration": 1313,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV17SKg6GE7F/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39996097789,
+          "duration": 1313,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-12T08:17:31+00:00"
+    },
+    {
       "id": "BV1AkN76KEAT",
       "bvid": "BV1AkN76KEAT",
       "cid": 39816269686,
@@ -3175,190 +3451,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-06T22:50:18+00:00"
-    },
-    {
-      "id": "BV1XaJA62ED9",
-      "bvid": "BV1XaJA62ED9",
-      "cid": 39107889919,
-      "owner_mid": 1744580599,
-      "title": "总决赛G5十佳球：哈特命中高难度2+1 文班突破暴力劈扣",
-      "date": "2026-06-14",
-      "pubdate": 1781420400,
-      "duration": 167,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1XaJA62ED9/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 39107889919,
-          "duration": 167,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-05T13:30:55+00:00"
-    },
-    {
-      "id": "BV1K5Ev6xE99",
-      "bvid": "BV1K5Ev6xE99",
-      "cid": 39032848548,
-      "owner_mid": 1744580599,
-      "title": "总决赛G4十佳球：布伦森强突抛投 阿努诺比补篮绝杀",
-      "date": "2026-06-11",
-      "pubdate": 1781163856,
-      "duration": 181,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1K5Ev6xE99/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 39032848548,
-          "duration": 181,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-05T13:30:55+00:00"
-    },
-    {
-      "id": "BV16WEY66Eug",
-      "bvid": "BV16WEY66Eug",
-      "cid": 39028852151,
-      "owner_mid": 1744580599,
-      "title": "史诗级逆转！慢镜回顾尼克斯总决赛G4惊天逆转马刺！",
-      "date": "2026-06-11",
-      "pubdate": 1781153813,
-      "duration": 143,
-      "kind": "fragment",
-      "source": "https://www.bilibili.com/video/BV16WEY66Eug/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 39028852151,
-          "duration": 143,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-07T15:47:29+00:00"
-    },
-    {
-      "id": "BV14SEY6XEkQ",
-      "bvid": "BV14SEY6XEkQ",
-      "cid": 39027672521,
-      "owner_mid": 1744580599,
-      "title": "神之一手！OG绝命封盖+补篮绝杀，尼克斯29分逆转马刺！",
-      "date": "2026-06-11",
-      "pubdate": 1781149470,
-      "duration": 61,
-      "kind": "fragment",
-      "source": "https://www.bilibili.com/video/BV14SEY6XEkQ/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 39027672521,
-          "duration": 61,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-07T15:47:29+00:00"
-    },
-    {
-      "id": "BV1eNEj6UEKu",
-      "bvid": "BV1eNEj6UEKu",
-      "cid": 38979307903,
-      "owner_mid": 1744580599,
-      "title": "总决赛G3十佳球：布伦森神奇2+1、哈珀双手滑翔暴扣",
-      "date": "2026-06-09",
-      "pubdate": 1780990200,
-      "duration": 158,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1eNEj6UEKu/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 38979307903,
-          "duration": 158,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-05T13:30:55+00:00"
-    },
-    {
-      "id": "BV1AzEF6HEG7",
-      "bvid": "BV1AzEF6HEG7",
-      "cid": 38845874233,
-      "owner_mid": 1744580599,
-      "title": "总决赛G1五佳球：文班亚马一飞冲天，布伦森失衡关键抛投杀死比赛！",
-      "date": "2026-06-04",
-      "pubdate": 1780563600,
-      "duration": 86,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1AzEF6HEG7/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 38845874233,
-          "duration": 86,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-05T22:44:20+00:00"
-    },
-    {
-      "id": "BV122Vn6BE2k",
-      "bvid": "BV122Vn6BE2k",
-      "cid": 38739773386,
-      "owner_mid": 1744580599,
-      "title": "今日五佳球：科内特关键钉板血帽哈腾，文班泰山压顶隔扣切特！",
-      "date": "2026-05-31",
-      "pubdate": 1780210800,
-      "duration": 95,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV122Vn6BE2k/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 38739773386,
-          "duration": 95,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-05T22:44:20+00:00"
-    },
-    {
-      "id": "BV1a3Vb6vEFa",
-      "bvid": "BV1a3Vb6vEFa",
-      "cid": 38690752257,
-      "owner_mid": 1744580599,
-      "title": "5月29日五佳球：双方互送大帽+卡布突破滑翔暴扣",
-      "date": "2026-05-29",
-      "pubdate": 1780038000,
-      "duration": 77,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1a3Vb6vEFa/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 38690752257,
-          "duration": 77,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-05T22:44:20+00:00"
     }
   ]
 }
