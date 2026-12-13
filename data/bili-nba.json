@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:51:56+00:00",
+  "updated_at": "2026-12-13T06:31:34+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -989,7 +989,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-05T13:30:55+00:00"
+      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV1UipM6FE6z",
@@ -1035,7 +1035,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-05T13:30:55+00:00"
+      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV1iTHz64ExW",
@@ -1105,6 +1105,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-12T19:51:56+00:00"
+    },
+    {
+      "id": "BV1kua161Eyk",
+      "bvid": "BV1kua161Eyk",
+      "cid": 42386129636,
+      "owner_mid": 1744580599,
+      "title": "2016库里绝杀雷霆｜都防到这么远了！你怎么还敢投？",
+      "date": "2026-10-02",
+      "pubdate": 1790937000,
+      "duration": 192,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1kua161Eyk/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42386129636,
+          "duration": 192,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV11EYN63Edg",
@@ -1406,6 +1429,29 @@
       "checked_at": "2026-12-08T05:11:51+00:00"
     },
     {
+      "id": "BV1YCeF6kE2q",
+      "bvid": "BV1YCeF6kE2q",
+      "cid": 41935242945,
+      "owner_mid": 1744580599,
+      "title": "这球直接扣进NBA历史！爱德华兹世纪隔扣科林斯！",
+      "date": "2026-09-16",
+      "pubdate": 1789549200,
+      "duration": 68,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1YCeF6kE2q/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41935242945,
+          "duration": 68,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T06:31:34+00:00"
+    },
+    {
       "id": "BV19hej6RE4b",
       "bvid": "BV19hej6RE4b",
       "cid": 41903524977,
@@ -1473,6 +1519,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-08T05:11:51+00:00"
+    },
+    {
+      "id": "BV1rQY66vESL",
+      "bvid": "BV1rQY66vESL",
+      "cid": 41876652226,
+      "owner_mid": 1744580599,
+      "title": "温馨提示：该视频不含AI生成画面👀",
+      "date": "2026-09-14",
+      "pubdate": 1789383600,
+      "duration": 127,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1rQY66vESL/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41876652226,
+          "duration": 127,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV13zYY6hE7k",
@@ -1657,6 +1726,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-08T05:11:51+00:00"
+    },
+    {
+      "id": "BV1ZjYK6hEcH",
+      "bvid": "BV1ZjYK6hEcH",
+      "cid": 41745514918,
+      "owner_mid": 1744580599,
+      "title": "38岁依旧无解｜重温2025-2026赛季库里高光时刻",
+      "date": "2026-09-10",
+      "pubdate": 1789041600,
+      "duration": 318,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1ZjYK6hEcH/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41745514918,
+          "duration": 318,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV1z2Ys6QEB8",
@@ -1933,6 +2025,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-09T18:04:39+00:00"
+    },
+    {
+      "id": "BV1QM8X6kEc2",
+      "bvid": "BV1QM8X6kEc2",
+      "cid": 41309111276,
+      "owner_mid": 1744580599,
+      "title": "时间所剩无几？把球交给库里！盘点库里生涯那些不可思议的压哨进球",
+      "date": "2026-08-26",
+      "pubdate": 1787742000,
+      "duration": 194,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1QM8X6kEc2/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41309111276,
+          "duration": 194,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV1YP8X6LELt",
@@ -2278,6 +2393,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-11T21:06:31+00:00"
+    },
+    {
+      "id": "BV1RXb86JEG3",
+      "bvid": "BV1RXb86JEG3",
+      "cid": 40982939973,
+      "owner_mid": 1744580599,
+      "title": "回到我们的黄金年代！2010年代百大扣篮合集！",
+      "date": "2026-08-17",
+      "pubdate": 1786968000,
+      "duration": 1474,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1RXb86JEG3/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40982939973,
+          "duration": 1474,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV1yLbh6eEg7",
@@ -3313,144 +3451,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-11T21:06:31+00:00"
-    },
-    {
-      "id": "BV18Cgm6yEUg",
-      "bvid": "BV18Cgm6yEUg",
-      "cid": 40209416969,
-      "owner_mid": 1744580599,
-      "title": "最好看的一届？重温2020全明星决胜第四节",
-      "date": "2026-07-23",
-      "pubdate": 1784790000,
-      "duration": 279,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV18Cgm6yEUg/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40209416969,
-          "duration": 279,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T21:06:31+00:00"
-    },
-    {
-      "id": "BV1zsgm6oEMj",
-      "bvid": "BV1zsgm6oEMj",
-      "cid": 40210336839,
-      "owner_mid": 1744580599,
-      "title": "首冠之路！斯蒂芬·库里2015季后赛精彩瞬间混剪",
-      "date": "2026-07-23",
-      "pubdate": 1784782800,
-      "duration": 632,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1zsgm6oEMj/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40210336839,
-          "duration": 632,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T21:06:31+00:00"
-    },
-    {
-      "id": "BV1oqK46WED2",
-      "bvid": "BV1oqK46WED2",
-      "cid": 40152597932,
-      "owner_mid": 1744580599,
-      "title": "詹姆斯39分三双Carry！回顾15年骑勇G2关键时刻！",
-      "date": "2026-07-21",
-      "pubdate": 1784631600,
-      "duration": 393,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1oqK46WED2/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40152597932,
-          "duration": 393,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T21:06:31+00:00"
-    },
-    {
-      "id": "BV1iLK26gEy4",
-      "bvid": "BV1iLK26gEy4",
-      "cid": 40117931145,
-      "owner_mid": 1744580599,
-      "title": "一球铺平马刺首次冠军之路｜埃利奥特绝境三分绝杀开拓者",
-      "date": "2026-07-20",
-      "pubdate": 1784538000,
-      "duration": 54,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1iLK26gEy4/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40117931145,
-          "duration": 54,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-12T08:17:31+00:00"
-    },
-    {
-      "id": "BV1z3KU6DEp2",
-      "bvid": "BV1z3KU6DEp2",
-      "cid": 40123698151,
-      "owner_mid": 1744580599,
-      "title": "甲骨文球馆拉开骑勇初代对决序幕｜15年总决赛G1关键时刻",
-      "date": "2026-07-20",
-      "pubdate": 1784534400,
-      "duration": 541,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1z3KU6DEp2/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40123698151,
-          "duration": 541,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-12T08:17:31+00:00"
-    },
-    {
-      "id": "BV14YK26ZELh",
-      "bvid": "BV14YK26ZELh",
-      "cid": 40116421295,
-      "owner_mid": 1744580599,
-      "title": "洗刷08总决赛的遗憾｜09年总决赛G1科比40分封神表演",
-      "date": "2026-07-20",
-      "pubdate": 1784530800,
-      "duration": 893,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV14YK26ZELh/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40116421295,
-          "duration": 893,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-12T08:17:31+00:00"
     }
   ]
 }
