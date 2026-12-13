@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:31:34+00:00",
+  "updated_at": "2026-12-13T19:17:42+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -1058,7 +1058,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-05T13:30:55+00:00"
+      "checked_at": "2026-12-13T19:17:42+00:00"
     },
     {
       "id": "BV1VzHh6YEL6",
@@ -1265,7 +1265,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-05T13:30:55+00:00"
+      "checked_at": "2026-12-13T19:17:42+00:00"
     },
     {
       "id": "BV1nWab6wE2B",
@@ -1958,6 +1958,29 @@
       "checked_at": "2026-12-09T18:04:39+00:00"
     },
     {
+      "id": "BV1Tp4f62E2H",
+      "bvid": "BV1Tp4f62E2H",
+      "cid": 41345680417,
+      "owner_mid": 1744580599,
+      "title": "风骚鬼魅的控球！盘点NBA“以假乱真”假动作名场面！",
+      "date": "2026-08-28",
+      "pubdate": 1787914800,
+      "duration": 653,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1Tp4f62E2H/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41345680417,
+          "duration": 653,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T19:17:42+00:00"
+    },
+    {
       "id": "BV1oC4f6wEiv",
       "bvid": "BV1oC4f6wEiv",
       "cid": 41344305862,
@@ -2004,6 +2027,29 @@
       "checked_at": "2026-12-09T18:04:39+00:00"
     },
     {
+      "id": "BV1BuhA6DEfb",
+      "bvid": "BV1BuhA6DEfb",
+      "cid": 41315601644,
+      "owner_mid": 1744580599,
+      "title": "快到不给你反应时间！盘点NBA高速进攻名场面！",
+      "date": "2026-08-27",
+      "pubdate": 1787832000,
+      "duration": 680,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1BuhA6DEfb/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41315601644,
+          "duration": 680,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T19:17:42+00:00"
+    },
+    {
       "id": "BV1FPhc6EEmn",
       "bvid": "BV1FPhc6EEmn",
       "cid": 41310749843,
@@ -2048,6 +2094,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-13T06:31:34+00:00"
+    },
+    {
+      "id": "BV1t58X6BEzt",
+      "bvid": "BV1t58X6BEzt",
+      "cid": 41273395473,
+      "owner_mid": 1744580599,
+      "title": "什么叫真正的“你防不住我”？无解犀利进攻合集",
+      "date": "2026-08-26",
+      "pubdate": 1787738400,
+      "duration": 695,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1t58X6BEzt/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41273395473,
+          "duration": 695,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T19:17:42+00:00"
     },
     {
       "id": "BV1YP8X6LELt",
@@ -2188,6 +2257,29 @@
       "checked_at": "2026-12-09T18:04:39+00:00"
     },
     {
+      "id": "BV1o88x6kET9",
+      "bvid": "BV1o88x6kET9",
+      "cid": 41175810655,
+      "owner_mid": 1744580599,
+      "title": "带着脑子打球！NBA赛场上那些“超级高球商”时刻",
+      "date": "2026-08-23",
+      "pubdate": 1787482800,
+      "duration": 646,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1o88x6kET9/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41175810655,
+          "duration": 646,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T19:17:42+00:00"
+    },
+    {
       "id": "BV1eR8s6qET1",
       "bvid": "BV1eR8s6qET1",
       "cid": 41176270993,
@@ -2280,6 +2372,29 @@
       "checked_at": "2026-12-09T18:04:39+00:00"
     },
     {
+      "id": "BV1HA8K68EbU",
+      "bvid": "BV1HA8K68EbU",
+      "cid": 41114602542,
+      "owner_mid": 1744580599,
+      "title": "极致的球感｜属于篮球独有的浪漫｜回顾NBA“杂耍”时刻",
+      "date": "2026-08-21",
+      "pubdate": 1787310000,
+      "duration": 670,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1HA8K68EbU/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41114602542,
+          "duration": 670,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T19:17:42+00:00"
+    },
+    {
       "id": "BV1vB8T6sE2E",
       "bvid": "BV1vB8T6sE2E",
       "cid": 41122005895,
@@ -2324,6 +2439,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-06T22:50:18+00:00"
+    },
+    {
+      "id": "BV1xHbZ6LEuz",
+      "bvid": "BV1xHbZ6LEuz",
+      "cid": 41082490013,
+      "owner_mid": 1744580599,
+      "title": "如你所见，NBA又发了一条你哥们的集锦",
+      "date": "2026-08-20",
+      "pubdate": 1787216400,
+      "duration": 603,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1xHbZ6LEuz/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41082490013,
+          "duration": 603,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-13T19:17:42+00:00"
     },
     {
       "id": "BV17b8j6pE9x",
@@ -3313,144 +3451,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-11T08:07:12+00:00"
-    },
-    {
-      "id": "BV1i2gd6yEWS",
-      "bvid": "BV1i2gd6yEWS",
-      "cid": 40331378692,
-      "owner_mid": 1744580599,
-      "title": "躺着投进！德文-布克极限后仰跳投绝杀对手！",
-      "date": "2026-07-27",
-      "pubdate": 1785124800,
-      "duration": 27,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1i2gd6yEWS/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40331378692,
-          "duration": 27,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T08:07:12+00:00"
-    },
-    {
-      "id": "BV1fe356vEz1",
-      "bvid": "BV1fe356vEz1",
-      "cid": 40302874272,
-      "owner_mid": 1744580599,
-      "title": "扣篮特辑：别只知道世纪之扣！卡特每赛季最佳扣篮盘点",
-      "date": "2026-07-26",
-      "pubdate": 1785063600,
-      "duration": 364,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1fe356vEz1/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40302874272,
-          "duration": 364,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T21:06:31+00:00"
-    },
-    {
-      "id": "BV1cG3L66ETW",
-      "bvid": "BV1cG3L66ETW",
-      "cid": 40302415036,
-      "owner_mid": 1744580599,
-      "title": "闪电侠从不减速！高燃回顾韦德生涯扣篮合集",
-      "date": "2026-07-26",
-      "pubdate": 1785052800,
-      "duration": 220,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1cG3L66ETW/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40302415036,
-          "duration": 220,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T21:06:31+00:00"
-    },
-    {
-      "id": "BV1Qm356dEfM",
-      "bvid": "BV1Qm356dEfM",
-      "cid": 40304314375,
-      "owner_mid": 1744580599,
-      "title": "扣篮特辑：对抗时间老人！詹姆斯40岁后最佳扣篮合集",
-      "date": "2026-07-26",
-      "pubdate": 1785049200,
-      "duration": 186,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1Qm356dEfM/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40304314375,
-          "duration": 186,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T21:06:31+00:00"
-    },
-    {
-      "id": "BV1cMgD6TELF",
-      "bvid": "BV1cMgD6TELF",
-      "cid": 40212368236,
-      "owner_mid": 1744580599,
-      "title": "天马行空！来看河村勇辉今年夏联又送出了多少精彩助攻",
-      "date": "2026-07-23",
-      "pubdate": 1784810700,
-      "duration": 88,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1cMgD6TELF/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40212368236,
-          "duration": 88,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T21:06:31+00:00"
-    },
-    {
-      "id": "BV1h6gm62Ejt",
-      "bvid": "BV1h6gm62Ejt",
-      "cid": 40209092363,
-      "owner_mid": 1744580599,
-      "title": "神迹！二年级迈克尔·乔丹季后赛爆砍63分创纪录",
-      "date": "2026-07-23",
-      "pubdate": 1784793600,
-      "duration": 2557,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1h6gm62Ejt/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40209092363,
-          "duration": 2557,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T21:06:31+00:00"
     }
   ]
 }
