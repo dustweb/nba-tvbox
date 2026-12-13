@@ -1,7 +1,275 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-13T04:12:18+08:00",
+  "updated_at": "2026-12-13T14:27:54+08:00",
   "items": [
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEQntKNnlHKooIeHuO4FFf261213.shtml",
+      "title": "[NBA]常规赛12月13日：魔术 VS 76人 马克西集锦",
+      "date": "2026-12-13",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/13/6fb9a9bdd24d4f3082428c85fe8fb5d3-66022599-1.jpg",
+      "kind": "highlight",
+      "duration": 22,
+      "checked_at": "2026-12-13T14:27:54+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEYOqbFjB88CTew3FDZrke261213.shtml",
+      "title": "[NBA]常规赛12月13日：魔术 VS 76人 贝恩集锦",
+      "date": "2026-12-13",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/13/a63dd805b6e44f8487a5230b52834123-66022553-1.jpg",
+      "kind": "highlight",
+      "duration": 29,
+      "checked_at": "2026-12-13T14:27:54+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDELAPH01TGKaWzWM2Q5saB261213.shtml",
+      "title": "[NBA]常规赛12月13日：魔术 VS 76人",
+      "date": "2026-12-13",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/13/427eae401a174131ba10f4dcc0e68d26-66022279-1.jpg",
+      "kind": "long",
+      "duration": 6786,
+      "checked_at": "2026-12-13T14:27:54+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDERaRpUhtHxPwryDuBf0Rb261213.shtml",
+      "title": "[NBA]常规赛12月13日：魔术 VS 76人 集锦",
+      "date": "2026-12-13",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/13/448264794ef1483787603364ac203fca-66022107-1.jpg",
+      "kind": "highlight",
+      "duration": 241,
+      "checked_at": "2026-12-13T14:27:54+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEoDyXddZxykHKDDYIozvz261213.shtml",
+      "title": "[NBA]常规赛12月13日：魔术 VS 76人 詹姆斯集锦",
+      "date": "2026-12-13",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/13/3bb92e1064ac45188256a1a80cfc9159-66021879-1.jpg",
+      "kind": "highlight",
+      "duration": 122,
+      "checked_at": "2026-12-13T14:27:54+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEIaveDnWNZgPi3YnjiGSa261213.shtml",
+      "title": "[NBA]常规赛12月13日：魔术 VS 76人 瓦格纳集锦",
+      "date": "2026-12-13",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/13/f7312045a3344871953ee83fb62f123d-66021609-1.jpg",
+      "kind": "highlight",
+      "duration": 137,
+      "checked_at": "2026-12-13T14:27:54+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEG9GZ3iA7ytyTTpXFRIuu261213.shtml",
+      "title": "[NBA]带队追分 詹姆斯后仰三分应声入网",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDECD6L980ZfnKETHyqP3wh261213.shtml",
+      "title": "[NBA]马克西抢断反击 埃奇库姆跟进暴扣得手",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEMJhNEV5ZjDZKpCX7CYW3261213.shtml",
+      "title": "[NBA]席尔瓦突破妙传 小卡特空接暴扣得手",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEEa3sWliGH9PVP6yJGnVB261213.shtml",
+      "title": "[NBA]技惊四座！埃奇库姆战斧劈扣打停魔术",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDExLQ5R0m3WvGOcu2mfoKE261213.shtml",
+      "title": "[NBA]常规赛12月11日：鹈鹕VS篮网 比赛回顾",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDE8N5EhhnE28FcKceuvje9261213.shtml",
+      "title": "[NBA]突施冷箭！詹姆斯弧顶三分应声入网",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEWNQyozzin3FguyxTubBK261213.shtml",
+      "title": "[NBA]常规赛12月11日：骑士VS热火 比赛回顾",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEQR8laNHRv3Tjv4MpxQUv261213.shtml",
+      "title": "[NBA]一挑三！詹姆斯快攻强势上篮打成2+1",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEnLny8aNs8XTBr2MF6Ic4261213.shtml",
+      "title": "[NBA]常规赛12月11日：猛龙VS雄鹿 比赛回顾",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEO10XV88DM9hFmx65SHDb261213.shtml",
+      "title": "[NBA]恩比德妙传 詹姆斯三分应声入网",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEXBRtEccBsUvmcyWRQjcH261213.shtml",
+      "title": "[NBA]瓦格纳神兵天降 补篮拿下两分",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEaBjo3bCDrOa72Yi8rxWT261213.shtml",
+      "title": "[NBA]詹姆斯硬解 强突瓦格纳上篮得手",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDE4OkWpCs912p278F2BRPL261213.shtml",
+      "title": "[NBA]詹姆斯再送妙传 巴洛篮下吃饼暴扣",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDESHCo4sMUIEwxp0NCGtqp261213.shtml",
+      "title": "[NBA]常规赛12月11日：开拓者VS独行侠 比赛回顾",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEX1M7k7sPbtCef8vWSAAj261213.shtml",
+      "title": "[NBA]波普妙传 巴洛快攻献单臂暴扣",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEBjbvkOngJzze34G4V2TC261213.shtml",
+      "title": "[NBA]马克西欧洲步闪过武切维奇挑篮得手",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEqkz0FvysLpHCXVa3945s261213.shtml",
+      "title": "[NBA]詹姆斯妙传 波普三分应声入网",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEd86y52d1ajxsgxI1mGk6261213.shtml",
+      "title": "[NBA]面对小卡特 詹姆斯后仰跳投命中",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEJk2SABqT0pL5W5K3TBLa261213.shtml",
+      "title": "[NBA]常规赛12月11日：公牛VS魔术 比赛回顾",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDExTLmGyeqQtWXhlDwO4sr261213.shtml",
+      "title": "[NBA]手感火热！贝恩干拔三分应声入网",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEhe6kauUbxyesDAR6oJ4f261213.shtml",
+      "title": "[NBA]势不可挡！贝恩后撤步三分打停76人",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDElpqNBepGqeP0UkCqjnsk261213.shtml",
+      "title": "[NBA]萨格斯妙传 瓦格纳快攻上篮得手",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDET8a0lVeACU1VcfenIp5V261213.shtml",
+      "title": "[NBA]詹姆斯击地妙传 巴洛跟进双手暴扣",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEVBmmF8aY4DuZwRbTJHgl261213.shtml",
+      "title": "[NBA]瓦格纳妙传 贝恩追身三分应声入网",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/13/VIDEt62yuMn2WkvJvM7i7JX4261213.shtml",
+      "title": "[NBA]常规赛12月11日：活塞 VS 76人 比赛回顾",
+      "date": "2026-12-13",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2026/12/12/VIDELlEmhUZ6cdjp8x9ZdSAt261212.shtml",
       "title": "[NBA]凯尔特人首次获得NBA杯冠军",
@@ -185,9 +453,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/12/12/041ecab6c08443af9dda94987109ab9e-65975301-1.jpg",
       "kind": "highlight",
       "duration": 80,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-12-13T04:12:18+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -198,9 +466,9 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/12/b813ad12c2f8490cad860e8b5bff4407-65975043-1.jpg",
       "kind": "highlight",
       "duration": 90,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-12-13T04:12:18+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -211,9 +479,9 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/12/6018e49938a04968b900b553c72bffb1-65974935-1.jpg",
       "kind": "highlight",
       "duration": 76,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-12-13T04:12:18+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -323,11 +591,10 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/09/b03abe4e3b394b18b1606b4bd85e9b91-65856243-1.jpg",
       "kind": "long",
       "duration": 6021,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-12T07:36:41+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-13T14:27:54+08:00",
       "duration_source": "official_metadata",
-      "failures": 3,
-      "last_error": "http_403"
+      "failures": 3
     },
     {
       "url": "https://sports.cctv.com/2026/12/09/VIDE6LR87S2mz18dJSdJpWxv261209.shtml",
@@ -654,9 +921,9 @@
       "kind": "long",
       "duration": 5739,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-12T05:30:01+08:00",
+      "checked_at": "2026-12-13T14:27:54+08:00",
       "duration_source": "official_metadata",
-      "failures": 5,
+      "failures": 6,
       "last_error": "http_403"
     },
     {
@@ -810,11 +1077,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/02/aca80dc92d1e4ffc97a3dab8d0af8a7c-65580077-1.jpg",
       "kind": "long",
       "duration": 5849,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-12T07:36:41+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-13T14:27:54+08:00",
       "duration_source": "official_metadata",
-      "failures": 9,
-      "last_error": "http_403"
+      "failures": 9
     },
     {
       "url": "https://sports.cctv.com/2026/12/02/VIDEsn3rySD4iSpPY3whP7Um261202.shtml",
@@ -1257,9 +1523,9 @@
       "kind": "long",
       "duration": 5554,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-12T05:30:01+08:00",
+      "checked_at": "2026-12-13T14:27:54+08:00",
       "duration_source": "official_metadata",
-      "failures": 12,
+      "failures": 13,
       "last_error": "http_403"
     },
     {
@@ -1683,11 +1949,10 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/11/22/724ab0ee30ce4b9bbe982c0208b7914e-65234457-1.jpg",
       "kind": "long",
       "duration": 5749,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-12T05:30:01+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-13T14:27:54+08:00",
       "duration_source": "official_metadata",
-      "failures": 12,
-      "last_error": "http_403"
+      "failures": 12
     },
     {
       "url": "https://sports.cctv.com/2026/11/22/VIDEuwzdTmgbt9QVZcqlBHUO261122.shtml",
@@ -1833,11 +2098,10 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/21/1a9188afc8414696ad7440bec4a2635e-65218337-1.jpg",
       "kind": "long",
       "duration": 5897,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-12T07:36:41+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-13T14:27:54+08:00",
       "duration_source": "official_metadata",
-      "failures": 12,
-      "last_error": "http_403"
+      "failures": 12
     },
     {
       "url": "https://sports.cctv.com/2026/11/21/VIDEgNKaugti1ZhbRRqqrsLy261121.shtml",
