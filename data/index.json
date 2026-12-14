@@ -1,7 +1,34 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-14T07:50:46+08:00",
+  "updated_at": "2026-12-14T22:14:26+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/14/VIDEC2fQ1Grbb2D7EKenzIYT261214.shtml",
+      "title": "[NBA]加兰极限拉杆领衔12月14日五佳球",
+      "date": "2026-12-14",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/14/e0c6d00416cf4d1092e1cbcd8993588d-66066123-1.jpg",
+      "kind": "top",
+      "duration": 69,
+      "checked_at": "2026-12-14T22:14:26+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/14/VIDEN4Vk2a3O0JbkuzDMq5KI261214.shtml",
+      "title": "[NBA]文班亚马有帮手 马刺完成大逆转",
+      "date": "2026-12-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/14/VIDELNgkQNFSRdjoJGMVw9YO261214.shtml",
+      "title": "[NBA]塔图姆单节20分 凯尔特人取得五连胜",
+      "date": "2026-12-14",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://sports.cctv.com/2026/12/13/VIDEQntKNnlHKooIeHuO4FFf261213.shtml",
       "title": "[NBA]常规赛12月13日：魔术 VS 76人 马克西集锦",
@@ -32,9 +59,9 @@
       "kind": "long",
       "duration": 6786,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-13T14:27:54+08:00",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
+      "failures": 2,
       "last_error": "http_403"
     },
     {
@@ -284,9 +311,9 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/13/f326b311daa14cc289af76a9e0a576e5-66018257-1.jpg",
       "kind": "highlight",
       "duration": 77,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-14T07:50:46+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/12/13/VIDEhMaCKySBuVBubdvuuSsT261213.shtml",
@@ -295,9 +322,9 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/13/6c4370afaf2d4780b9a2dbb95a63e8dc-66033899-1.jpg",
       "kind": "top",
       "duration": 67,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-14T07:50:46+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/12/13/VIDE90tTt64hpSdN4Xi673fV261213.shtml",
@@ -871,7 +898,7 @@
       "kind": "highlight",
       "duration": 180,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-09T12:50:01+08:00",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -883,7 +910,7 @@
       "kind": "highlight",
       "duration": 157,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-09T12:50:01+08:00",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -894,7 +921,7 @@
       "kind": "highlight",
       "duration": 181,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-09T12:50:01+08:00",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -937,7 +964,7 @@
       "kind": "highlight",
       "duration": 112,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-09T12:50:01+08:00",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -948,7 +975,7 @@
       "kind": "highlight",
       "duration": 96,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-09T12:50:01+08:00",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -959,9 +986,9 @@
       "kind": "long",
       "duration": 5739,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-13T14:27:54+08:00",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 6,
+      "failures": 7,
       "last_error": "http_403"
     },
     {
@@ -1484,11 +1511,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/4de5fbc34b6b4c6f91ad34b9b7d82bd1-65410131-1.jpg",
       "kind": "highlight",
       "duration": 102,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-09T12:50:01+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
-      "last_error": "http_403"
+      "failures": 2
     },
     {
       "url": "https://tv.cctv.com/2026/11/28/VIDEPM0tZdwg9tm35nR941Cy261128.shtml",
@@ -1562,9 +1588,9 @@
       "kind": "long",
       "duration": 5554,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-13T14:27:54+08:00",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 13,
+      "failures": 14,
       "last_error": "http_403"
     },
     {
@@ -1646,11 +1672,10 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/25/c91f51f36fd5413faf445a5eac9eb7ff-65292245-1.jpg",
       "kind": "highlight",
       "duration": 264,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-09T12:50:01+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://sports.cctv.com/2026/11/25/VIDE0FMbP92K9iBS0wIRkBch261125.shtml",
@@ -2139,7 +2164,7 @@
       "kind": "long",
       "duration": 5897,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-14T07:50:46+08:00",
+      "checked_at": "2026-12-14T22:14:26+08:00",
       "duration_source": "official_metadata",
       "failures": 12
     },
