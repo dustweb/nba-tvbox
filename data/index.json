@@ -1,7 +1,34 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-15T05:44:11+08:00",
+  "updated_at": "2026-12-15T19:31:26+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/15/VIDE70jZEnmsIiUVpoldTCqz261215.shtml",
+      "title": "[NBA]兰德尔压哨绝杀领衔12月15日NBA五佳球",
+      "date": "2026-12-15",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/15/067f964e4c72453db734ad5160dd388e-66112801-1.jpg",
+      "kind": "top",
+      "duration": 63,
+      "checked_at": "2026-12-15T19:31:26+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/15/VIDEGJhqRdY4EuuH9ZwWj8ZH261215.shtml",
+      "title": "[NBA]76人四连败交出东部榜首位置",
+      "date": "2026-12-15",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/15/VIDE7Thnx7mMQqNQW2ygalPu261215.shtml",
+      "title": "[NBA]三分球低迷 火箭不敌尼克斯",
+      "date": "2026-12-15",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2026/12/14/VIDEC2fQ1Grbb2D7EKenzIYT261214.shtml",
       "title": "[NBA]加兰极限拉杆领衔12月14日五佳球",
@@ -656,9 +683,9 @@
       "kind": "long",
       "duration": 6021,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-14T07:50:46+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 4,
+      "failures": 5,
       "last_error": "http_403"
     },
     {
@@ -999,7 +1026,7 @@
       "kind": "highlight",
       "duration": 179,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T05:08:21+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1010,7 +1037,7 @@
       "kind": "highlight",
       "duration": 213,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T05:08:21+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1021,7 +1048,7 @@
       "kind": "highlight",
       "duration": 126,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T05:08:21+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1143,9 +1170,9 @@
       "kind": "long",
       "duration": 5849,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-14T07:50:46+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 10,
+      "failures": 11,
       "last_error": "http_403"
     },
     {
@@ -1807,7 +1834,7 @@
       "kind": "highlight",
       "duration": 99,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T05:08:21+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1818,7 +1845,7 @@
       "kind": "highlight",
       "duration": 88,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T05:08:21+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1845,7 +1872,7 @@
       "kind": "highlight",
       "duration": 94,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T05:08:21+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1856,7 +1883,7 @@
       "kind": "highlight",
       "duration": 93,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T18:27:32+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1867,7 +1894,7 @@
       "kind": "highlight",
       "duration": 77,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T18:27:32+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2013,9 +2040,9 @@
       "kind": "long",
       "duration": 5749,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-14T07:50:46+08:00",
+      "checked_at": "2026-12-15T19:31:26+08:00",
       "duration_source": "official_metadata",
-      "failures": 13,
+      "failures": 14,
       "last_error": "http_403"
     },
     {
