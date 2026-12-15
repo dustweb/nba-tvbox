@@ -1,113 +1,113 @@
 {
-  "checked_at": "2026-12-14T06:33:53+00:00",
+  "checked_at": "2026-12-15T12:49:42+00:00",
   "status": "ok",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV15DaA6mE37",
+      "bvid": "BV11EYN63Edg",
       "status": "decode_ok",
-      "date": "2026-09-24",
+      "date": "2026-10-01",
       "kind": "other",
-      "duration": 1195,
+      "duration": 115,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV12Xhe6XE7M",
+      "bvid": "BV1RWYQ6WErG",
       "status": "decode_ok",
-      "date": "2026-09-21",
+      "date": "2026-09-12",
+      "kind": "other",
+      "duration": 404,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1XaJA62ED9",
+      "status": "decode_ok",
+      "date": "2026-06-14",
       "kind": "top",
-      "duration": 204,
+      "duration": 167,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1D6yTzPEEW",
+      "bvid": "BV1K5Ev6xE99",
       "status": "decode_ok",
-      "date": "2026-12-13",
-      "kind": "other",
-      "duration": 205,
+      "date": "2026-06-11",
+      "kind": "top",
+      "duration": 181,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1Cdkbz1EDZ",
+      "bvid": "BV1eNEj6UEKu",
       "status": "decode_ok",
-      "date": "2026-12-05",
+      "date": "2026-06-09",
+      "kind": "top",
+      "duration": 158,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1AzEF6HEG7",
+      "status": "decode_ok",
+      "date": "2026-06-04",
+      "kind": "top",
+      "duration": 86,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1vzeF6LEiC",
+      "status": "decode_ok",
+      "date": "2026-09-16",
       "kind": "highlight",
-      "duration": 114,
+      "duration": 412,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1hsk8zdEP3",
+      "bvid": "BV1NSej6CEPa",
       "status": "decode_ok",
-      "date": "2026-12-05",
-      "kind": "other",
-      "duration": 36,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1qS1AziE6i",
-      "status": "decode_ok",
-      "date": "2026-11-28",
-      "kind": "other",
-      "duration": 106,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1ZKyhzyEUU",
-      "status": "decode_ok",
-      "date": "2026-11-21",
+      "date": "2026-09-15",
       "kind": "highlight",
-      "duration": 656,
+      "duration": 519,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1Z8sb6rEro",
+      "bvid": "BV1VUYr64E7J",
       "status": "decode_ok",
-      "date": "2026-11-19",
-      "kind": "other",
-      "duration": 47,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1DznF6MEXG",
-      "status": "decode_ok",
-      "date": "2026-10-20",
-      "kind": "other",
-      "duration": 39,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV11Gpx6zEBT",
-      "status": "decode_ok",
-      "date": "2026-10-09",
-      "kind": "other",
-      "duration": 129,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV18JHz6EEZJ",
-      "status": "decode_ok",
-      "date": "2026-10-04",
-      "kind": "other",
-      "duration": 80,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV18wa46zEnK",
-      "status": "decode_ok",
-      "date": "2026-09-27",
+      "date": "2026-09-14",
       "kind": "highlight",
-      "duration": 1211,
+      "duration": 715,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1oTYe63Eog",
+      "status": "decode_ok",
+      "date": "2026-09-13",
+      "kind": "highlight",
+      "duration": 444,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1iHYQ6dEfo",
+      "status": "decode_ok",
+      "date": "2026-09-12",
+      "kind": "highlight",
+      "duration": 461,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1eBY56JEdT",
+      "status": "decode_ok",
+      "date": "2026-09-11",
+      "kind": "highlight",
+      "duration": 261,
       "parts": 1,
       "frames": 12
     }
@@ -125,7 +125,7 @@
       "type": "seasons_list",
       "id": 8218969,
       "name": "合集·十佳球",
-      "total": 58
+      "total": 60
     },
     {
       "type": "seasons_list",
@@ -179,7 +179,7 @@
       "type": "seasons_list",
       "id": 8704187,
       "name": "合集·库里专属频道",
-      "total": 15
+      "total": 16
     },
     {
       "type": "seasons_list",
@@ -274,28 +274,28 @@
       "count": 20
     },
     {
-      "name": "合集·杜兰特专属频道",
+      "name": "合集·科比专属频道",
       "page": 1,
       "status": "ok",
-      "count": 11
+      "count": 12
     },
     {
-      "name": "合集·詹姆斯专属频道",
-      "page": 2,
+      "name": "合集·75大专题片",
+      "page": 4,
       "status": "ok",
-      "count": 10
+      "count": 17
     }
   ],
-  "candidate_count": 154,
+  "candidate_count": 162,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
     "fragment": 4,
-    "top": 23,
-    "highlight": 71,
-    "other": 56
+    "top": 24,
+    "highlight": 84,
+    "other": 50
   },
-  "added": 10,
+  "added": 6,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 3,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:33:53+00:00",
+  "updated_at": "2026-12-15T12:49:42+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -1357,7 +1357,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-05T22:44:20+00:00"
+      "checked_at": "2026-12-15T12:49:42+00:00"
     },
     {
       "id": "BV1sHYN6uEGd",
@@ -1682,6 +1682,29 @@
       "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
+      "id": "BV1vzeF6LEiC",
+      "bvid": "BV1vzeF6LEiC",
+      "cid": 41935110263,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：利拉德｜波特兰的英雄岁月与Dame Time",
+      "date": "2026-09-16",
+      "pubdate": 1789531200,
+      "duration": 412,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1vzeF6LEiC/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41935110263,
+          "duration": 412,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-15T12:49:42+00:00"
+    },
+    {
       "id": "BV19hej6RE4b",
       "bvid": "BV19hej6RE4b",
       "cid": 41903524977,
@@ -1726,6 +1749,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-09T01:57:03+00:00"
+    },
+    {
+      "id": "BV1NSej6CEPa",
+      "bvid": "BV1NSej6CEPa",
+      "cid": 41903852270,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：雷吉-米勒｜绝杀乔丹的“弑神者”",
+      "date": "2026-09-15",
+      "pubdate": 1789444800,
+      "duration": 519,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1NSej6CEPa/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41903852270,
+          "duration": 519,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-15T12:49:42+00:00"
     },
     {
       "id": "BV1QVYr6nE3s",
@@ -1774,6 +1820,29 @@
       "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
+      "id": "BV1VUYr64E7J",
+      "bvid": "BV1VUYr64E7J",
+      "cid": 41874817331,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：阿伦·艾弗森 | 费城之魂，桀骜不驯的“答案”",
+      "date": "2026-09-14",
+      "pubdate": 1789358400,
+      "duration": 715,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1VUYr64E7J/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41874817331,
+          "duration": 715,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-15T12:49:42+00:00"
+    },
+    {
       "id": "BV13zYY6hE7k",
       "bvid": "BV13zYY6hE7k",
       "cid": 41846047582,
@@ -1818,6 +1887,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-08T05:11:51+00:00"
+    },
+    {
+      "id": "BV1oTYe63Eog",
+      "bvid": "BV1oTYe63Eog",
+      "cid": 41843622072,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：斯蒂芬-库里｜三分传奇铸就时代印记！",
+      "date": "2026-09-13",
+      "pubdate": 1789272000,
+      "duration": 444,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1oTYe63Eog/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41843622072,
+          "duration": 444,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-15T12:49:42+00:00"
     },
     {
       "id": "BV1W2YQ6BEfB",
@@ -1886,7 +1978,30 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-05T22:44:20+00:00"
+      "checked_at": "2026-12-15T12:49:42+00:00"
+    },
+    {
+      "id": "BV1iHYQ6dEfo",
+      "bvid": "BV1iHYQ6dEfo",
+      "cid": 41814200057,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：沙奎尔-奥尼尔 | 改写禁区秩序的内线巨擘！",
+      "date": "2026-09-12",
+      "pubdate": 1789187445,
+      "duration": 461,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1iHYQ6dEfo/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41814200057,
+          "duration": 461,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-15T12:49:42+00:00"
     },
     {
       "id": "BV1VZYV62ESw",
@@ -1956,6 +2071,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-08T05:11:51+00:00"
+    },
+    {
+      "id": "BV1eBY56JEdT",
+      "bvid": "BV1eBY56JEdT",
+      "cid": 41777562447,
+      "owner_mid": 1744580599,
+      "title": "NBA75大巨星：威利斯-里德｜纽约尼克斯传奇中锋！",
+      "date": "2026-09-11",
+      "pubdate": 1789099200,
+      "duration": 261,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1eBY56JEdT/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41777562447,
+          "duration": 261,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-15T12:49:42+00:00"
     },
     {
       "id": "BV1ZjYK6hEcH",
@@ -3307,144 +3445,6 @@
           "page": 1,
           "cid": 40581333995,
           "duration": 227,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-10T19:55:18+00:00"
-    },
-    {
-      "id": "BV1oJMQ6fELU",
-      "bvid": "BV1oJMQ6fELU",
-      "cid": 40548437733,
-      "owner_mid": 1744580599,
-      "title": "绝佳视野掌控全场！詹姆斯不看人传球合集！",
-      "date": "2026-08-03",
-      "pubdate": 1785758400,
-      "duration": 187,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1oJMQ6fELU/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40548437733,
-          "duration": 187,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-10T19:55:18+00:00"
-    },
-    {
-      "id": "BV1HuMQ6qEfx",
-      "bvid": "BV1HuMQ6qEfx",
-      "cid": 40551190320,
-      "owner_mid": 1744580599,
-      "title": "见证奇迹！盘点NBA历史最震撼的巅峰时刻！",
-      "date": "2026-08-03",
-      "pubdate": 1785754800,
-      "duration": 975,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1HuMQ6qEfx/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40551190320,
-          "duration": 975,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-10T19:55:18+00:00"
-    },
-    {
-      "id": "BV1NwMQ6GEYN",
-      "bvid": "BV1NwMQ6GEYN",
-      "cid": 40551385186,
-      "owner_mid": 1744580599,
-      "title": "赏心悦目的篮球艺术！18-19赛季神级团队配合集锦！",
-      "date": "2026-08-03",
-      "pubdate": 1785751200,
-      "duration": 359,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1NwMQ6GEYN/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40551385186,
-          "duration": 359,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-10T19:55:18+00:00"
-    },
-    {
-      "id": "BV1fk3X6CEyZ",
-      "bvid": "BV1fk3X6CEyZ",
-      "cid": 40520843339,
-      "owner_mid": 1744580599,
-      "title": "全是经典名场面！盘点NBA赛场那些伟大时刻",
-      "date": "2026-08-02",
-      "pubdate": 1785668400,
-      "duration": 1091,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1fk3X6CEyZ/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40520843339,
-          "duration": 1091,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-10T19:55:18+00:00"
-    },
-    {
-      "id": "BV1hL3D6sEnY",
-      "bvid": "BV1hL3D6sEnY",
-      "cid": 40517828936,
-      "owner_mid": 1744580599,
-      "title": "灵性十足！杨瀚森新秀赛季助攻集锦",
-      "date": "2026-08-02",
-      "pubdate": 1785664800,
-      "duration": 205,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1hL3D6sEnY/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40517828936,
-          "duration": 205,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-10T19:55:18+00:00"
-    },
-    {
-      "id": "BV1VUG36pETr",
-      "bvid": "BV1VUG36pETr",
-      "cid": 40493648311,
-      "owner_mid": 1744580599,
-      "title": "转给你兄弟，就说NBA官方发他的集锦了😂",
-      "date": "2026-08-01",
-      "pubdate": 1785582000,
-      "duration": 547,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1VUG36pETr/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40493648311,
-          "duration": 547,
           "frames": 12
         }
       ],
