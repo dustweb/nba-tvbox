@@ -1,7 +1,144 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-15T19:31:26+08:00",
+  "updated_at": "2026-12-16T13:58:27+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/16/VIDEDfLpzwZ4rFxnLojXzido261216.shtml",
+      "title": "[NBA]文班亚马39分 马刺客场胜骑士",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDESbKB4oKi4Elne5N8dD2T261216.shtml",
+      "title": "[NBA]常规赛12月16日：马刺VS骑士",
+      "date": "2026-12-16",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/16/18589f80e91f450bb6e5a2aca179bc9c-66145035-1.jpg",
+      "kind": "long",
+      "duration": 6325,
+      "checked_at": "2026-12-16T13:58:27+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDE084mqyzTXMsnCEkBjbkz261216.shtml",
+      "title": "[NBA]常规赛12月16日：马刺VS骑士 集锦",
+      "date": "2026-12-16",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/16/42e92badc3694b59b204bc4d8364add2-66145015-1.jpg",
+      "kind": "highlight",
+      "duration": 342,
+      "checked_at": "2026-12-16T13:58:27+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEtQWU1MiIfSSX2AdbTVTu261216.shtml",
+      "title": "[NBA]卡斯尔推进送篮下 文班亚马轻松扣篮",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEz0FwrGNTzx2C9ymgcNDG261216.shtml",
+      "title": "[NBA]常规赛12月16日：马刺VS骑士 卡斯尔集锦",
+      "date": "2026-12-16",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/16/4648dda327954753a71631439bc70991-66144809-1.jpg",
+      "kind": "highlight",
+      "duration": 65,
+      "checked_at": "2026-12-16T13:58:27+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEGFDLND3ibIKcGglpz3wW261216.shtml",
+      "title": "[NBA]常规赛12月16日：马刺VS骑士 哈登集锦",
+      "date": "2026-12-16",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/16/bd8b84bb89b04896aab7c93b243c023b-66144727-1.jpg",
+      "kind": "highlight",
+      "duration": 80,
+      "checked_at": "2026-12-16T13:58:27+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEAVjRQdFielwJGz9jhYb8261216.shtml",
+      "title": "[NBA]卡斯尔高抛吊内线 文班亚马高空挂扣",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEKC218Wn2jnXNK7rqyjqR261216.shtml",
+      "title": "[NBA]常规赛12月16日：马刺VS骑士 文班亚马集锦",
+      "date": "2026-12-16",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/16/9acc9ef75b6840c993d3bc3302536f02-66144281-1.jpg",
+      "kind": "highlight",
+      "duration": 135,
+      "checked_at": "2026-12-16T13:58:27+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDE3Km01abDWKVG8Vb1CTt3261216.shtml",
+      "title": "[NBA]卡斯尔突进送助攻 文班亚马空接砸扣",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEWdyhm3SoSqTE4nWJ292a261216.shtml",
+      "title": "[NBA]哈登佯攻送妙传 米切尔接球抛投得手",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEZv2CXTbs8sK3nrHSi5WU261216.shtml",
+      "title": "[NBA]文班亚马背运接后撤步 漂移三分命中",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEsBuBcI08SsI9t8KHP2Ji261216.shtml",
+      "title": "[NBA]哈登突破击地助攻 阿伦顺下单臂劈扣",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEXddBNjHV2pQLax07egzw261216.shtml",
+      "title": "[NBA]哈登右侧拉开单打 跳投三分打进3+1",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/16/VIDEBoFS2nwiYbbUeHoXq9ZD261216.shtml",
+      "title": "[NBA]卡斯尔突破送吊传 文班亚马跟进空接",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/16/VIDEvy3vM4YHVQhHNmnQsaNb261216.shtml",
+      "title": "[NBA]考沃德44分生涯得分新高 灰熊主场力克勇士",
+      "date": "2026-12-16",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2026/12/15/VIDE70jZEnmsIiUVpoldTCqz261215.shtml",
       "title": "[NBA]兰德尔压哨绝杀领衔12月15日NBA五佳球",
@@ -9,9 +146,9 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/15/067f964e4c72453db734ad5160dd388e-66112801-1.jpg",
       "kind": "top",
       "duration": 63,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-15T19:31:26+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/12/15/VIDEGJhqRdY4EuuH9ZwWj8ZH261215.shtml",
@@ -86,9 +223,9 @@
       "kind": "long",
       "duration": 6786,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-14T22:14:26+08:00",
+      "checked_at": "2026-12-16T13:58:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
+      "failures": 3,
       "last_error": "http_403"
     },
     {
@@ -376,11 +513,10 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/12/bdc7543da99b44faab0c68f1d3a2101e-65979219-1.jpg",
       "kind": "long",
       "duration": 5713,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-15T05:44:11+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-16T13:58:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 3,
-      "last_error": "http_403"
+      "failures": 3
     },
     {
       "url": "https://sports.cctv.com/2026/12/12/VIDEQ8LLoQfFVZNCBF1KbEa2261212.shtml",
@@ -1013,9 +1149,9 @@
       "kind": "long",
       "duration": 5739,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-14T22:14:26+08:00",
+      "checked_at": "2026-12-16T13:58:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 7,
+      "failures": 8,
       "last_error": "http_403"
     },
     {
@@ -1505,11 +1641,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/9fab21f0810143738a46d579672d2625-65411577-1.jpg",
       "kind": "long",
       "duration": 6179,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-15T05:44:11+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-16T13:58:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 14,
-      "last_error": "http_403"
+      "failures": 14
     },
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDE7bedwEdSkhcGEzUsfgHV261128.shtml",
@@ -1614,11 +1749,10 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/25/2d6c492f82ea4ad9b3d891b336bf9048-65292291-1.jpg",
       "kind": "long",
       "duration": 5554,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-14T22:14:26+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-16T13:58:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 14,
-      "last_error": "http_403"
+      "failures": 14
     },
     {
       "url": "https://tv.cctv.com/2026/11/25/VIDE5iDpQoCs3gjgLXTeeQJT261125.shtml",
@@ -1949,7 +2083,7 @@
       "kind": "top",
       "duration": 88,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T18:27:32+08:00",
+      "checked_at": "2026-12-16T13:58:27+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2189,11 +2323,10 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/11/21/1a9188afc8414696ad7440bec4a2635e-65218337-1.jpg",
       "kind": "long",
       "duration": 5897,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-15T05:44:11+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-16T13:58:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 13,
-      "last_error": "http_403"
+      "failures": 13
     },
     {
       "url": "https://sports.cctv.com/2026/11/21/VIDEgNKaugti1ZhbRRqqrsLy261121.shtml",
@@ -2591,50 +2724,6 @@
       "url": "https://tv.cctv.com/2026/11/16/VIDEIOLZDDk2fDHAwG7dTlJ6261116.shtml",
       "title": "[NBA]詹姆斯助攻里程碑 76人力克步行者",
       "date": "2026-11-16",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/15/VIDEj8lfhXzFRwFhpk3rTe3R261115.shtml",
-      "title": "[NBA]多名主力缺阵 骑士照样赢球",
-      "date": "2026-11-15",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/15/VIDE3QonGvHn48QqXq5wddnX261115.shtml",
-      "title": "[NBA]坎宁安“被雪藏” 活塞客场惨败",
-      "date": "2026-11-15",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/15/VIDECK78okFFl0957oM5Js27261115.shtml",
-      "title": "[NBA]伊森战斧暴扣领衔11月14日五佳球",
-      "date": "2026-11-15",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/15/d0f0ea2515ef4b63ad7b939d84848b65-65011977-1.jpg",
-      "kind": "top",
-      "duration": 75,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T13:54:57+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/15/VIDEIIcW2C8VO9pBRiGQwvil261115.shtml",
-      "title": "[NBA]有惊无险 开拓者拒绝国王逆转",
-      "date": "2026-11-15",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/15/VIDE6L6lzNUP8UmcYeQlj22W261115.shtml",
-      "title": "[NBA]快船主场一分险胜雷霆",
-      "date": "2026-11-15",
       "image": "",
       "kind": "other",
       "duration": 0

@@ -1,27 +1,27 @@
 {
-  "checked_at": "2026-12-15T11:31:18+00:00",
+  "checked_at": "2026-12-16T05:58:18+00:00",
   "status": "no_verified_media",
   "verified_mp4": 0,
   "categories": {},
   "counts": {
-    "completed_events": 23,
+    "completed_events": 17,
     "scoreboard_days_ok": 4,
-    "summaries_attempted": 10,
+    "summaries_attempted": 7,
     "eligible_candidates": 0
   },
   "scoreboard_days": {
+    "20261216": "ok",
     "20261215": "ok",
     "20261214": "ok",
-    "20261213": "ok",
-    "20261212": "ok"
+    "20261213": "ok"
   },
   "filter_reasons": {
-    "videos_seen": 90,
-    "explicit_access_restriction": 90
+    "videos_seen": 68,
+    "explicit_access_restriction": 68
   },
   "summary_schema": [
     {
-      "event_id": "401910104",
+      "event_id": "401910115",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -44,7 +44,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 7,
+      "videos_count": 8,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "event_id": "401910105",
+      "event_id": "401910102",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -87,7 +87,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 10,
+      "videos_count": 12,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "event_id": "401910106",
+      "event_id": "401910103",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -130,7 +130,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 10,
+      "videos_count": 11,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -150,9 +150,10 @@
       ]
     },
     {
-      "event_id": "401910107",
+      "event_id": "401910098",
       "summary_fields": [
         "againstTheSpread",
+        "article",
         "boxscore",
         "broadcasts",
         "format",
