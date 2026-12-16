@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-16T23:40:47+08:00",
+  "updated_at": "2026-12-17T01:17:21+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/16/VIDEDfLpzwZ4rFxnLojXzido261216.shtml",
@@ -521,10 +521,11 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/12/bdc7543da99b44faab0c68f1d3a2101e-65979219-1.jpg",
       "kind": "long",
       "duration": 5713,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata",
-      "failures": 3
+      "failures": 4,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/12/12/VIDEQ8LLoQfFVZNCBF1KbEa2261212.shtml",
@@ -1281,7 +1282,7 @@
       "kind": "highlight",
       "duration": 70,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T04:20:03+08:00",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1292,7 +1293,7 @@
       "kind": "highlight",
       "duration": 28,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T04:20:03+08:00",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1303,7 +1304,7 @@
       "kind": "highlight",
       "duration": 32,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T04:20:03+08:00",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1327,7 +1328,7 @@
       "kind": "highlight",
       "duration": 193,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T04:20:03+08:00",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1338,7 +1339,7 @@
       "kind": "highlight",
       "duration": 152,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T04:20:03+08:00",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1649,10 +1650,11 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/9fab21f0810143738a46d579672d2625-65411577-1.jpg",
       "kind": "long",
       "duration": 6179,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata",
-      "failures": 14
+      "failures": 15,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDE7bedwEdSkhcGEzUsfgHV261128.shtml",
@@ -1757,11 +1759,11 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/25/2d6c492f82ea4ad9b3d891b336bf9048-65292291-1.jpg",
       "kind": "long",
       "duration": 5554,
-      "probe_status": "unavailable",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata",
-      "failures": 15,
-      "last_error": "timeout"
+      "failures": 16,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/11/25/VIDE5iDpQoCs3gjgLXTeeQJT261125.shtml",
@@ -2333,7 +2335,7 @@
       "kind": "long",
       "duration": 5897,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata",
       "failures": 13
     },
@@ -2368,7 +2370,7 @@
       "kind": "highlight",
       "duration": 60,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-10T18:27:32+08:00",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2452,7 +2454,7 @@
       "kind": "top",
       "duration": 58,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T04:20:03+08:00",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2480,7 +2482,7 @@
       "kind": "top",
       "duration": 137,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T04:20:03+08:00",
+      "checked_at": "2026-12-17T01:17:21+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2678,61 +2680,6 @@
       "url": "https://tv.cctv.com/2026/11/17/VIDE4HBQgueMEpqFfk909zfR261117.shtml",
       "title": "[NBA]詹姆斯升至历史助攻榜第三 76人主场击退步行者",
       "date": "2026-11-17",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/16/VIDE9YBSAOoAClRSbXCugyff261116.shtml",
-      "title": "[NBA]詹姆斯助飞布朗领衔11月16日NBA五佳球",
-      "date": "2026-11-16",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/16/f4791a9a8c1b4e35804c53dcf21533d7-65114451-1.jpg",
-      "kind": "top",
-      "duration": 68,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T04:20:03+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/16/VIDENQAhnKoExZqocDtcfEEp261116.shtml",
-      "title": "[NBA]单节领先33分 凯尔特人创队史纪录",
-      "date": "2026-11-16",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/16/VIDE4mAjUZ1ubo2SxjH1nFXK261116.shtml",
-      "title": "[NBA]马刺胜爵士收获12连胜",
-      "date": "2026-11-16",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/16/VIDEjcsdGCNoZ9oBVxIvIuIq261116.shtml",
-      "title": "[NBA]字母哥花式传球领衔11月15日五佳球",
-      "date": "2026-11-16",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/16/7e3f7679201c46819a53973ca4253833-65095823-1.jpg",
-      "kind": "top",
-      "duration": 90,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-11T13:54:57+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/16/VIDEo1dAPCn1QX1Cnz4N5wze261116.shtml",
-      "title": "[NBA]公牛客场终结森林狼五连胜",
-      "date": "2026-11-16",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/16/VIDEIOLZDDk2fDHAwG7dTlJ6261116.shtml",
-      "title": "[NBA]詹姆斯助攻里程碑 76人力克步行者",
-      "date": "2026-11-16",
       "image": "",
       "kind": "other",
       "duration": 0
