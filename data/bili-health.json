@@ -1,113 +1,113 @@
 {
-  "checked_at": "2026-12-15T12:49:42+00:00",
+  "checked_at": "2026-12-16T00:33:23+00:00",
   "status": "ok",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV11EYN63Edg",
+      "bvid": "BV1U9bG6dE5W",
       "status": "decode_ok",
-      "date": "2026-10-01",
-      "kind": "other",
-      "duration": 115,
+      "date": "2026-09-08",
+      "kind": "highlight",
+      "duration": 352,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1RWYQ6WErG",
+      "bvid": "BV1QbtT6yELn",
       "status": "decode_ok",
-      "date": "2026-09-12",
-      "kind": "other",
-      "duration": 404,
+      "date": "2026-09-01",
+      "kind": "highlight",
+      "duration": 214,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1XaJA62ED9",
+      "bvid": "BV122Vn6BE2k",
       "status": "decode_ok",
-      "date": "2026-06-14",
+      "date": "2026-05-31",
       "kind": "top",
-      "duration": 167,
+      "duration": 95,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1K5Ev6xE99",
+      "bvid": "BV1a3Vb6vEFa",
       "status": "decode_ok",
-      "date": "2026-06-11",
+      "date": "2026-05-29",
       "kind": "top",
-      "duration": 181,
+      "duration": 77,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1eNEj6UEKu",
+      "bvid": "BV1oJMQ6fELU",
       "status": "decode_ok",
-      "date": "2026-06-09",
-      "kind": "top",
-      "duration": 158,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1AzEF6HEG7",
-      "status": "decode_ok",
-      "date": "2026-06-04",
-      "kind": "top",
-      "duration": 86,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1vzeF6LEiC",
-      "status": "decode_ok",
-      "date": "2026-09-16",
+      "date": "2026-08-03",
       "kind": "highlight",
-      "duration": 412,
+      "duration": 187,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1NSej6CEPa",
+      "bvid": "BV1HuMQ6qEfx",
       "status": "decode_ok",
-      "date": "2026-09-15",
+      "date": "2026-08-03",
       "kind": "highlight",
-      "duration": 519,
+      "duration": 975,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1VUYr64E7J",
+      "bvid": "BV1NwMQ6GEYN",
       "status": "decode_ok",
-      "date": "2026-09-14",
+      "date": "2026-08-03",
       "kind": "highlight",
-      "duration": 715,
+      "duration": 359,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1oTYe63Eog",
+      "bvid": "BV1fk3X6CEyZ",
       "status": "decode_ok",
-      "date": "2026-09-13",
+      "date": "2026-08-02",
       "kind": "highlight",
-      "duration": 444,
+      "duration": 1091,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1iHYQ6dEfo",
+      "bvid": "BV1hL3D6sEnY",
       "status": "decode_ok",
-      "date": "2026-09-12",
+      "date": "2026-08-02",
       "kind": "highlight",
-      "duration": 461,
+      "duration": 205,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1eBY56JEdT",
+      "bvid": "BV1VUG36pETr",
       "status": "decode_ok",
-      "date": "2026-09-11",
+      "date": "2026-08-01",
       "kind": "highlight",
-      "duration": 261,
+      "duration": 547,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1gDGu6VEEg",
+      "status": "decode_ok",
+      "date": "2026-08-01",
+      "kind": "highlight",
+      "duration": 35,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1xyGc6LEkJ",
+      "status": "decode_ok",
+      "date": "2026-07-31",
+      "kind": "highlight",
+      "duration": 599,
       "parts": 1,
       "frames": 12
     }
@@ -274,28 +274,28 @@
       "count": 20
     },
     {
-      "name": "合集·科比专属频道",
+      "name": "0基础篮球教学",
       "page": 1,
       "status": "ok",
-      "count": 12
+      "count": 9
     },
     {
-      "name": "合集·75大专题片",
-      "page": 4,
+      "name": "合集·慢调美学",
+      "page": 1,
       "status": "ok",
-      "count": 17
+      "count": 5
     }
   ],
-  "candidate_count": 162,
+  "candidate_count": 142,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
     "fragment": 4,
-    "top": 24,
-    "highlight": 84,
-    "other": 50
+    "top": 23,
+    "highlight": 68,
+    "other": 47
   },
-  "added": 6,
+  "added": 0,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 3,
