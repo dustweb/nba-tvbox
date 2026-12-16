@@ -1,17 +1,18 @@
 {
-  "updated_at": "2026-12-16T13:58:27+08:00",
+  "updated_at": "2026-12-16T23:40:47+08:00",
   "catalogue": "ok",
-  "total": 295,
+  "total": 296,
   "categories": {
-    "other": 188,
+    "other": 189,
     "long": 10,
     "highlight": 77,
     "top": 20
   },
   "probe_status": {
-    "untested": 188,
+    "untested": 189,
     "manifest_unavailable": 9,
-    "not_rechecked": 98
+    "not_rechecked": 97,
+    "unavailable": 1
   },
   "attempts_this_run": 12,
   "known_duration": 107,
