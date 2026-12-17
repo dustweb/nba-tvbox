@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-17T21:11:31+08:00",
+  "updated_at": "2026-12-18T03:03:27+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/17/VIDEATft2rxEEtfRwSRqphMd261217.shtml",
@@ -13,6 +13,25 @@
     {
       "url": "https://tv.cctv.com/2026/12/17/VIDEW9d89pdDdjvk9EbN2MzD261217.shtml",
       "title": "[NBA]东契奇单节31分 湖人取得两连胜",
+      "date": "2026-12-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/17/VIDEMX9VY7dfyZaH3xnbHaq1261217.shtml",
+      "title": "[NBA]托平胯下换手暴扣领衔NBA十佳球",
+      "date": "2026-12-17",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/17/6eddf285ca4e4179a0ce5a3816135392-66211125-1.jpg",
+      "kind": "top",
+      "duration": 113,
+      "checked_at": "2026-12-18T03:03:27+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/17/VIDExBV2fsxE7IAZAFMCgH4G261217.shtml",
+      "title": "[NBA]巴恩斯伤退 马刺客场战胜猛龙",
       "date": "2026-12-17",
       "image": "",
       "kind": "other",
@@ -376,7 +395,7 @@
       "kind": "highlight",
       "duration": 84,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-14T03:34:23+08:00",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -419,7 +438,7 @@
       "kind": "highlight",
       "duration": 77,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-14T03:34:23+08:00",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -462,7 +481,7 @@
       "kind": "highlight",
       "duration": 80,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-14T03:34:23+08:00",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -513,7 +532,7 @@
       "kind": "highlight",
       "duration": 77,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-14T07:50:46+08:00",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -524,7 +543,7 @@
       "kind": "top",
       "duration": 67,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-14T07:50:46+08:00",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -550,11 +569,10 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/12/bdc7543da99b44faab0c68f1d3a2101e-65979219-1.jpg",
       "kind": "long",
       "duration": 5713,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-17T01:17:21+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 4,
-      "last_error": "http_403"
+      "failures": 4
     },
     {
       "url": "https://sports.cctv.com/2026/12/12/VIDEQ8LLoQfFVZNCBF1KbEa2261212.shtml",
@@ -854,9 +872,9 @@
       "kind": "long",
       "duration": 6021,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 6,
+      "failures": 7,
       "last_error": "http_403"
     },
     {
@@ -1345,9 +1363,9 @@
       "kind": "long",
       "duration": 5849,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 12,
+      "failures": 13,
       "last_error": "http_403"
     },
     {
@@ -1681,11 +1699,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/9fab21f0810143738a46d579672d2625-65411577-1.jpg",
       "kind": "long",
       "duration": 6179,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-17T01:17:21+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 15,
-      "last_error": "http_403"
+      "failures": 15
     },
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDE7bedwEdSkhcGEzUsfgHV261128.shtml",
@@ -1790,11 +1807,10 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/11/25/2d6c492f82ea4ad9b3d891b336bf9048-65292291-1.jpg",
       "kind": "long",
       "duration": 5554,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-17T01:17:21+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 16,
-      "last_error": "http_403"
+      "failures": 16
     },
     {
       "url": "https://tv.cctv.com/2026/11/25/VIDE5iDpQoCs3gjgLXTeeQJT261125.shtml",
@@ -2219,9 +2235,9 @@
       "kind": "long",
       "duration": 5749,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "checked_at": "2026-12-18T03:03:27+08:00",
       "duration_source": "official_metadata",
-      "failures": 15,
+      "failures": 16,
       "last_error": "http_403"
     },
     {
@@ -2640,83 +2656,6 @@
       "url": "https://tv.cctv.com/2026/11/18/VIDEQAxPPLX04hMCkzZi3PdD261118.shtml",
       "title": "[NBA]米切尔末节20分 骑士击退公牛",
       "date": "2026-11-18",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/17/VIDEuo7MOXI2Sm8pxOc5g8Kl261117.shtml",
-      "title": "[NBA]阿德托昆博和文班亚马当选NBA上周最佳",
-      "date": "2026-11-17",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/17/VIDEpPNRYnhcZPPxVqTbCWIH261117.shtml",
-      "title": "[NBA]八人得分上双 热队战胜火箭",
-      "date": "2026-11-17",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/17/VIDERHTnEjf6woRoTWxUSik0261117.shtml",
-      "title": "[NBA]伦德伯格隔扣领衔11月17日NBA五佳球",
-      "date": "2026-11-17",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/17/1551361f3f8b405d9c47ea5d7af48d10-65160871-1.jpg",
-      "kind": "top",
-      "duration": 66,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-17T08:08:35+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/17/VIDE13p3wKxyxzOnISDVuHOF261117.shtml",
-      "title": "[NBA]不敌魔术 凯尔特人主场输球",
-      "date": "2026-11-17",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/17/VIDE4veaM0KV4gfLx8eFw96u261117.shtml",
-      "title": "[NBA]两人交出赛季新高 76人客场破“网”",
-      "date": "2026-11-17",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/17/VIDE1qZhKWACsvYRTauKJTR3261117.shtml",
-      "title": "[NBA]亚历山大37分 雷霆大胜国王止连败",
-      "date": "2026-11-17",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/17/VIDEwmT5qU1NXKxIh1FipEIB261117.shtml",
-      "title": "[NBA]尼克斯加时险胜猛龙",
-      "date": "2026-11-17",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/17/VIDEo7GmVQ45bZtUzivZyyC4261117.shtml",
-      "title": "[NBA]东契奇43分 湖人拒绝被翻盘",
-      "date": "2026-11-17",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/17/VIDE4HBQgueMEpqFfk909zfR261117.shtml",
-      "title": "[NBA]詹姆斯升至历史助攻榜第三 76人主场击退步行者",
-      "date": "2026-11-17",
       "image": "",
       "kind": "other",
       "duration": 0
