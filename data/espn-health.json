@@ -1,69 +1,20 @@
 {
-  "checked_at": "2026-12-16T17:17:18+00:00",
+  "checked_at": "2026-12-17T00:08:32+00:00",
   "status": "no_verified_media",
   "verified_mp4": 0,
   "categories": {},
   "counts": {
-    "completed_events": 18,
-    "scoreboard_days_ok": 4,
-    "summaries_attempted": 1,
-    "eligible_candidates": 0
+    "completed_events": 12,
+    "scoreboard_days_ok": 4
   },
   "scoreboard_days": {
+    "20261217": "ok",
     "20261216": "ok",
     "20261215": "ok",
-    "20261214": "ok",
-    "20261213": "ok"
+    "20261214": "ok"
   },
-  "filter_reasons": {
-    "videos_seen": 15,
-    "explicit_access_restriction": 15
-  },
-  "summary_schema": [
-    {
-      "event_id": "401910114",
-      "summary_fields": [
-        "againstTheSpread",
-        "article",
-        "boxscore",
-        "broadcasts",
-        "format",
-        "gameInfo",
-        "header",
-        "injuries",
-        "leaders",
-        "meta",
-        "news",
-        "odds",
-        "pickcenter",
-        "plays",
-        "seasonseries",
-        "standings",
-        "videos",
-        "wallclockAvailable",
-        "winprobability"
-      ],
-      "videos_type": "list",
-      "videos_count": 15,
-      "first_video_fields": [
-        "ad",
-        "cerebroId",
-        "description",
-        "deviceRestrictions",
-        "duration",
-        "geoRestrictions",
-        "headline",
-        "id",
-        "lastModified",
-        "links",
-        "originalPublishDate",
-        "source",
-        "thumbnail",
-        "timeRestrictions",
-        "tracking"
-      ]
-    }
-  ],
+  "filter_reasons": {},
+  "summary_schema": [],
   "decode_sample": "not_requested",
   "note": "MP4 header and optional short decode are cloud checks, not TV acceptance."
 }
