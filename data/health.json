@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-17T08:08:35+08:00",
+  "updated_at": "2026-12-17T13:57:02+08:00",
   "catalogue": "ok",
-  "total": 290,
+  "total": 292,
   "categories": {
-    "other": 185,
+    "other": 186,
     "long": 10,
     "highlight": 77,
-    "top": 18
+    "top": 19
   },
   "probe_status": {
-    "untested": 185,
-    "manifest_unavailable": 15,
-    "not_rechecked": 90
+    "untested": 186,
+    "manifest_unavailable": 18,
+    "not_rechecked": 88
   },
   "attempts_this_run": 12,
-  "known_duration": 105,
+  "known_duration": 106,
   "note": "Manifest availability is not device playback confirmation."
 }

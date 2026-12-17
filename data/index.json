@@ -1,7 +1,15 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-17T08:08:35+08:00",
+  "updated_at": "2026-12-17T13:57:02+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/17/VIDEATft2rxEEtfRwSRqphMd261217.shtml",
+      "title": "[NBA]文班亚马39分 马刺客场胜骑士",
+      "date": "2026-12-17",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2026/12/16/VIDEDfLpzwZ4rFxnLojXzido261216.shtml",
       "title": "[NBA]文班亚马39分 马刺客场胜骑士",
@@ -146,6 +154,19 @@
       "image": "",
       "kind": "other",
       "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/16/VIDEWEArhjxGtQeXISzqK5vj261216.shtml",
+      "title": "[NBA]文班亚马写意三分领衔12月16日NBA五佳球",
+      "date": "2026-12-16",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/16/d1852a40ad7d429987d030667aa2845f-66165683-1.jpg",
+      "kind": "top",
+      "duration": 91,
+      "checked_at": "2026-12-17T13:57:02+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/12/15/VIDE70jZEnmsIiUVpoldTCqz261215.shtml",
@@ -535,7 +556,7 @@
       "kind": "highlight",
       "duration": 82,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T22:51:21+08:00",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -546,7 +567,7 @@
       "kind": "highlight",
       "duration": 63,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T22:51:21+08:00",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -557,7 +578,7 @@
       "kind": "highlight",
       "duration": 42,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T22:51:21+08:00",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -568,7 +589,7 @@
       "kind": "highlight",
       "duration": 127,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T22:51:21+08:00",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -579,7 +600,7 @@
       "kind": "highlight",
       "duration": 185,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T22:51:21+08:00",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -590,7 +611,7 @@
       "kind": "highlight",
       "duration": 91,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T22:51:21+08:00",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -617,7 +638,7 @@
       "kind": "highlight",
       "duration": 128,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T22:51:21+08:00",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -970,9 +991,11 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/12/07/f5c13cc4901d41a29418318f13fd89d9-65784015-1.jpg",
       "kind": "top",
       "duration": 73,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T07:36:41+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-17T13:57:02+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/12/07/VIDETwsh08gCEssXp6zr7Q8B261207.shtml",
@@ -1588,10 +1611,11 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/b5c44a24dafe4bf78733c3d5cc8c5840-65410301-1.jpg",
       "kind": "highlight",
       "duration": 179,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T07:36:41+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata",
-      "failures": 2
+      "failures": 3,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDEYAXH5ZkrgG23MRfwqiQe261128.shtml",
@@ -1706,7 +1730,7 @@
       "kind": "top",
       "duration": 164,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T07:36:41+08:00",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -1734,7 +1758,7 @@
       "kind": "top",
       "duration": 76,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-12T07:36:41+08:00",
+      "checked_at": "2026-12-17T13:57:02+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
