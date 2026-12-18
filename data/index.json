@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-18T18:50:25+08:00",
+  "updated_at": "2026-12-18T20:52:03+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/18/VIDE7SeNuz71sFcTCswgiMba261218.shtml",
@@ -34,6 +34,41 @@
     {
       "url": "https://tv.cctv.com/2026/12/18/VIDE5hVpZDPlvoCtnapotdYB261218.shtml",
       "title": "[NBA]弗拉格全面表现 独行侠战胜网队",
+      "date": "2026-12-18",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/18/VIDEbL7WuxD7c5iCDtzfA6LF261218.shtml",
+      "title": "[NBA]马克西天外飞仙领衔12月18日NBA五佳球",
+      "date": "2026-12-18",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/18/054785c272de4e238db9901b2166812d-66249211-1.jpg",
+      "kind": "top",
+      "duration": 77,
+      "checked_at": "2026-12-18T20:52:03+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/18/VIDEsHVakbnVDMXV8e3ZpHpY261218.shtml",
+      "title": "[NBA]掘金新援未出战 遭遇鹰队大逆转",
+      "date": "2026-12-18",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/18/VIDEuqr8jaudR98ARHWL7DV5261218.shtml",
+      "title": "[NBA]76人结束四连败",
+      "date": "2026-12-18",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/18/VIDEQ62eHhWA3VCQbnWb1zQh261218.shtml",
+      "title": "[NBA]2027NBA中国赛正式定档",
       "date": "2026-12-18",
       "image": "",
       "kind": "other",
@@ -90,9 +125,9 @@
       "kind": "long",
       "duration": 6325,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-17T19:17:33+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
+      "failures": 3,
       "last_error": "http_403"
     },
     {
@@ -133,7 +168,7 @@
       "kind": "highlight",
       "duration": 80,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T13:58:27+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -152,7 +187,7 @@
       "kind": "highlight",
       "duration": 135,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T13:58:27+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -318,9 +353,9 @@
       "kind": "long",
       "duration": 6786,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-17T19:17:33+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata",
-      "failures": 4,
+      "failures": 5,
       "last_error": "http_403"
     },
     {
@@ -1244,9 +1279,9 @@
       "kind": "long",
       "duration": 5739,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-17T19:17:33+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata",
-      "failures": 9,
+      "failures": 10,
       "last_error": "http_403"
     },
     {
@@ -2191,7 +2226,7 @@
       "kind": "top",
       "duration": 88,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T13:58:27+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2295,7 +2330,7 @@
       "kind": "highlight",
       "duration": 305,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2306,7 +2341,7 @@
       "kind": "highlight",
       "duration": 72,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2317,7 +2352,7 @@
       "kind": "highlight",
       "duration": 137,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2445,7 +2480,7 @@
       "kind": "highlight",
       "duration": 255,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2456,7 +2491,7 @@
       "kind": "highlight",
       "duration": 117,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-16T23:40:47+08:00",
+      "checked_at": "2026-12-18T20:52:03+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
