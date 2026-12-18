@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-18T20:52:03+08:00",
+  "updated_at": "2026-12-19T02:57:40+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/18/VIDE7SeNuz71sFcTCswgiMba261218.shtml",
@@ -46,9 +46,9 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/18/054785c272de4e238db9901b2166812d-66249211-1.jpg",
       "kind": "top",
       "duration": 77,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-18T20:52:03+08:00",
-      "duration_source": "official_metadata",
-      "probe_status": "not_rechecked"
+      "duration_source": "official_metadata"
     },
     {
       "url": "https://tv.cctv.com/2026/12/18/VIDEsHVakbnVDMXV8e3ZpHpY261218.shtml",
@@ -73,6 +73,19 @@
       "image": "",
       "kind": "other",
       "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/18/VIDELEaN81W8cMvQ58AaaBT2261218.shtml",
+      "title": "[NBA]马克西天外飞仙领衔12月18日NBA十佳球",
+      "date": "2026-12-18",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/18/9cb37b2eb406437780835b0861a00f3b-66253167-1.jpg",
+      "kind": "top",
+      "duration": 171,
+      "checked_at": "2026-12-19T02:57:40+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/12/17/VIDEATft2rxEEtfRwSRqphMd261217.shtml",
@@ -1063,7 +1076,7 @@
       "kind": "top",
       "duration": 81,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T08:08:35+08:00",
+      "checked_at": "2026-12-19T02:57:40+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1342,11 +1355,10 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/12/03/ee843ee104084ab3abd0a77a494a3427-65609823-1.jpg",
       "kind": "top",
       "duration": 68,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-17T08:08:35+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-19T02:57:40+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://tv.cctv.com/2026/12/03/VIDEoHqO8MigZsoiqkUHAFNP261203.shtml",
@@ -1380,7 +1392,7 @@
       "kind": "top",
       "duration": 80,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T08:08:35+08:00",
+      "checked_at": "2026-12-19T02:57:40+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1406,9 +1418,11 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/02/d09501e22d824432bdecc112d93d7004-65580545-1.jpg",
       "kind": "highlight",
       "duration": 70,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T01:17:21+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-19T02:57:40+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/12/02/VIDEC0PkPuEHmEgOH8Uk3BSc261202.shtml",
@@ -1417,9 +1431,11 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/12/02/8a1a9f6a3bf94aabb8ebe359d2754432-65580481-1.jpg",
       "kind": "highlight",
       "duration": 28,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T01:17:21+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-19T02:57:40+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/12/02/VIDEJdkuc4T5xC0ZVuAu6qw4261202.shtml",
@@ -1429,7 +1445,7 @@
       "kind": "highlight",
       "duration": 32,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T01:17:21+08:00",
+      "checked_at": "2026-12-19T02:57:40+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1453,7 +1469,7 @@
       "kind": "highlight",
       "duration": 193,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T01:17:21+08:00",
+      "checked_at": "2026-12-19T02:57:40+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1464,7 +1480,7 @@
       "kind": "highlight",
       "duration": 152,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T01:17:21+08:00",
+      "checked_at": "2026-12-19T02:57:40+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2503,7 +2519,7 @@
       "kind": "highlight",
       "duration": 60,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T01:17:21+08:00",
+      "checked_at": "2026-12-19T02:57:40+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2587,7 +2603,7 @@
       "kind": "top",
       "duration": 58,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T01:17:21+08:00",
+      "checked_at": "2026-12-19T02:57:40+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2615,7 +2631,7 @@
       "kind": "top",
       "duration": 137,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T01:17:21+08:00",
+      "checked_at": "2026-12-19T02:57:40+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2666,78 +2682,6 @@
       "url": "https://tv.cctv.com/2026/11/19/VIDEu4BIGA0Ec9O57Ine5HDj261119.shtml",
       "title": "[NBA]命中率赛季新低 湖人结束九连胜",
       "date": "2026-11-19",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/18/VIDEkh12vCwigDqLJtri6qRs261118.shtml",
-      "title": "[NBA]莱尔斯只手遮天领衔11月18日NBA十佳球",
-      "date": "2026-11-18",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/11/18/7b103d78b8704fbea40f4a6fba41b6be-65174779-1.jpg",
-      "kind": "top",
-      "duration": 151,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T21:11:31+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/18/VIDEBq7WU3wku8px7a1daHFo261118.shtml",
-      "title": "[NBA]莱尔斯只手遮天领衔11月18日NBA五佳球",
-      "date": "2026-11-18",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/18/98cfb41bbb0f494cb0b12b5ea6fc5ada-65173059-1.jpg",
-      "kind": "top",
-      "duration": 76,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T07:39:40+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/18/VIDEDOXRlZS3uGROrI921SgX261118.shtml",
-      "title": "[NBA]坎宁安27分 活塞终结马刺12连胜",
-      "date": "2026-11-18",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/18/VIDEiCv67ROAOugmsQ813Ov2261118.shtml",
-      "title": "[NBA]格兰姆斯创新高 湖人加时胜黄蜂",
-      "date": "2026-11-18",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/18/VIDEqyphyjWy6Q6p2wINd2LP261118.shtml",
-      "title": "[NBA]森林狼一分险胜 开拓者背靠背连败",
-      "date": "2026-11-18",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/18/VIDEbCWBdIg9IM7NzpSvDCe3261118.shtml",
-      "title": "[NBA]海兰德顶开防守 空位三分手起刀落",
-      "date": "2026-11-18",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/18/VIDEsGytjHooo4QzmFC2liCu261118.shtml",
-      "title": "[NBA]勇士不敌鹈鹕 苦吞三连败",
-      "date": "2026-11-18",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/18/VIDEQAxPPLX04hMCkzZi3PdD261118.shtml",
-      "title": "[NBA]米切尔末节20分 骑士击退公牛",
-      "date": "2026-11-18",
       "image": "",
       "kind": "other",
       "duration": 0
