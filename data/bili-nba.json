@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:39:18+00:00",
+  "updated_at": "2026-12-18T10:40:20+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -736,7 +736,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-06T13:44:11+00:00"
+      "checked_at": "2026-12-18T10:40:20+00:00"
     },
     {
       "id": "BV1CQso6cE7x",
@@ -805,7 +805,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-06T13:44:11+00:00"
+      "checked_at": "2026-12-18T10:40:20+00:00"
     },
     {
       "id": "BV16RHP6qEd4",
@@ -2188,6 +2188,52 @@
       "checked_at": "2026-12-16T00:33:23+00:00"
     },
     {
+      "id": "BV1mUbJ6GEzA",
+      "bvid": "BV1mUbJ6GEzA",
+      "cid": 41629058820,
+      "owner_mid": 1744580599,
+      "title": "NBA特笑：库里之歌 | 狂拽酷炫三分球，让你膜拜没理由！",
+      "date": "2026-09-06",
+      "pubdate": 1788696000,
+      "duration": 35,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1mUbJ6GEzA/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41629058820,
+          "duration": 35,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-18T10:40:20+00:00"
+    },
+    {
+      "id": "BV1D6t16SETC",
+      "bvid": "BV1D6t16SETC",
+      "cid": 41597210122,
+      "owner_mid": 1744580599,
+      "title": "大风吹来了____？芬森&老詹那些年的爱恨情仇！",
+      "date": "2026-09-05",
+      "pubdate": 1788609600,
+      "duration": 38,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1D6t16SETC/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41597210122,
+          "duration": 38,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-18T10:40:20+00:00"
+    },
+    {
       "id": "BV1QbtT6yELn",
       "bvid": "BV1QbtT6yELn",
       "cid": 41479309254,
@@ -3399,52 +3445,6 @@
           "page": 1,
           "cid": 40605978006,
           "duration": 40,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-10T19:55:18+00:00"
-    },
-    {
-      "id": "BV1v1Mr6wEGU",
-      "bvid": "BV1v1Mr6wEGU",
-      "cid": 40607088821,
-      "owner_mid": 1744580599,
-      "title": "控场大师！保罗生涯助攻名场面混剪",
-      "date": "2026-08-05",
-      "pubdate": 1785924000,
-      "duration": 75,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1v1Mr6wEGU/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40607088821,
-          "duration": 75,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-12T08:17:31+00:00"
-    },
-    {
-      "id": "BV1iquF6nEeq",
-      "bvid": "BV1iquF6nEeq",
-      "cid": 40578123916,
-      "owner_mid": 1744580599,
-      "title": "把技巧演绎成视觉享受｜NBA“丝滑到没朋友”时刻",
-      "date": "2026-08-04",
-      "pubdate": 1785841200,
-      "duration": 658,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1iquF6nEeq/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40578123916,
-          "duration": 658,
           "frames": 12
         }
       ],
