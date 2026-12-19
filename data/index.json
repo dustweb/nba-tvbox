@@ -1,7 +1,276 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-19T07:43:48+08:00",
+  "updated_at": "2026-12-19T13:17:43+08:00",
   "items": [
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDENPt0mItJRDBhXITe8TAn261219.shtml",
+      "title": "[NBA]常规赛12月19日：火箭VS灰熊",
+      "date": "2026-12-19",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/19/8eebfb8df99842599b42e8b3b01d8c77-66257565-1.jpg",
+      "kind": "long",
+      "duration": 5552,
+      "checked_at": "2026-12-19T13:17:43+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEnKTjgzMAUvhH9GXWudPU261219.shtml",
+      "title": "[NBA]常规赛12月19日：火箭VS灰熊 阿门·汤普森集锦",
+      "date": "2026-12-19",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/19/8f8babcdb0e24007b14692e1c39d26c2-66257579-1.jpg",
+      "kind": "highlight",
+      "duration": 40,
+      "checked_at": "2026-12-19T13:17:43+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDE1MTGJM1p4FzX5kXDJcl6261219.shtml",
+      "title": "[NBA]常规赛12月19日：火箭VS灰熊 斯潘塞集锦",
+      "date": "2026-12-19",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/19/24fbb3d2cc5947248297c04c06ed3c01-66257573-1.jpg",
+      "kind": "highlight",
+      "duration": 39,
+      "checked_at": "2026-12-19T13:17:43+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEtZzSOQt1dO2jBVJfnsLI261219.shtml",
+      "title": "[NBA]常规赛12月19日：火箭VS灰熊 集锦",
+      "date": "2026-12-19",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/19/46fff8555e424692b4d799f8922648cb-66257557-1.jpg",
+      "kind": "highlight",
+      "duration": 210,
+      "checked_at": "2026-12-19T13:17:43+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDExvzT6WrtbLaaoWtqJnI4261219.shtml",
+      "title": "[NBA]常规赛12月19日：火箭VS灰熊 杜兰特集锦",
+      "date": "2026-12-19",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/19/e796c2c0825743889ff74fd1ad178dce-66257355-1.jpg",
+      "kind": "highlight",
+      "duration": 53,
+      "checked_at": "2026-12-19T13:17:43+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDE8hxBpIGV5HEeDMqFL6VK261219.shtml",
+      "title": "[NBA]常规赛12月19日：火箭VS灰熊 申京集锦",
+      "date": "2026-12-19",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/19/2fdbb6771ace41b7912aae864a314cc5-66257329-1.jpg",
+      "kind": "highlight",
+      "duration": 76,
+      "checked_at": "2026-12-19T13:17:43+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEsUVEkTpytdlon0psmqnr261219.shtml",
+      "title": "[NBA]小史密斯妙传 阿门篮下吃饼暴扣",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDE9G6ntYs6rbCNWRip9Saz261219.shtml",
+      "title": "[NBA]常规赛12月17日：骑士VS魔术 比赛回顾",
+      "date": "2026-12-19",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/19/0294625b59a042a393ec8be238f7b509-66257275-1.jpg",
+      "kind": "highlight",
+      "duration": 58,
+      "checked_at": "2026-12-19T13:17:43+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEcO7xG4kdh4x1NVKGquGy261219.shtml",
+      "title": "[NBA]不惧斯图尔特 杜兰特暴力隔扣终结",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEPdL7iIl4ieVlMwIrX53T261219.shtml",
+      "title": "[NBA]常规赛12月17日：湖人VS森林狼 比赛回顾",
+      "date": "2026-12-19",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/19/ad72d76648df42c19b0b53d54fde47f6-66257247-1.jpg",
+      "kind": "highlight",
+      "duration": 121,
+      "checked_at": "2026-12-19T13:17:43+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEPCONiYEihy760ckREnZh261219.shtml",
+      "title": "[NBA]抢断+暴扣 杜兰特劈扣打停灰熊",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDE67g5KcWfPRjn9qrkgTUL261219.shtml",
+      "title": "[NBA]范弗里特妙传 杜兰特空接暴扣得手",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEfpkGX63aXnWrIXfANm1W261219.shtml",
+      "title": "[NBA]申京妙传 范弗里特三分应声入网",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEOEbaSyaY3yMefjycWUKC261219.shtml",
+      "title": "[NBA]技惊四座！小史密斯快攻隔扣考沃德",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEbiuXJS9kTGtQ3jid02Qt261219.shtml",
+      "title": "[NBA]常规赛12月18日：开拓者VS步行者 比赛回顾",
+      "date": "2026-12-19",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/19/c81d88fd56ba427d8f09cfcfbc701f65-66257155-1.jpg",
+      "kind": "highlight",
+      "duration": 140,
+      "checked_at": "2026-12-19T13:17:43+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDETA2Ok6TkykmUztmacKfR261219.shtml",
+      "title": "[NBA]手感火热！斯潘塞超远三分应声入网",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDE2HIydKh4BJH83JxUud7G261219.shtml",
+      "title": "[NBA]回头望月！斯潘塞突破抛投得手",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEQQFmjUUCZMWhkSO6m2uv261219.shtml",
+      "title": "[NBA]申京强突亨德里克斯 单手劈扣终结",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEXRisd9NbaIfqMB7TxHkc261219.shtml",
+      "title": "[NBA]常规赛12月18日：独行侠 VS 76人 比赛回顾",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEA5Ty9AiMY7Ood8KrQFy2261219.shtml",
+      "title": "[NBA]常规赛12月18日：老鹰VS掘金 比赛回顾",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDELoIZo6UhUwWihMjVcs7r261219.shtml",
+      "title": "[NBA]杜兰特断球反击 伊森跟进压哨扣篮",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEQ9kOustJ0Q6fqrKjruYJ261219.shtml",
+      "title": "[NBA]面对伊森 考沃德强突后仰跳投命中",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEIfOyzFJ7dPEVK1fHGqKt261219.shtml",
+      "title": "[NBA]三分终于进了！考沃德追身三分命中",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEFnA3zrFsnEOFUydi2a7l261219.shtml",
+      "title": "[NBA]常规赛12月17日：雄鹿VS火箭 比赛回顾",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEbnrP8RQQp1129CLdwqYN261219.shtml",
+      "title": "[NBA]伊森断球妙传 阿门快攻冲击篮筐得手",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDET4HXhrOLu8eAKn6XGRlZ261219.shtml",
+      "title": "[NBA]灰熊本赛季十佳球",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "top",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEM5pcIXMcQDI7nLtstOiw261219.shtml",
+      "title": "[NBA]展现技术！斯潘塞后撤步跳投命中",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEaXdKz9OJBYyYwO3f1TYV261219.shtml",
+      "title": "[NBA]面对埃迪 小史密斯强突暴扣得手",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDEW8NcRxFLDz5aF6eOYqJx261219.shtml",
+      "title": "[NBA]美如画！杜兰特转身后仰跳投命中",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/19/VIDE4tlgUwYnugPaMurNzVf5261219.shtml",
+      "title": "[NBA]杜兰特妙传 申京三分应声入网",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2026/12/18/VIDE7SeNuz71sFcTCswgiMba261218.shtml",
       "title": "[NBA]掘金将戈登送至快船 换回八村塁等三名球员",
@@ -656,10 +925,11 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/12/bdc7543da99b44faab0c68f1d3a2101e-65979219-1.jpg",
       "kind": "long",
       "duration": 5713,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-19T07:43:48+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-19T13:17:43+08:00",
       "duration_source": "official_metadata",
-      "failures": 5
+      "failures": 6,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/12/12/VIDEQ8LLoQfFVZNCBF1KbEa2261212.shtml",
@@ -1791,10 +2061,11 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/9fab21f0810143738a46d579672d2625-65411577-1.jpg",
       "kind": "long",
       "duration": 6179,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-19T07:43:48+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-19T13:17:43+08:00",
       "duration_source": "official_metadata",
-      "failures": 16
+      "failures": 17,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDE7bedwEdSkhcGEzUsfgHV261128.shtml",
@@ -1901,7 +2172,7 @@
       "kind": "long",
       "duration": 5554,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-19T07:43:48+08:00",
+      "checked_at": "2026-12-19T13:17:43+08:00",
       "duration_source": "official_metadata",
       "failures": 17
     },
