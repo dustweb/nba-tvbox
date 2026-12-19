@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:38:52+00:00",
+  "updated_at": "2026-12-19T10:11:20+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -24,6 +24,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-17T11:05:48+00:00"
+    },
+    {
+      "id": "BV1aNUPzKEzz",
+      "bvid": "BV1aNUPzKEzz",
+      "cid": 44461067056,
+      "owner_mid": 1744580599,
+      "title": "从追赶纪录到创造传奇！库里加冕历史三分王五周年",
+      "date": "2026-12-15",
+      "pubdate": 1797336000,
+      "duration": 205,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1aNUPzKEzz/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44461067056,
+          "duration": 205,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-19T10:11:20+00:00"
     },
     {
       "id": "BV1D6yTzPEEW",
@@ -2875,7 +2898,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-06T22:50:18+00:00"
+      "checked_at": "2026-12-19T10:11:20+00:00"
     },
     {
       "id": "BV18i8Y6QEPg",
@@ -2898,7 +2921,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-06T22:50:18+00:00"
+      "checked_at": "2026-12-19T10:11:20+00:00"
     },
     {
       "id": "BV16o8Y6ME4Y",
@@ -3422,29 +3445,6 @@
           "page": 1,
           "cid": 40862812848,
           "duration": 574,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-10T06:19:29+00:00"
-    },
-    {
-      "id": "BV12pgH6AEnq",
-      "bvid": "BV12pgH6AEnq",
-      "cid": 40863862503,
-      "owner_mid": 1744580599,
-      "title": "叫你兄弟进来学技术了！25-26赛季50大控球一次看爽",
-      "date": "2026-08-13",
-      "pubdate": 1786615200,
-      "duration": 1070,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV12pgH6AEnq/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40863862503,
-          "duration": 1070,
           "frames": 12
         }
       ],
