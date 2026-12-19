@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-19T20:16:49+08:00",
+  "updated_at": "2026-12-20T01:11:58+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/12/19/VIDENPt0mItJRDBhXITe8TAn261219.shtml",
@@ -294,6 +294,22 @@
       "duration": 0
     },
     {
+      "url": "https://tv.cctv.com/2026/12/19/VIDERQNb8uxtd1dE9r4GGS28261219.shtml",
+      "title": "[NBA]公牛终结马刺常规赛六连胜",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/19/VIDEEY1c65tTNwncfeEKYiIK261219.shtml",
+      "title": "[NBA]东契奇、里夫斯合砍77分 湖人再胜森林狼",
+      "date": "2026-12-19",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
       "url": "https://tv.cctv.com/2026/12/18/VIDE7SeNuz71sFcTCswgiMba261218.shtml",
       "title": "[NBA]掘金将戈登送至快船 换回八村塁等三名球员",
       "date": "2026-12-18",
@@ -429,9 +445,9 @@
       "kind": "long",
       "duration": 6325,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-18T20:52:03+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata",
-      "failures": 3,
+      "failures": 4,
       "last_error": "http_403"
     },
     {
@@ -634,7 +650,7 @@
       "kind": "highlight",
       "duration": 22,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T21:11:31+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -645,7 +661,7 @@
       "kind": "highlight",
       "duration": 29,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T21:11:31+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -656,9 +672,9 @@
       "kind": "long",
       "duration": 6786,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-18T20:52:03+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata",
-      "failures": 5,
+      "failures": 6,
       "last_error": "http_403"
     },
     {
@@ -669,7 +685,7 @@
       "kind": "highlight",
       "duration": 241,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T21:11:31+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -680,7 +696,7 @@
       "kind": "highlight",
       "duration": 122,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T21:11:31+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -691,7 +707,7 @@
       "kind": "highlight",
       "duration": 137,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T21:11:31+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1587,9 +1603,9 @@
       "kind": "long",
       "duration": 5739,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-18T20:52:03+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata",
-      "failures": 10,
+      "failures": 11,
       "last_error": "http_403"
     },
     {
@@ -2035,7 +2051,7 @@
       "kind": "highlight",
       "duration": 91,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T19:17:33+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata",
       "failures": 2
     },
@@ -2100,7 +2116,7 @@
       "kind": "highlight",
       "duration": 228,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T19:17:33+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2210,7 +2226,7 @@
       "kind": "top",
       "duration": 79,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T19:17:33+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata",
       "failures": 2
     },
@@ -2246,7 +2262,7 @@
       "kind": "highlight",
       "duration": 28,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T19:17:33+08:00",
+      "checked_at": "2026-12-20T01:11:58+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2913,69 +2929,6 @@
       "url": "https://tv.cctv.com/2026/11/20/VIDEcVuqGxtyKzyp42NNJvht261120.shtml",
       "title": "[NBA]主场战胜快船 马刺重回西部第一",
       "date": "2026-11-20",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/19/VIDEP6wN2ao6WLo77VeqbglY261119.shtml",
-      "title": "[NBA]字母哥遮天大帽领衔11月19日十佳球",
-      "date": "2026-11-19",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/19/5fe77fe0a8e84d739294d946fc90a6c2-65191407-1.jpg",
-      "kind": "top",
-      "duration": 137,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-19T02:57:40+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/19/VIDE6PjznHH9yWT22e2vSdMY261119.shtml",
-      "title": "[NBA]鹰队客场战胜雷霆",
-      "date": "2026-11-19",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/19/VIDEFyRJR491yFXcGFZvTEvV261119.shtml",
-      "title": "[NBA]客场保持不败 灰熊战胜骑士",
-      "date": "2026-11-19",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/19/VIDE1XH7u7fSfijtIFKyoI02261119.shtml",
-      "title": "[NBA]申京伤退 火箭客胜步行者",
-      "date": "2026-11-19",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/19/VIDEUK1mPVMEIvumokER5CTX261119.shtml",
-      "title": "[NBA]落后17分逆转 76人客场险胜魔术",
-      "date": "2026-11-19",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/19/VIDE5ovIGnM772EHYqWh6SGk261119.shtml",
-      "title": "[NBA]字母哥遮天大帽领衔11月19日五佳球",
-      "date": "2026-11-19",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/19/ff9ccf30519b433ba3a5de30adecaf10-65189575-1.jpg",
-      "kind": "top",
-      "duration": 68,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-17T21:11:31+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/19/VIDEu4BIGA0Ec9O57Ine5HDj261119.shtml",
-      "title": "[NBA]命中率赛季新低 湖人结束九连胜",
-      "date": "2026-11-19",
       "image": "",
       "kind": "other",
       "duration": 0
