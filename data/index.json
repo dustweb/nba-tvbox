@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-20T05:23:09+08:00",
+  "updated_at": "2026-12-20T09:00:25+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/12/19/VIDENPt0mItJRDBhXITe8TAn261219.shtml",
@@ -324,11 +324,10 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/18/f266f2131d554f1faa7092c04390ca59-66227719-1.jpg",
       "kind": "top",
       "duration": 73,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-18T13:28:19+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://tv.cctv.com/2026/12/18/VIDEHAYAXlIRKbIwFH0po0uM261218.shtml",
@@ -1255,7 +1254,7 @@
       "kind": "top",
       "duration": 69,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T13:28:19+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1282,9 +1281,9 @@
       "kind": "long",
       "duration": 6021,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-19T07:43:48+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 8,
+      "failures": 9,
       "last_error": "http_403"
     },
     {
@@ -1469,7 +1468,7 @@
       "kind": "highlight",
       "duration": 159,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T07:39:40+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -1489,7 +1488,7 @@
       "kind": "highlight",
       "duration": 166,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T07:39:40+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -1525,7 +1524,7 @@
       "kind": "highlight",
       "duration": 180,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T07:39:40+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -1537,7 +1536,7 @@
       "kind": "highlight",
       "duration": 157,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T07:39:40+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1548,7 +1547,7 @@
       "kind": "highlight",
       "duration": 181,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T07:39:40+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1591,7 +1590,7 @@
       "kind": "highlight",
       "duration": 112,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T07:39:40+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1602,7 +1601,7 @@
       "kind": "highlight",
       "duration": 96,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T07:39:40+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1777,9 +1776,9 @@
       "kind": "long",
       "duration": 5849,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-19T07:43:48+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 14,
+      "failures": 15,
       "last_error": "http_403"
     },
     {
@@ -2652,9 +2651,9 @@
       "kind": "long",
       "duration": 5749,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-19T07:43:48+08:00",
+      "checked_at": "2026-12-20T09:00:25+08:00",
       "duration_source": "official_metadata",
-      "failures": 17,
+      "failures": 18,
       "last_error": "http_403"
     },
     {
