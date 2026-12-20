@@ -1,7 +1,260 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-20T09:00:25+08:00",
+  "updated_at": "2026-12-20T16:15:29+08:00",
   "items": [
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDE9Jsizuc0j8D86S1mYtpH261220.shtml",
+      "title": "[NBA]常规赛12月20日：湖人VS掘金",
+      "date": "2026-12-20",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/20/56f0b979308d4311993f3da089c75a0d-66266611-1.jpg",
+      "kind": "long",
+      "duration": 6668,
+      "checked_at": "2026-12-20T16:15:29+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEXZQRWSrg3hGdhYg68gun261220.shtml",
+      "title": "[NBA]常规赛12月20日：湖人VS掘金 集锦",
+      "date": "2026-12-20",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/20/2df02474d0d2439da5b3decc6eb95322-66266541-1.jpg",
+      "kind": "highlight",
+      "duration": 225,
+      "checked_at": "2026-12-20T16:15:29+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEJQhvGllp6wqaNHiXIp3L261220.shtml",
+      "title": "[NBA]顶着防守 里夫斯三分命中追平比分",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDE5GN6ol1sCexVdCFWaWq6261220.shtml",
+      "title": "[NBA]常规赛12月20日：湖人VS掘金 里夫斯集锦",
+      "date": "2026-12-20",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/20/6b3f25c07af646edb9df0bedd38f5965-66266213-1.jpg",
+      "kind": "highlight",
+      "duration": 76,
+      "checked_at": "2026-12-20T16:15:29+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEfXlJmMfm5oWzuqQzsuPo261220.shtml",
+      "title": "[NBA]常规赛12月20日：湖人VS掘金 格兰姆斯集锦",
+      "date": "2026-12-20",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/20/324f06da5def41d883780202ea614861-66266191-1.jpg",
+      "kind": "highlight",
+      "duration": 70,
+      "checked_at": "2026-12-20T16:15:29+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEpMTufwzBHPqESiqj2mjP261220.shtml",
+      "title": "[NBA]邓恩突破妙传 琼斯顺势起飞空接炸筐",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDE6HwUJOKTfWvUGjvP948j261220.shtml",
+      "title": "[NBA]常规赛12月20日：湖人VS掘金 默里集锦",
+      "date": "2026-12-20",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/20/68807ed3461045f3b33fe6db6dfc00ba-66266053-1.jpg",
+      "kind": "highlight",
+      "duration": 84,
+      "checked_at": "2026-12-20T16:15:29+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEYB4XW9CNPvK0oBqiHRAF261220.shtml",
+      "title": "[NBA]常规赛12月20日：湖人VS掘金 约基奇集锦",
+      "date": "2026-12-20",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/20/57380347a7424160b33451b6f75aea80-66266013-1.jpg",
+      "kind": "highlight",
+      "duration": 67,
+      "checked_at": "2026-12-20T16:15:29+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEpZYefyFAt8yicpfm1Qw7261220.shtml",
+      "title": "[NBA]常规赛12月19日：雷霆VS黄蜂 比赛回顾",
+      "date": "2026-12-20",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/20/53a9b98e4922478c907b67303f3153df-66265933-1.jpg",
+      "kind": "highlight",
+      "duration": 94,
+      "checked_at": "2026-12-20T16:15:29+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEEGx9nnxqe7AbZPwdlpV4261220.shtml",
+      "title": "[NBA]邓恩反击妙传 默里上篮打成2+1",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEKcz2ZbJhEHDOUrOKHQAr261220.shtml",
+      "title": "[NBA]威廉姆斯硬解三分命中 湖人反超比分",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDERs6M7QTHUBjiHZS2Ch8M261220.shtml",
+      "title": "[NBA]常规赛12月19日：爵士VS凯尔特人 比赛回顾",
+      "date": "2026-12-20",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/20/4752d3748da94e228e3ec37538715943-66265867-1.jpg",
+      "kind": "highlight",
+      "duration": 87,
+      "checked_at": "2026-12-20T16:15:29+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDERNv6Tba7Yo7NgYJ7SNFT261220.shtml",
+      "title": "[NBA]里夫斯突破妙传 威廉姆斯空接暴扣",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEE2LACgo0b48xozUugm2n261220.shtml",
+      "title": "[NBA]突施冷箭！约基奇干拔三分稳稳命中",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEbYCrti4rY6HEC77jtfJu261220.shtml",
+      "title": "[NBA]终于进球！默里干拔三分应声入网",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEpFOZRix6rsTGScR6PIK2261220.shtml",
+      "title": "[NBA]火力全开！里夫斯追身三分应声入网",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDECenefP7G821MRq8reNka261220.shtml",
+      "title": "[NBA]常规赛12月19日：火箭VS灰熊 比赛回顾",
+      "date": "2026-12-20",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/20/805d22f99d04488d96cefd3408d8e131-66265431-1.jpg",
+      "kind": "highlight",
+      "duration": 92,
+      "checked_at": "2026-12-20T16:15:29+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEDKkGRJ1dDtWOCUeA6B6M261220.shtml",
+      "title": "[NBA]常规赛12月19日：太阳VS雄鹿 比赛回顾",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEs7ZUMNk51DvToNwivD7z261220.shtml",
+      "title": "[NBA]里夫斯硬解 突破急停中距离得手",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEEpo1nwTmJoNTX4HXpYXv261220.shtml",
+      "title": "[NBA]斯特劳瑟反击妙传 琼斯空接拿下两分",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEHsv6zzUY57P0ZUaOgcjA261220.shtml",
+      "title": "[NBA]面对马穆 琼斯后撤步三分应声入网",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEJfQDqs3kyxfkDFgsKbdk261220.shtml",
+      "title": "[NBA]常规赛12月19日：公牛VS马刺 比赛回顾",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEI0fEWlKMAVwunug8pZ9x261220.shtml",
+      "title": "[NBA]掘金队反击 约基奇超级慢三步拿下两分",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDErmREDepWd9yZKcltKXyP261220.shtml",
+      "title": "[NBA]里夫斯晃开布劳恩 后撤步三分命中",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDERbrPk0tZo21l4TSYM9zE261220.shtml",
+      "title": "[NBA]海底捞月！八村塁超级大拉杆拿下两分",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEon5Dieqw4hjd69Ar7jix261220.shtml",
+      "title": "[NBA]常规赛12月19日：湖人VS森林狼 比赛回顾",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "highlight",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDE02lA9FjzIsFXXqrpc5gh261220.shtml",
+      "title": "[NBA]威廉姆斯妙传 凯斯勒空接反篮得手",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/20/VIDEcMjwXsAbRnAY8SJY7SuO261220.shtml",
+      "title": "[NBA]约基奇妙传 约翰逊三分应声入网",
+      "date": "2026-12-20",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://sports.cctv.com/2026/12/19/VIDENPt0mItJRDBhXITe8TAn261219.shtml",
       "title": "[NBA]常规赛12月19日：火箭VS灰熊",
@@ -10,9 +263,9 @@
       "kind": "long",
       "duration": 5552,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-19T13:17:43+08:00",
+      "checked_at": "2026-12-20T16:15:29+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
+      "failures": 2,
       "last_error": "http_403"
     },
     {
@@ -972,9 +1225,9 @@
       "kind": "long",
       "duration": 5713,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-19T13:17:43+08:00",
+      "checked_at": "2026-12-20T16:15:29+08:00",
       "duration_source": "official_metadata",
-      "failures": 6,
+      "failures": 7,
       "last_error": "http_403"
     },
     {
@@ -2111,11 +2364,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/9fab21f0810143738a46d579672d2625-65411577-1.jpg",
       "kind": "long",
       "duration": 6179,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-19T13:17:43+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-20T16:15:29+08:00",
       "duration_source": "official_metadata",
-      "failures": 17,
-      "last_error": "http_403"
+      "failures": 17
     },
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDE7bedwEdSkhcGEzUsfgHV261128.shtml",
