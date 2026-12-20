@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-20T22:39:56+08:00",
+  "updated_at": "2026-12-21T04:07:32+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/12/20/VIDE9Jsizuc0j8D86S1mYtpH261220.shtml",
@@ -634,7 +634,7 @@
       "kind": "top",
       "duration": 77,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T20:52:03+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -727,9 +727,9 @@
       "kind": "long",
       "duration": 6325,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-20T01:11:58+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata",
-      "failures": 4,
+      "failures": 5,
       "last_error": "http_403"
     },
     {
@@ -770,7 +770,7 @@
       "kind": "highlight",
       "duration": 80,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T20:52:03+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -789,7 +789,7 @@
       "kind": "highlight",
       "duration": 135,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T20:52:03+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -953,9 +953,9 @@
       "kind": "long",
       "duration": 6786,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-20T01:11:58+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata",
-      "failures": 6,
+      "failures": 7,
       "last_error": "http_403"
     },
     {
@@ -1896,9 +1896,9 @@
       "kind": "long",
       "duration": 5739,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-20T01:11:58+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata",
-      "failures": 11,
+      "failures": 12,
       "last_error": "http_403"
     },
     {
@@ -2740,7 +2740,7 @@
       "kind": "highlight",
       "duration": 88,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T18:50:25+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2767,7 +2767,7 @@
       "kind": "highlight",
       "duration": 94,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T18:50:25+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2778,7 +2778,7 @@
       "kind": "highlight",
       "duration": 93,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T18:50:25+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2789,7 +2789,7 @@
       "kind": "highlight",
       "duration": 77,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T18:50:25+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2844,7 +2844,7 @@
       "kind": "top",
       "duration": 88,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T20:52:03+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2948,7 +2948,7 @@
       "kind": "highlight",
       "duration": 305,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-18T20:52:03+08:00",
+      "checked_at": "2026-12-21T04:07:32+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -3193,34 +3193,6 @@
       "url": "https://tv.cctv.com/2026/11/21/VIDEUy7XleFT6XXcVbtY28bj261121.shtml",
       "title": "[NBA]利拉德33分创个人赛季新高 开拓者客胜雄鹿",
       "date": "2026-11-21",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/20/VIDEPAlOxVqFOxJOymHFJo51261120.shtml",
-      "title": "[NBA]巴恩斯霸气隔扣领衔11月20日五佳球",
-      "date": "2026-11-20",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/20/9d551c6549d9411da87c59c1362377fa-65205019-1.jpg",
-      "kind": "top",
-      "duration": 58,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-19T02:57:40+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/20/VIDE97HREBzeHnMLlLP1H4bI261120.shtml",
-      "title": "[NBA]唐斯继续两双 尼克斯客场取胜",
-      "date": "2026-11-20",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/20/VIDEcVuqGxtyKzyp42NNJvht261120.shtml",
-      "title": "[NBA]主场战胜快船 马刺重回西部第一",
-      "date": "2026-11-20",
       "image": "",
       "kind": "other",
       "duration": 0
