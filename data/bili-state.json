@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:53:33+00:00",
+  "updated_at": "2026-12-20T10:16:04+00:00",
   "checks": {
     "BV1xyGc6LEkJ": {
       "status": "decode_ok",
@@ -1068,5 +1068,5 @@
       "last_read": "2026-12-17T20:39:22+00:00"
     }
   },
-  "blocked_until": null
+  "blocked_until": "2026-12-21T10:16:05+00:00"
 }
