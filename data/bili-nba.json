@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:01:54+00:00",
+  "updated_at": "2026-12-21T23:07:21+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -437,7 +437,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-07T15:47:29+00:00"
+      "checked_at": "2026-12-21T23:07:21+00:00"
     },
     {
       "id": "BV1jS15zNESF",
@@ -598,7 +598,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-08T05:11:51+00:00"
+      "checked_at": "2026-12-21T23:07:21+00:00"
     },
     {
       "id": "BV1yK1FzMEdh",
@@ -621,7 +621,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-08T05:11:51+00:00"
+      "checked_at": "2026-12-21T23:07:21+00:00"
     },
     {
       "id": "BV1JKyHz9EQd",
@@ -3361,6 +3361,52 @@
       "checked_at": "2026-12-13T19:17:42+00:00"
     },
     {
+      "id": "BV1vB8T6sE2E",
+      "bvid": "BV1vB8T6sE2E",
+      "cid": 41122005895,
+      "owner_mid": 1744580599,
+      "title": "魔性循环停不下来｜NBA特笑：库里正太扭腰😄",
+      "date": "2026-08-21",
+      "pubdate": 1787302800,
+      "duration": 22,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1vB8T6sE2E/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41122005895,
+          "duration": 22,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-21T23:07:21+00:00"
+    },
+    {
+      "id": "BV1TjbZ6UEqb",
+      "bvid": "BV1TjbZ6UEqb",
+      "cid": 41082883680,
+      "owner_mid": 1744580599,
+      "title": "历史最强后卫盖帽王！韦德生涯超燃盖帽混剪！",
+      "date": "2026-08-20",
+      "pubdate": 1787227200,
+      "duration": 63,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1TjbZ6UEqb/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41082883680,
+          "duration": 63,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-21T23:07:21+00:00"
+    },
+    {
       "id": "BV1xHbZ6LEuz",
       "bvid": "BV1xHbZ6LEuz",
       "cid": 41082490013,
@@ -3384,73 +3430,27 @@
       "checked_at": "2026-12-13T19:17:42+00:00"
     },
     {
-      "id": "BV1Fkbr6oEed",
-      "bvid": "BV1Fkbr6oEed",
-      "cid": 41012955897,
+      "id": "BV17b8j6pE9x",
+      "bvid": "BV17b8j6pE9x",
+      "cid": 41052537413,
       "owner_mid": 1744580599,
-      "title": "10年代NBA最佳60大封盖！猜猜21世纪最佳封盖球是哪一记？",
-      "date": "2026-08-18",
-      "pubdate": 1787050800,
-      "duration": 843,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1Fkbr6oEed/",
+      "title": "最极致的肉搏对抗！科比09年西决G1和安东尼上演巅峰攻防对决",
+      "date": "2026-08-19",
+      "pubdate": 1787137200,
+      "duration": 960,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV17b8j6pE9x/",
       "parts": [
         {
           "page": 1,
-          "cid": 41012955897,
-          "duration": 843,
+          "cid": 41052537413,
+          "duration": 960,
           "frames": 12
         }
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-07T15:47:29+00:00"
-    },
-    {
-      "id": "BV1Bmbr6WE8E",
-      "bvid": "BV1Bmbr6WE8E",
-      "cid": 41012431889,
-      "owner_mid": 1744580599,
-      "title": "太多名场面了！库里生涯精华35佳球🔥库蜜们快收藏起来！",
-      "date": "2026-08-18",
-      "pubdate": 1787036400,
-      "duration": 755,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1Bmbr6WE8E/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 41012431889,
-          "duration": 755,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-11T21:06:31+00:00"
-    },
-    {
-      "id": "BV1hvg365E8Y",
-      "bvid": "BV1hvg365E8Y",
-      "cid": 40923105604,
-      "owner_mid": 1744580599,
-      "title": "姚明“一生之敌”！小霸王斯塔德迈尔生涯十佳球",
-      "date": "2026-08-15",
-      "pubdate": 1786791600,
-      "duration": 168,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1hvg365E8Y/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40923105604,
-          "duration": 168,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-21T12:01:54+00:00"
+      "checked_at": "2026-12-21T23:07:21+00:00"
     }
   ]
 }
