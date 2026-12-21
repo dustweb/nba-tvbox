@@ -1,26 +1,285 @@
 {
-  "checked_at": "2026-12-20T10:16:04+00:00",
-  "status": "cooldown",
-  "collections": "api_code_-504",
-  "samples": [],
+  "checked_at": "2026-12-21T12:01:54+00:00",
+  "status": "ok",
+  "collections": "ok",
+  "samples": [
+    {
+      "bvid": "BV197kXzfECn",
+      "status": "decode_ok",
+      "date": "2026-12-07",
+      "kind": "highlight",
+      "duration": 714,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV17i1kzmEoD",
+      "status": "decode_ok",
+      "date": "2026-12-02",
+      "kind": "highlight",
+      "duration": 417,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1hvg365E8Y",
+      "status": "decode_ok",
+      "date": "2026-08-15",
+      "kind": "top",
+      "duration": 168,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1XaJA62ED9",
+      "status": "decode_ok",
+      "date": "2026-06-14",
+      "kind": "top",
+      "duration": 167,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1K5Ev6xE99",
+      "status": "decode_ok",
+      "date": "2026-06-11",
+      "kind": "top",
+      "duration": 181,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1FZhD6sEjL",
+      "status": "not_public_or_not_official"
+    },
+    {
+      "bvid": "BV1E2eQ6aEMj",
+      "status": "not_public_or_not_official"
+    },
+    {
+      "bvid": "BV1aE4Q6KEfc",
+      "status": "decode_ok",
+      "date": "2026-08-30",
+      "kind": "highlight",
+      "duration": 590,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV14h466tEgj",
+      "status": "decode_ok",
+      "date": "2026-08-29",
+      "kind": "highlight",
+      "duration": 433,
+      "parts": 1,
+      "frames": 12
+    }
+  ],
   "verified": 150,
-  "recent": 31,
+  "recent": 30,
   "replay_audit": {
     "status": "ok",
     "verified_long_media": 1,
-    "media_sample_budget_used": 0
+    "media_sample_budget_used": 3
   },
-  "added": 0,
+  "collection_pages": 2,
+  "collections_found": [
+    {
+      "type": "seasons_list",
+      "id": 8218969,
+      "name": "合集·十佳球",
+      "total": 66
+    },
+    {
+      "type": "seasons_list",
+      "id": 9746889,
+      "name": "合集·统治时刻",
+      "total": 6
+    },
+    {
+      "type": "seasons_list",
+      "id": 9115100,
+      "name": "合集·略懂点球",
+      "total": 7
+    },
+    {
+      "type": "seasons_list",
+      "id": 8908023,
+      "name": "合集·关键球特辑",
+      "total": 6
+    },
+    {
+      "type": "seasons_list",
+      "id": 8821373,
+      "name": "合集·威少专属频道",
+      "total": 6
+    },
+    {
+      "type": "seasons_list",
+      "id": 8779257,
+      "name": "合集·控球特辑",
+      "total": 7
+    },
+    {
+      "type": "seasons_list",
+      "id": 8720173,
+      "name": "合集·助攻特辑",
+      "total": 9
+    },
+    {
+      "type": "seasons_list",
+      "id": 8720167,
+      "name": "合集·NBA赛场特笑",
+      "total": 14
+    },
+    {
+      "type": "seasons_list",
+      "id": 8687010,
+      "name": "合集·“心脏受不了”系列",
+      "total": 101
+    },
+    {
+      "type": "seasons_list",
+      "id": 8686996,
+      "name": "合集·扣篮特辑",
+      "total": 35
+    },
+    {
+      "type": "seasons_list",
+      "id": 8704187,
+      "name": "合集·库里专属频道",
+      "total": 16
+    },
+    {
+      "type": "seasons_list",
+      "id": 8704179,
+      "name": "合集·乔丹专属频道",
+      "total": 7
+    },
+    {
+      "type": "seasons_list",
+      "id": 8687692,
+      "name": "合集·名场面研究所",
+      "total": 46
+    },
+    {
+      "type": "seasons_list",
+      "id": 8704166,
+      "name": "合集·杜兰特专属频道",
+      "total": 11
+    },
+    {
+      "type": "seasons_list",
+      "id": 8686920,
+      "name": "合集·詹姆斯专属频道",
+      "total": 30
+    },
+    {
+      "type": "seasons_list",
+      "id": 8687274,
+      "name": "合集·科比专属频道",
+      "total": 12
+    },
+    {
+      "type": "seasons_list",
+      "id": 8475926,
+      "name": "合集·75大专题片",
+      "total": 77
+    },
+    {
+      "type": "series_list",
+      "id": 5146282,
+      "name": "0基础篮球教学",
+      "total": 9
+    },
+    {
+      "type": "seasons_list",
+      "id": 8319570,
+      "name": "合集·慢调美学",
+      "total": 5
+    },
+    {
+      "type": "seasons_list",
+      "id": 8856217,
+      "name": "合集·防守特辑",
+      "total": 4
+    },
+    {
+      "type": "seasons_list",
+      "id": 8848940,
+      "name": "合集·姚明专属频道",
+      "total": 4
+    },
+    {
+      "type": "seasons_list",
+      "id": 9256947,
+      "name": "合集·NBA漫游记",
+      "total": 2
+    },
+    {
+      "type": "seasons_list",
+      "id": 8839294,
+      "name": "合集·2026名人堂",
+      "total": 2
+    },
+    {
+      "type": "seasons_list",
+      "id": 9722158,
+      "name": "合集·球星封神录",
+      "total": 1
+    }
+  ],
+  "archive_pages": [
+    {
+      "name": "合集·十佳球",
+      "page": 1,
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "name": "合集·詹姆斯专属频道",
+      "page": 1,
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "name": "合集·科比专属频道",
+      "page": 1,
+      "status": "ok",
+      "count": 12
+    }
+  ],
+  "candidate_count": 160,
+  "candidate_kinds": {
+    "replay": 0,
+    "game": 0,
+    "fragment": 4,
+    "top": 24,
+    "highlight": 82,
+    "other": 50
+  },
+  "classic_metadata": {
+    "status": "not_checked"
+  },
+  "team_metadata": {
+    "bvid": "BV1iAgY61E9y",
+    "owner": "金州勇士",
+    "owner_mid": 1006662958,
+    "title": "Wiggins In Flight！维金斯勇士生涯炸裂扣篮集锦🤯",
+    "duration": 570,
+    "no_reprint": false,
+    "restricted": false,
+    "checked_at": "2026-12-21T12:01:54+00:00",
+    "status": "metadata_only_identity_review"
+  },
+  "added": 3,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 6,
   "archive_cursor_count": 24,
-  "previously_verified": 150,
+  "previously_verified": 147,
   "verified_multipart": 0,
   "verified_parts": 150,
-  "media_budget_used": 0,
-  "cooldown_until": "2026-12-21T10:16:05+00:00",
-  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback.",
-  "previous_status": "api_code_-504",
-  "last_run_at": "2026-12-20T20:11:36+00:00"
+  "media_budget_used": 10,
+  "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }
