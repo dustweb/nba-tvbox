@@ -1,27 +1,27 @@
 {
   "source": "ESPN public NBA game summaries",
-  "status": "no_verified_media",
-  "updated_at": "2026-12-21T23:03:16+00:00",
-  "items": [],
+  "status": "ok",
+  "updated_at": "2026-12-22T06:46:52+00:00",
+  "items": [
+    {
+      "id": "50853193",
+      "event_id": "401910159",
+      "date": "2026-12-22",
+      "teams": [
+        "CHA",
+        "PHI"
+      ],
+      "title": "76ers tough defense leads to an Anfernee Simons bucket",
+      "kind": "clip",
+      "duration": 27,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/dm_261221_76ers/dm_261221_76ers.mp4",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910159",
+      "expires": "",
+      "probe": "mp4_header_ok",
+      "checked_at": "2026-12-22T06:46:52+00:00"
+    }
+  ],
   "events": {
-    "401937100": {
-      "date": "2026-12-07",
-      "checked_at": "2026-12-09T18:30:52+00:00",
-      "schema_revision": 2,
-      "denied": false
-    },
-    "401937101": {
-      "date": "2026-12-07",
-      "checked_at": "2026-12-09T18:30:52+00:00",
-      "schema_revision": 2,
-      "denied": false
-    },
-    "401937102": {
-      "date": "2026-12-07",
-      "checked_at": "2026-12-09T18:30:52+00:00",
-      "schema_revision": 2,
-      "denied": false
-    },
     "401937103": {
       "date": "2026-12-08",
       "checked_at": "2026-12-10T20:19:47+00:00",
@@ -511,6 +511,66 @@
     "401910153": {
       "date": "2026-12-20",
       "checked_at": "2026-12-21T05:45:31+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910159": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910160": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910161": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910162": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910163": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910164": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910165": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910166": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910167": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910168": {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T06:46:52+00:00",
       "schema_revision": 2,
       "denied": false
     }
