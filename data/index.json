@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-23T10:25:43+08:00",
+  "updated_at": "2026-12-23T19:31:16+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/23/VIDE54dmRjGre8X8sinGSyAF261223.shtml",
@@ -13,6 +13,211 @@
     {
       "url": "https://tv.cctv.com/2026/12/23/VIDEgNvOXXIQPiUzHLJkCahU261223.shtml",
       "title": "[NBA]东契奇独得39分 湖人险胜步行者",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEd7RAC8vkxJZ16B4wM1Ik261223.shtml",
+      "title": "[NBA]常规赛12月23日：独行侠VS勇士 弗拉格集锦",
+      "date": "2026-12-23",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/23/3bcc1a98fe394897be14a5370c1a7146-66363997-1.jpg",
+      "kind": "highlight",
+      "duration": 162,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEKGEckbvsP5KyW3L1IE22261223.shtml",
+      "title": "[NBA]常规赛12月23日：独行侠VS勇士",
+      "date": "2026-12-23",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/23/0788a9282df744968be294cf019187d1-66363841-1.jpg",
+      "kind": "long",
+      "duration": 5079,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEfnQF3V9bVrxJyYCSJoci261223.shtml",
+      "title": "[NBA]常规赛12月23日：独行侠VS勇士 集锦",
+      "date": "2026-12-23",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/23/858619edce53432992bbc6f003dbdf80-66363789-1.jpg",
+      "kind": "highlight",
+      "duration": 143,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDE49cOhXS7DrUtWRGYtou9261223.shtml",
+      "title": "[NBA]常规赛12月22日：76人VS黄蜂 比赛回顾",
+      "date": "2026-12-23",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/23/714deab3de734a3bb479d4edc3a74db6-66363431-1.jpg",
+      "kind": "highlight",
+      "duration": 115,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEuCDJWvqrvO1AdY93H5V7261223.shtml",
+      "title": "[NBA]常规赛12月22日：公牛VS热火 比赛回顾",
+      "date": "2026-12-23",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/23/ba0287b00d2e40b5b6d8a087ccfc58c6-66362761-1.jpg",
+      "kind": "highlight",
+      "duration": 120,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEX8BeIKiycrKla7p5bDQO261223.shtml",
+      "title": "[NBA]常规赛12月22日：尼克斯VS骑士 比赛回顾",
+      "date": "2026-12-23",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/23/836df94993cc46899888202ec03595b9-66362695-1.jpg",
+      "kind": "highlight",
+      "duration": 65,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEuuGwAv8hr5zmWoahJU2k261223.shtml",
+      "title": "[NBA]独行侠快速反击 弗拉格追身三分一箭穿心",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDE89U1z8NePsS2hSvVBTeg261223.shtml",
+      "title": "[NBA]常规赛12月22日：太阳VS森林狼 比赛回顾",
+      "date": "2026-12-23",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/23/c525a14fd0c44e6a81bc8375916e2ffe-66362187-1.jpg",
+      "kind": "highlight",
+      "duration": 129,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEYsksG5ULmFqLnuV3vLKW261223.shtml",
+      "title": "[NBA]马丁持球推进 连线约翰逊空接暴扣",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEbGRyd3s6RZUD1UZqWKtS261223.shtml",
+      "title": "[NBA]常规赛12月21日：勇士VS雄鹿 比赛回顾",
+      "date": "2026-12-23",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/23/db3cd7f2901c43ed9f03b6b1df6967b6-66359895-1.jpg",
+      "kind": "highlight",
+      "duration": 113,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEXmxP2q2KAEs0vZpP3e84261223.shtml",
+      "title": "[NBA]伦德博格击地传球 莱昂斯拉杆上篮得分",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEWHnZd62DMQY7FwnQBj4t261223.shtml",
+      "title": "[NBA]弗拉格手感火热 强投三分稳稳命中",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDERCycqRKZeGJOhvmIgvvr261223.shtml",
+      "title": "[NBA]常规赛12月22日：雄鹿VS马刺 比赛回顾",
+      "date": "2026-12-23",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/23/12ec6c0f409b4443803a97f965171868-66361151-1.jpg",
+      "kind": "highlight",
+      "duration": 114,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEHm0IFEFg3LjQ84kiFUfJ261223.shtml",
+      "title": "[NBA]里萨谢背运过人 欧洲步上篮得分",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDE9JMXjsGyHI10M31d1hBa261223.shtml",
+      "title": "[NBA]常规赛12月22日：步行者VS湖人 比赛回顾",
+      "date": "2026-12-23",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/23/84f27fd0b2ea41f58186cad29827d4bc-66361111-1.jpg",
+      "kind": "highlight",
+      "duration": 120,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEIBfY8Jhxyr7rRX8J2gqr261223.shtml",
+      "title": "[NBA]弗拉格火力全开 急停三分手起刀落",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEwxEXk2m7BXl5DhFEwtDY261223.shtml",
+      "title": "[NBA]弗拉格持球推进 碾进篮下打板命中",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEbCQYkbLC4fzGtYE3NfEo261223.shtml",
+      "title": "[NBA]常规赛12月20日：公牛VS独行侠 比赛回顾",
+      "date": "2026-12-23",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/23/5065b74e77d74576b6c184951e5d4df4-66359809-1.jpg",
+      "kind": "highlight",
+      "duration": 167,
+      "checked_at": "2026-12-23T19:31:16+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDE98pgbVOaQNC2HOg6YjqP261223.shtml",
+      "title": "[NBA]里萨谢强突内线 摆脱防守双手暴扣",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEBbgje8vlfOUKFE1wGqd3261223.shtml",
+      "title": "[NBA]伦德博格抛投不中 贝西泰山压顶补扣砸进",
+      "date": "2026-12-23",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/23/VIDEgvx50FvBAoQM80MOY5wk261223.shtml",
+      "title": "[NBA]马丁抢断反击 一条龙飞身暴扣",
       "date": "2026-12-23",
       "image": "",
       "kind": "other",
@@ -1680,9 +1885,9 @@
       "kind": "long",
       "duration": 6021,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-22T14:47:03+08:00",
+      "checked_at": "2026-12-23T19:31:16+08:00",
       "duration_source": "official_metadata",
-      "failures": 11,
+      "failures": 12,
       "last_error": "http_403"
     },
     {
