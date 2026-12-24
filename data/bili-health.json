@@ -1,118 +1,118 @@
 {
-  "checked_at": "2026-12-23T21:24:08+00:00",
+  "checked_at": "2026-12-24T11:44:01+00:00",
   "status": "ok",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV1bjJ16ZEjT",
+      "bvid": "BV1Jpp26WE8V",
       "status": "decode_ok",
-      "date": "2026-10-15",
+      "date": "2026-10-14",
       "kind": "top",
       "duration": 139,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1xyp96HEJf",
+      "bvid": "BV1AVHS6PE8b",
       "status": "decode_ok",
-      "date": "2026-10-12",
+      "date": "2026-10-08",
       "kind": "top",
-      "duration": 61,
+      "duration": 151,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1bG4F6EEqx",
+      "bvid": "BV1hvg365E8Y",
       "status": "decode_ok",
-      "date": "2026-11-02",
+      "date": "2026-08-15",
       "kind": "top",
-      "duration": 61,
+      "duration": 168,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV19Jxs6dEaw",
+      "bvid": "BV1XaJA62ED9",
       "status": "decode_ok",
-      "date": "2026-11-01",
+      "date": "2026-06-14",
       "kind": "top",
-      "duration": 146,
+      "duration": 167,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1CQso6cE7x",
+      "bvid": "BV1K5Ev6xE99",
       "status": "decode_ok",
-      "date": "2026-10-29",
+      "date": "2026-06-11",
       "kind": "top",
-      "duration": 164,
+      "duration": 181,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV17Bnb6aENR",
+      "bvid": "BV1eNEj6UEKu",
       "status": "decode_ok",
-      "date": "2026-10-23",
+      "date": "2026-06-09",
       "kind": "top",
-      "duration": 91,
+      "duration": 158,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1KuCczME3b",
-      "status": "decode_ok",
-      "date": "2026-12-08",
-      "kind": "highlight",
-      "duration": 460,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1nhJe6UEUF",
-      "status": "decode_ok",
-      "date": "2026-10-17",
-      "kind": "top",
-      "duration": 154,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1Bmbr6WE8E",
+      "bvid": "BV1Fkbr6oEed",
       "status": "decode_ok",
       "date": "2026-08-18",
-      "kind": "top",
-      "duration": 755,
+      "kind": "highlight",
+      "duration": 843,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1kEbh6aEkv",
+      "bvid": "BV1yLbh6eEg7",
       "status": "decode_ok",
       "date": "2026-08-17",
       "kind": "other",
-      "duration": 258,
+      "duration": 288,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1QBbQ6uEAr",
+      "bvid": "BV1aYg361Enx",
       "status": "decode_ok",
-      "date": "2026-08-16",
+      "date": "2026-08-15",
       "kind": "highlight",
-      "duration": 888,
+      "duration": 378,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1s3bQ6ZE58",
+      "bvid": "BV1PSgF6KEp4",
       "status": "decode_ok",
-      "date": "2026-08-16",
+      "date": "2026-08-14",
       "kind": "other",
-      "duration": 191,
+      "duration": 492,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV11rgE6WETK",
+      "status": "decode_ok",
+      "date": "2026-08-13",
+      "kind": "highlight",
+      "duration": 574,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV12pgH6AEnq",
+      "status": "decode_ok",
+      "date": "2026-08-13",
+      "kind": "other",
+      "duration": 1070,
       "parts": 1,
       "frames": 12
     }
   ],
-  "verified": 115,
+  "verified": 125,
   "recent": 26,
   "replay_audit": {
     "status": "ok",
@@ -274,16 +274,16 @@
       "count": 20
     },
     {
-      "name": "合集·慢调美学",
-      "page": 1,
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "name": "合集·防守特辑",
+      "name": "合集·姚明专属频道",
       "page": 1,
       "status": "ok",
       "count": 4
+    },
+    {
+      "name": "合集·NBA漫游记",
+      "page": 1,
+      "status": "ok",
+      "count": 2
     }
   ],
   "candidate_count": 140,
@@ -300,9 +300,9 @@
   "game_highlights": 0,
   "game_fragments": 4,
   "archive_cursor_count": 24,
-  "previously_verified": 105,
+  "previously_verified": 115,
   "verified_multipart": 0,
-  "verified_parts": 115,
+  "verified_parts": 125,
   "media_budget_used": 12,
   "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }
