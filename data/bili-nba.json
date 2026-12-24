@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:44:01+00:00",
+  "updated_at": "2026-12-24T21:21:32+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -1081,7 +1081,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-11T08:07:12+00:00"
+      "checked_at": "2026-12-24T21:21:32+00:00"
     },
     {
       "id": "BV11Gpx6zEBT",
@@ -1173,7 +1173,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-11T08:07:12+00:00"
+      "checked_at": "2026-12-24T21:21:32+00:00"
     },
     {
       "id": "BV1r8HZ6WErE",
@@ -2809,6 +2809,144 @@
       "checked_at": "2026-12-24T11:44:01+00:00"
     },
     {
+      "id": "BV1tvgE6tEZ6",
+      "bvid": "BV1tvgE6tEZ6",
+      "cid": 40861238700,
+      "owner_mid": 1744580599,
+      "title": "生死时刻绝不退缩！威少那些挺身而出的关键球混剪",
+      "date": "2026-08-13",
+      "pubdate": 1786611600,
+      "duration": 785,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1tvgE6tEZ6/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40861238700,
+          "duration": 785,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-24T21:21:32+00:00"
+    },
+    {
+      "id": "BV1vwgH61ESW",
+      "bvid": "BV1vwgH61ESW",
+      "cid": 40864710712,
+      "owner_mid": 1744580599,
+      "title": "退役快乐！一直学不会“慢一点”的威少爷",
+      "date": "2026-08-13",
+      "pubdate": 1786597412,
+      "duration": 67,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1vwgH61ESW/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40864710712,
+          "duration": 67,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-24T21:21:32+00:00"
+    },
+    {
+      "id": "BV1eBuC6BEHd",
+      "bvid": "BV1eBuC6BEHd",
+      "cid": 40829650248,
+      "owner_mid": 1744580599,
+      "title": "粗中有细！普拉姆利生涯控球特辑来袭！",
+      "date": "2026-08-12",
+      "pubdate": 1786528800,
+      "duration": 104,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1eBuC6BEHd/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40829650248,
+          "duration": 104,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-24T21:21:32+00:00"
+    },
+    {
+      "id": "BV1UxuQ6UE5n",
+      "bvid": "BV1UxuQ6UE5n",
+      "cid": 40765293615,
+      "owner_mid": 1744580599,
+      "title": "身体天赋与运球技巧的完美融合｜詹姆斯生涯精彩控运时刻",
+      "date": "2026-08-10",
+      "pubdate": 1786356000,
+      "duration": 285,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1UxuQ6UE5n/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40765293615,
+          "duration": 285,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-24T21:21:32+00:00"
+    },
+    {
+      "id": "BV1jsuj6YEBc",
+      "bvid": "BV1jsuj6YEBc",
+      "cid": 40735408323,
+      "owner_mid": 1744580599,
+      "title": "巅峰哈登的运球艺术！2018-19赛季哈登最佳控运集锦",
+      "date": "2026-08-09",
+      "pubdate": 1786269600,
+      "duration": 283,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1jsuj6YEBc/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40735408323,
+          "duration": 283,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-24T21:21:32+00:00"
+    },
+    {
+      "id": "BV1ZmuM6yEGx",
+      "bvid": "BV1ZmuM6yEGx",
+      "cid": 40705592275,
+      "owner_mid": 1744580599,
+      "title": "当格鲁混进了NBA！约基奇赛场化身神偷",
+      "date": "2026-08-08",
+      "pubdate": 1786185000,
+      "duration": 21,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1ZmuM6yEGx/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40705592275,
+          "duration": 21,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-24T21:21:32+00:00"
+    },
+    {
       "id": "BV1XaJA62ED9",
       "bvid": "BV1XaJA62ED9",
       "cid": 39107889919,
@@ -2876,6 +3014,75 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-24T11:44:01+00:00"
+    },
+    {
+      "id": "BV1AzEF6HEG7",
+      "bvid": "BV1AzEF6HEG7",
+      "cid": 38845874233,
+      "owner_mid": 1744580599,
+      "title": "总决赛G1五佳球：文班亚马一飞冲天，布伦森失衡关键抛投杀死比赛！",
+      "date": "2026-06-04",
+      "pubdate": 1780563600,
+      "duration": 86,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1AzEF6HEG7/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 38845874233,
+          "duration": 86,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-24T21:21:32+00:00"
+    },
+    {
+      "id": "BV122Vn6BE2k",
+      "bvid": "BV122Vn6BE2k",
+      "cid": 38739773386,
+      "owner_mid": 1744580599,
+      "title": "今日五佳球：科内特关键钉板血帽哈腾，文班泰山压顶隔扣切特！",
+      "date": "2026-05-31",
+      "pubdate": 1780210800,
+      "duration": 95,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV122Vn6BE2k/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 38739773386,
+          "duration": 95,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-24T21:21:32+00:00"
+    },
+    {
+      "id": "BV1a3Vb6vEFa",
+      "bvid": "BV1a3Vb6vEFa",
+      "cid": 38690752257,
+      "owner_mid": 1744580599,
+      "title": "5月29日五佳球：双方互送大帽+卡布突破滑翔暴扣",
+      "date": "2026-05-29",
+      "pubdate": 1780038000,
+      "duration": 77,
+      "kind": "top",
+      "source": "https://www.bilibili.com/video/BV1a3Vb6vEFa/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 38690752257,
+          "duration": 77,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-24T21:21:32+00:00"
     }
   ]
 }
