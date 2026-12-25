@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-24T22:58:49+00:00",
+  "checked_at": "2026-12-25T06:07:55+00:00",
   "status": "ok",
   "verified_mp4": 1,
   "categories": {
     "clip": 1
   },
   "counts": {
-    "completed_events": 26,
+    "completed_events": 16,
     "scoreboard_days_ok": 4
   },
   "scoreboard_days": {
+    "20261225": "ok",
     "20261224": "ok",
     "20261223": "ok",
-    "20261222": "ok",
-    "20261221": "ok"
+    "20261222": "ok"
   },
   "filter_reasons": {},
   "summary_schema": [],
