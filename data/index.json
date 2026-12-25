@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-25T21:53:22+08:00",
+  "updated_at": "2026-12-26T03:52:30+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/25/VIDEloijARxGgujXcf2t1zQF261225.shtml",
@@ -400,7 +400,7 @@
       "kind": "highlight",
       "duration": 225,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T10:25:43+08:00",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -419,7 +419,7 @@
       "kind": "highlight",
       "duration": 76,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T10:25:43+08:00",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -430,7 +430,7 @@
       "kind": "highlight",
       "duration": 70,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T10:25:43+08:00",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -449,7 +449,7 @@
       "kind": "highlight",
       "duration": 84,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T10:25:43+08:00",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -460,7 +460,7 @@
       "kind": "highlight",
       "duration": 67,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T10:25:43+08:00",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -998,10 +998,11 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/18/f266f2131d554f1faa7092c04390ca59-66227719-1.jpg",
       "kind": "top",
       "duration": 73,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T05:29:46+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata",
-      "failures": 1
+      "failures": 2,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/12/18/VIDEHAYAXlIRKbIwFH0po0uM261218.shtml",
@@ -1602,9 +1603,11 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/13/f326b311daa14cc289af76a9e0a576e5-66018257-1.jpg",
       "kind": "highlight",
       "duration": 77,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-22T23:54:42+08:00",
-      "duration_source": "official_metadata"
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-26T03:52:30+08:00",
+      "duration_source": "official_metadata",
+      "failures": 1,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/12/13/VIDEhMaCKySBuVBubdvuuSsT261213.shtml",
@@ -1613,10 +1616,11 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/13/6c4370afaf2d4780b9a2dbb95a63e8dc-66033899-1.jpg",
       "kind": "top",
       "duration": 67,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T05:29:46+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata",
-      "failures": 1
+      "failures": 2,
+      "last_error": "http_403"
     },
     {
       "url": "https://tv.cctv.com/2026/12/13/VIDE90tTt64hpSdN4Xi673fV261213.shtml",
@@ -1922,7 +1926,7 @@
       "kind": "top",
       "duration": 69,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T05:29:46+08:00",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2138,7 +2142,7 @@
       "kind": "highlight",
       "duration": 159,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T05:29:46+08:00",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2158,7 +2162,7 @@
       "kind": "highlight",
       "duration": 166,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T05:29:46+08:00",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2194,7 +2198,7 @@
       "kind": "highlight",
       "duration": 180,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T05:29:46+08:00",
+      "checked_at": "2026-12-26T03:52:30+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2883,341 +2887,6 @@
       "url": "https://tv.cctv.com/2026/11/26/VIDEaeU2Vqp9uELQEKdcNMn7261126.shtml",
       "title": "[NBA]詹姆斯赛季首次三双 76人终结热队七连胜",
       "date": "2026-11-26",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDE9l5hdiKSWxiRBMUgzQsa261125.shtml",
-      "title": "[NBA]NBA杯11月25日：独行侠VS掘金",
-      "date": "2026-11-25",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/25/2d6c492f82ea4ad9b3d891b336bf9048-65292291-1.jpg",
-      "kind": "long",
-      "duration": 5554,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-25T14:07:58+08:00",
-      "duration_source": "official_metadata",
-      "failures": 23,
-      "last_error": "http_403"
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/25/VIDE5iDpQoCs3gjgLXTeeQJT261125.shtml",
-      "title": "[NBA]乔治晃倒对手领衔11月25日五佳球",
-      "date": "2026-11-25",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/25/f96bea078b2e47e7acb85b846bd20927-65299481-1.jpg",
-      "kind": "top",
-      "duration": 79,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T21:53:22+08:00",
-      "duration_source": "official_metadata",
-      "failures": 2
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/25/VIDEpziKtvJ3LzYjO537WVee261125.shtml",
-      "title": "[NBA]活塞客场大胜魔术",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/25/VIDESLpEGEBVlVII6xh5cR0z261125.shtml",
-      "title": "[NBA]塔图姆、保罗·乔治合砍69分 凯尔特人胜奇才",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/25/VIDEUDM0FSTqaiiv78co8V9S261125.shtml",
-      "title": "[NBA]弗拉格贡献两双 独行侠大胜掘金",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEbtSb9Ib1LZd44ERMOayq261125.shtml",
-      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 欧文集锦",
-      "date": "2026-11-25",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/25/92ca216a2ea84f55a8ce921cd05c768a-65292525-1.jpg",
-      "kind": "highlight",
-      "duration": 28,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T21:53:22+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEitEouMtwAeUSsm2lPBBM261125.shtml",
-      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 约基奇集锦",
-      "date": "2026-11-25",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/25/b81d971be93b440086fb5353dfdde7bd-65292427-1.jpg",
-      "kind": "highlight",
-      "duration": 36,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T05:29:46+08:00",
-      "duration_source": "official_metadata",
-      "failures": 3
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEMKGLqoj0l9jLGs5Se2P1261125.shtml",
-      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 默里集锦",
-      "date": "2026-11-25",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/25/aee32130954249ee8066082a6d297cac-65292441-1.jpg",
-      "kind": "highlight",
-      "duration": 55,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T05:29:46+08:00",
-      "duration_source": "official_metadata",
-      "failures": 3
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEuI7LT0IkUhaxv8zFDLKj261125.shtml",
-      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 集锦",
-      "date": "2026-11-25",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/25/c91f51f36fd5413faf445a5eac9eb7ff-65292245-1.jpg",
-      "kind": "highlight",
-      "duration": 264,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-24T03:01:58+08:00",
-      "duration_source": "official_metadata",
-      "failures": 2
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDE0FMbP92K9iBS0wIRkBch261125.shtml",
-      "title": "[NBA]NBA杯11月25日：独行侠VS掘金 弗拉格集锦",
-      "date": "2026-11-25",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/25/9dd089d9e19a433ba2410a6b60347359-65291863-1.jpg",
-      "kind": "highlight",
-      "duration": 131,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-24T03:01:58+08:00",
-      "duration_source": "official_metadata",
-      "failures": 2
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEvbVnCc7PDmauAodKbBDs261125.shtml",
-      "title": "[NBA]神来之笔！默里空中拉杆打成2+1",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDERG3OcQKHbTDRKA4h6wuz261125.shtml",
-      "title": "[NBA]克莱顿反击妙传 约翰逊献战斧劈扣",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDE5Zop3cj19QanL8K5rx1f261125.shtml",
-      "title": "[NBA]欧文突破重重防守 急停跳投命中",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEfCgVeh0q0dNGz2cAnqhO261125.shtml",
-      "title": "[NBA]手感火热！布劳恩干拔三分应声入网",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEXnmLinBdjITbnrciUePn261125.shtml",
-      "title": "[NBA]常规赛11月24日：马刺VS国王 比赛回顾",
-      "date": "2026-11-25",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/25/097c93eec3604ede9b4ae577401085f3-65290603-1.jpg",
-      "kind": "highlight",
-      "duration": 109,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-24T08:25:12+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEbMerr81e76HKbZJTq2jH261125.shtml",
-      "title": "[NBA]欧文击地妙传 弗拉格空切暴扣得手",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEfvnU6SOloivZKeQ55Jmk261125.shtml",
-      "title": "[NBA]掘金连续失误 弗拉格反击再送暴扣",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEfwvuTTmwUwRyL7FNQ2NA261125.shtml",
-      "title": "[NBA]常规赛11月24日：雷霆VS步行者 比赛回顾",
-      "date": "2026-11-25",
-      "image": "https://p4.img.cctvpic.com/fmspic/2026/11/25/f5126eee8c994346bb48f0c8ad7da5ec-65289739-1.jpg",
-      "kind": "highlight",
-      "duration": 97,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-24T08:25:12+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDESDf7Fv3avvYHtYCyt65k261125.shtml",
-      "title": "[NBA]马丁断球反击 弗拉格跟进暴扣打成2+1",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEEvVuunYLymlfriSMHdaO261125.shtml",
-      "title": "[NBA]约基奇挡拆造良机 默里三分应声入网",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEeAMBo1z2b4GGCvAdPCHL261125.shtml",
-      "title": "[NBA]马丁断球反击 极速快攻上演战斧劈扣",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDE2yTKhHD41qhQpKnzdvFw261125.shtml",
-      "title": "[NBA]终于进球！欧文顶着防守上篮得手",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDE3jVhTfH9y5KPyEAjNygN261125.shtml",
-      "title": "[NBA]加福德内传内 弗拉格送上双手暴扣",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEsKxGqSanVav4MoK0JuL2261125.shtml",
-      "title": "[NBA]常规赛11月24日：篮网VS森林狼 比赛回顾",
-      "date": "2026-11-25",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/25/4263603c4efd46aa957b8bb5e422cebc-65289407-1.jpg",
-      "kind": "highlight",
-      "duration": 99,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-24T08:25:12+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDE1Xg8jNtulF2TVHid6de8261125.shtml",
-      "title": "[NBA]常规赛11月24日：爵士VS湖人 比赛回顾",
-      "date": "2026-11-25",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/25/f836c89c88a44a17b19e4b189bf009b4-65289397-1.jpg",
-      "kind": "highlight",
-      "duration": 88,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-24T08:25:12+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEFiizthtswvWwVKEurMX3261125.shtml",
-      "title": "[NBA]克莱顿突破妙传 加福德篮下吃饼暴扣",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDECaMDmiDesBE2krZx10VF261125.shtml",
-      "title": "[NBA]面对弗拉格 默里突破抛投得手",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEKgSSU2FRY18kpUYSfzJz261125.shtml",
-      "title": "[NBA]常规赛11月24日：雄鹿VS猛龙 比赛回顾",
-      "date": "2026-11-25",
-      "image": "https://p3.img.cctvpic.com/fmspic/2026/11/25/2576ac0a69ae46569acd71d442ffeb7a-65289117-1.jpg",
-      "kind": "highlight",
-      "duration": 94,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-24T08:25:12+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDE9MkTQg4T2L8TtHoaZ1Y0261125.shtml",
-      "title": "[NBA]常规赛11月24日：快船VS火箭 比赛回顾",
-      "date": "2026-11-25",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/11/25/d83f7799e8984473b869014bc97d1d0d-65289137-1.jpg",
-      "kind": "highlight",
-      "duration": 93,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-24T08:25:12+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEwIgkEFYwWW2raY4qnooW261125.shtml",
-      "title": "[NBA]常规赛11月24日：骑士VS公牛 比赛回顾",
-      "date": "2026-11-25",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/11/25/eb83d9a8bee6414a9e8ccd44279a7ee7-65288875-1.jpg",
-      "kind": "highlight",
-      "duration": 77,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-24T16:54:45+08:00",
-      "duration_source": "official_metadata"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEdT85mwmgQLNy34yDS8Yc261125.shtml",
-      "title": "[NBA]三分如雨！弗拉格干拔三分空心入网",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEOG9sixTctOLY1dgLeUeh261125.shtml",
-      "title": "[NBA]常规赛11月24日：开拓者 VS 76人 比赛回顾",
-      "date": "2026-11-25",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/25/46fa2f5b638f4d3692a8fab8fe91489e-65288813-1.jpg",
-      "kind": "highlight",
-      "duration": 88,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T05:29:46+08:00",
-      "duration_source": "official_metadata",
-      "failures": 2
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDEt2nZSfXc096QvXYtBwxP261125.shtml",
-      "title": "[NBA]面对加福德 约基奇强突内线上篮得手",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDE5st38d6aVb86DrTABr7d261125.shtml",
-      "title": "[NBA]布劳恩再送助攻 约基奇空切上篮得手",
-      "date": "2026-11-25",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/25/VIDE3ncNXNFqRo7IMNHmdApC261125.shtml",
-      "title": "[NBA]布劳恩妙传 约翰逊三分应声入网",
-      "date": "2026-11-25",
       "image": "",
       "kind": "other",
       "duration": 0
