@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-26T03:52:30+08:00",
+  "updated_at": "2026-12-26T08:04:05+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/25/VIDEloijARxGgujXcf2t1zQF261225.shtml",
@@ -49,11 +49,10 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/23/3bcc1a98fe394897be14a5370c1a7146-66363997-1.jpg",
       "kind": "highlight",
       "duration": 162,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-23T19:31:16+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://sports.cctv.com/2026/12/23/VIDEKGEckbvsP5KyW3L1IE22261223.shtml",
@@ -76,7 +75,7 @@
       "kind": "highlight",
       "duration": 143,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T19:31:16+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -87,7 +86,7 @@
       "kind": "highlight",
       "duration": 115,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T19:31:16+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -98,7 +97,7 @@
       "kind": "highlight",
       "duration": 120,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T19:31:16+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -109,7 +108,7 @@
       "kind": "highlight",
       "duration": 65,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T19:31:16+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -387,9 +386,9 @@
       "kind": "long",
       "duration": 6668,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata",
-      "failures": 5,
+      "failures": 6,
       "last_error": "http_403"
     },
     {
@@ -673,9 +672,9 @@
       "kind": "long",
       "duration": 5552,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata",
-      "failures": 6,
+      "failures": 7,
       "last_error": "http_403"
     },
     {
@@ -1646,9 +1645,9 @@
       "kind": "long",
       "duration": 5713,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata",
-      "failures": 11,
+      "failures": 12,
       "last_error": "http_403"
     },
     {
@@ -2210,7 +2209,7 @@
       "kind": "highlight",
       "duration": 157,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T10:25:43+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2221,7 +2220,7 @@
       "kind": "highlight",
       "duration": 181,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T10:25:43+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2264,7 +2263,7 @@
       "kind": "highlight",
       "duration": 112,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T10:25:43+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2275,7 +2274,7 @@
       "kind": "highlight",
       "duration": 96,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T10:25:43+08:00",
+      "checked_at": "2026-12-26T08:04:05+08:00",
       "duration_source": "official_metadata"
     },
     {
