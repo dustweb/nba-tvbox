@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-26T13:58:26+08:00",
+  "updated_at": "2026-12-26T19:18:59+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/12/26/VIDEfcnUcJeF7QOfx36nvjvt261226.shtml",
@@ -9,9 +9,9 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/26/affcdfb30eeb460c80d2db3ddb4c3fa6-66450781-1.jpg",
       "kind": "highlight",
       "duration": 83,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-12-26T13:58:26+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -30,9 +30,9 @@
       "image": "https://p2.img.cctvpic.com/fmspic/2026/12/26/ada62167865c4ff0ac16fb9ec7121f0f-66450763-1.jpg",
       "kind": "highlight",
       "duration": 150,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-12-26T13:58:26+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -43,9 +43,9 @@
       "image": "https://p1.img.cctvpic.com/fmspic/2026/12/26/6cd6f360e6924213a02c28edc28e5550-66450113-1.jpg",
       "kind": "highlight",
       "duration": 168,
+      "probe_status": "manifest_unavailable",
       "checked_at": "2026-12-26T13:58:26+08:00",
       "duration_source": "official_metadata",
-      "probe_status": "manifest_unavailable",
       "failures": 1,
       "last_error": "http_403"
     },
@@ -56,9 +56,224 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/26/3dc9cf8a58f94eeb99c1cf979bd9a69e-66449987-1.jpg",
       "kind": "highlight",
       "duration": 178,
+      "probe_status": "not_rechecked",
       "checked_at": "2026-12-26T13:58:26+08:00",
+      "duration_source": "official_metadata"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/26/VIDEAkYuzJboAyebg7nTE2R5261226.shtml",
+      "title": "[NBA]文班亚马助马刺客场战胜尼克斯",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/26/VIDE27oLmX8NHUFQZ0K5Ia4z261226.shtml",
+      "title": "[NBA]全面开花 掘金战胜勇士",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/26/VIDEI9SY2DsgWZqfAyOutiKk261226.shtml",
+      "title": "[NBA]詹姆斯重回洛杉矶 76人上演逆转好戏",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEbwYkh9xxfAxP0qSjL4AV261226.shtml",
+      "title": "[NBA]常规赛12月26日：掘金VS勇士",
+      "date": "2026-12-26",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/26/0a1a5e7b3e5d451caf426dfd0d1bac2f-66452091-1.jpg",
+      "kind": "long",
+      "duration": 5515,
+      "checked_at": "2026-12-26T19:18:59+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEGIuW39lBLvOMotIWGG91261226.shtml",
+      "title": "[NBA]常规赛12月26日：掘金VS勇士 集锦",
+      "date": "2026-12-26",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/26/887d2206d0ce4080931f6c4f59cd0865-66451995-1.jpg",
+      "kind": "highlight",
+      "duration": 214,
+      "checked_at": "2026-12-26T19:18:59+08:00",
       "duration_source": "official_metadata",
       "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEIYO0jrDj2tmFvRxTMpYn261226.shtml",
+      "title": "[NBA]常规赛12月26日：掘金VS勇士 库里集锦",
+      "date": "2026-12-26",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/26/b4c2e252b9d445b084654ab2c233defa-66451927-1.jpg",
+      "kind": "highlight",
+      "duration": 76,
+      "checked_at": "2026-12-26T19:18:59+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEPGK3yg9cMEtEXwDJbhI3261226.shtml",
+      "title": "[NBA]常规赛12月26日：掘金VS勇士 默里集锦",
+      "date": "2026-12-26",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/26/c9960ca04f93470c9f486d03fb2de7f4-66451719-1.jpg",
+      "kind": "highlight",
+      "duration": 85,
+      "checked_at": "2026-12-26T19:18:59+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEmiVGun5wkCvvzCRPYnr5261226.shtml",
+      "title": "[NBA]格林手递手 库里干拔三分应声入网",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEmLWamkzMVcWsDBNhSE10261226.shtml",
+      "title": "[NBA]常规赛12月26日：掘金VS勇士 约基奇集锦",
+      "date": "2026-12-26",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/26/9ebdbeaab3c84b65905981907a9197c5-66451675-1.jpg",
+      "kind": "highlight",
+      "duration": 114,
+      "checked_at": "2026-12-26T19:18:59+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEDA6pzd5tutiuth4dqFkR261226.shtml",
+      "title": "[NBA]默里突破妙传 巴格利空接放篮得手",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDE7Ai57EEIGJYDnrC3e0BN261226.shtml",
+      "title": "[NBA]霍福德突破妙传 桑托斯上篮打成2+1",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDE5bHKos9iJ4EGQiK4XWN2261226.shtml",
+      "title": "[NBA]约基奇断球妙传 默里追身三分命中",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEOkv8ZGAKJB9toWoTXm13261226.shtml",
+      "title": "[NBA]勇士半场被断球 约基奇反击上篮得手",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEAKRcf7O3QWLB61baXNfm261226.shtml",
+      "title": "[NBA]常规赛12月23日：猛龙VS奇才 比赛回顾",
+      "date": "2026-12-26",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/26/bb5762d0d3e346aea2c40548eb9da338-66451569-1.jpg",
+      "kind": "highlight",
+      "duration": 160,
+      "checked_at": "2026-12-26T19:18:59+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEYmsTlkkTuBxMSSyRo5Z4261226.shtml",
+      "title": "[NBA]常规赛12月23日：活塞VS雷霆 比赛回顾",
+      "date": "2026-12-26",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/26/3a2bda3b790a4a00b4384c0c61dd09d2-66451421-1.jpg",
+      "kind": "highlight",
+      "duration": 157,
+      "checked_at": "2026-12-26T19:18:59+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDE14lckzeItM50AhzWnUMR261226.shtml",
+      "title": "[NBA]手感火热！默里干拔三分稳稳命中",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDERGJFE1Yog1YBbghUxNnA261226.shtml",
+      "title": "[NBA]格林妙传 伦德伯格双手暴扣得手",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEDRTIm8oHANCeyopPoxHW261226.shtml",
+      "title": "[NBA]尼昂妙传 佩顿跟进空接上篮得手",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEpEea1V2ZJIvAgbPVWatf261226.shtml",
+      "title": "[NBA]无惧约翰逊 伦德伯格三分稳稳命中",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEIb3RxaDhpZ4pIgOy2Wv5261226.shtml",
+      "title": "[NBA]佩顿妙传 库里底角三分应声入网",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDE60aNmNWVt0fDb3mN9P39261226.shtml",
+      "title": "[NBA]约默挡拆 默里干拔三分应声入网",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEpDHNu374o7QgwDv7E4m2261226.shtml",
+      "title": "[NBA]默里三分不中 约基奇篮下二次进攻得手",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDEDZQ8sjtUjAKZmLasgzD3261226.shtml",
+      "title": "[NBA]假传真上 约基奇断球反击上篮得手",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/26/VIDE51s7LNmEIfE5lK3Uz7AJ261226.shtml",
+      "title": "[NBA]伦德博格妙传 库里三分应声入网",
+      "date": "2026-12-26",
+      "image": "",
+      "kind": "other",
+      "duration": 0
     },
     {
       "url": "https://tv.cctv.com/2026/12/25/VIDEloijARxGgujXcf2t1zQF261225.shtml",
@@ -612,7 +827,7 @@
       "kind": "highlight",
       "duration": 97,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T19:52:35+08:00",
+      "checked_at": "2026-12-26T19:18:59+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -648,7 +863,7 @@
       "kind": "highlight",
       "duration": 96,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T19:52:35+08:00",
+      "checked_at": "2026-12-26T19:18:59+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -683,7 +898,7 @@
       "kind": "highlight",
       "duration": 106,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-23T19:52:35+08:00",
+      "checked_at": "2026-12-26T19:18:59+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2503,9 +2718,9 @@
       "kind": "long",
       "duration": 5849,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-25T14:07:58+08:00",
+      "checked_at": "2026-12-26T19:18:59+08:00",
       "duration_source": "official_metadata",
-      "failures": 20,
+      "failures": 21,
       "last_error": "http_403"
     },
     {
@@ -2844,9 +3059,9 @@
       "kind": "long",
       "duration": 6179,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-25T14:07:58+08:00",
+      "checked_at": "2026-12-26T19:18:59+08:00",
       "duration_source": "official_metadata",
-      "failures": 23,
+      "failures": 24,
       "last_error": "http_403"
     },
     {

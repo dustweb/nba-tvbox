@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T05:58:22+00:00",
+  "checked_at": "2026-12-26T11:18:52+00:00",
   "status": "ok",
   "verified_mp4": 1,
   "categories": {
@@ -7,9 +7,7 @@
   },
   "counts": {
     "completed_events": 18,
-    "scoreboard_days_ok": 4,
-    "summaries_attempted": 2,
-    "eligible_candidates": 0
+    "scoreboard_days_ok": 4
   },
   "scoreboard_days": {
     "20261226": "ok",
@@ -17,98 +15,8 @@
     "20261224": "ok",
     "20261223": "ok"
   },
-  "filter_reasons": {
-    "videos_seen": 28,
-    "explicit_access_restriction": 28
-  },
-  "summary_schema": [
-    {
-      "event_id": "401909100",
-      "summary_fields": [
-        "againstTheSpread",
-        "article",
-        "boxscore",
-        "broadcasts",
-        "format",
-        "gameInfo",
-        "header",
-        "injuries",
-        "leaders",
-        "meta",
-        "news",
-        "odds",
-        "pickcenter",
-        "plays",
-        "seasonseries",
-        "standings",
-        "videos",
-        "wallclockAvailable",
-        "winprobability"
-      ],
-      "videos_type": "list",
-      "videos_count": 15,
-      "first_video_fields": [
-        "ad",
-        "cerebroId",
-        "description",
-        "deviceRestrictions",
-        "duration",
-        "geoRestrictions",
-        "headline",
-        "id",
-        "lastModified",
-        "links",
-        "originalPublishDate",
-        "source",
-        "thumbnail",
-        "timeRestrictions",
-        "tracking"
-      ]
-    },
-    {
-      "event_id": "401909099",
-      "summary_fields": [
-        "againstTheSpread",
-        "article",
-        "boxscore",
-        "broadcasts",
-        "format",
-        "gameInfo",
-        "header",
-        "injuries",
-        "leaders",
-        "meta",
-        "news",
-        "odds",
-        "pickcenter",
-        "plays",
-        "seasonseries",
-        "standings",
-        "videos",
-        "wallclockAvailable",
-        "winprobability"
-      ],
-      "videos_type": "list",
-      "videos_count": 13,
-      "first_video_fields": [
-        "ad",
-        "cerebroId",
-        "description",
-        "deviceRestrictions",
-        "duration",
-        "geoRestrictions",
-        "headline",
-        "id",
-        "lastModified",
-        "links",
-        "originalPublishDate",
-        "source",
-        "thumbnail",
-        "timeRestrictions",
-        "tracking"
-      ]
-    }
-  ],
-  "decode_sample": "not_available",
+  "filter_reasons": {},
+  "summary_schema": [],
+  "decode_sample": "decode_ok",
   "note": "MP4 header and optional short decode are cloud checks, not TV acceptance."
 }
