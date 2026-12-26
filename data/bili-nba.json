@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:23:23+00:00",
+  "updated_at": "2026-12-26T11:08:09+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -1265,7 +1265,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-12T19:51:56+00:00"
+      "checked_at": "2026-12-26T11:08:09+00:00"
     },
     {
       "id": "BV1hYa16FEWd",
@@ -1288,7 +1288,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-12T19:51:56+00:00"
+      "checked_at": "2026-12-26T11:08:09+00:00"
     },
     {
       "id": "BV1kua161Eyk",
@@ -2740,6 +2740,29 @@
       "checked_at": "2026-12-24T11:44:01+00:00"
     },
     {
+      "id": "BV1a7gA69E59",
+      "bvid": "BV1a7gA69E59",
+      "cid": 40895512772,
+      "owner_mid": 1744580599,
+      "title": "以为库里只会三分？这控球技巧同样也是降维打击！",
+      "date": "2026-08-14",
+      "pubdate": 1786705200,
+      "duration": 211,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1a7gA69E59/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40895512772,
+          "duration": 211,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-26T11:08:09+00:00"
+    },
+    {
       "id": "BV1PSgF6KEp4",
       "bvid": "BV1PSgF6KEp4",
       "cid": 40891712488,
@@ -2970,6 +2993,52 @@
       "checked_at": "2026-12-25T11:39:46+00:00"
     },
     {
+      "id": "BV1KKut6LEhw",
+      "bvid": "BV1KKut6LEhw",
+      "cid": 40670790479,
+      "owner_mid": 1744580599,
+      "title": "《关于我明明是个中锋，却总能把球传到你想不到的地方这件事》",
+      "date": "2026-08-07",
+      "pubdate": 1786096800,
+      "duration": 212,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1KKut6LEhw/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40670790479,
+          "duration": 212,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-26T11:08:09+00:00"
+    },
+    {
+      "id": "BV1VsMS6UEFS",
+      "bvid": "BV1VsMS6UEFS",
+      "cid": 40639792194,
+      "owner_mid": 1744580599,
+      "title": "将传球演绎成一门艺术｜基德生涯最佳45次助攻合集",
+      "date": "2026-08-06",
+      "pubdate": 1786010400,
+      "duration": 693,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1VsMS6UEFS/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40639792194,
+          "duration": 693,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-26T11:08:09+00:00"
+    },
+    {
       "id": "BV1khMr6rEPR",
       "bvid": "BV1khMr6rEPR",
       "cid": 40605978006,
@@ -2991,6 +3060,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-25T11:39:46+00:00"
+    },
+    {
+      "id": "BV1v1Mr6wEGU",
+      "bvid": "BV1v1Mr6wEGU",
+      "cid": 40607088821,
+      "owner_mid": 1744580599,
+      "title": "控场大师！保罗生涯助攻名场面混剪",
+      "date": "2026-08-05",
+      "pubdate": 1785924000,
+      "duration": 75,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1v1Mr6wEGU/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40607088821,
+          "duration": 75,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-26T11:08:09+00:00"
     },
     {
       "id": "BV1iquF6nEeq",
@@ -3359,98 +3451,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-25T21:23:23+00:00"
-    },
-    {
-      "id": "BV1dugZ6mEWS",
-      "bvid": "BV1dugZ6mEWS",
-      "cid": 40338459383,
-      "owner_mid": 1744580599,
-      "title": "詹姆斯波普76人重聚——一起来杯好茶摇一摇🥤",
-      "date": "2026-07-27",
-      "pubdate": 1785132780,
-      "duration": 23,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1dugZ6mEWS/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40338459383,
-          "duration": 23,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-25T21:23:23+00:00"
-    },
-    {
-      "id": "BV1XaJA62ED9",
-      "bvid": "BV1XaJA62ED9",
-      "cid": 39107889919,
-      "owner_mid": 1744580599,
-      "title": "总决赛G5十佳球：哈特命中高难度2+1 文班突破暴力劈扣",
-      "date": "2026-06-14",
-      "pubdate": 1781420400,
-      "duration": 167,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1XaJA62ED9/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 39107889919,
-          "duration": 167,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-24T11:44:01+00:00"
-    },
-    {
-      "id": "BV1K5Ev6xE99",
-      "bvid": "BV1K5Ev6xE99",
-      "cid": 39032848548,
-      "owner_mid": 1744580599,
-      "title": "总决赛G4十佳球：布伦森强突抛投 阿努诺比补篮绝杀",
-      "date": "2026-06-11",
-      "pubdate": 1781163856,
-      "duration": 181,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1K5Ev6xE99/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 39032848548,
-          "duration": 181,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-24T11:44:01+00:00"
-    },
-    {
-      "id": "BV1eNEj6UEKu",
-      "bvid": "BV1eNEj6UEKu",
-      "cid": 38979307903,
-      "owner_mid": 1744580599,
-      "title": "总决赛G3十佳球：布伦森神奇2+1、哈珀双手滑翔暴扣",
-      "date": "2026-06-09",
-      "pubdate": 1780990200,
-      "duration": 158,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1eNEj6UEKu/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 38979307903,
-          "duration": 158,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-24T11:44:01+00:00"
     }
   ]
 }
