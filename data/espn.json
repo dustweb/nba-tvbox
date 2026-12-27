@@ -1,7 +1,7 @@
 {
   "source": "ESPN public NBA game summaries",
   "status": "ok",
-  "updated_at": "2026-12-27T05:50:53+00:00",
+  "updated_at": "2026-12-27T11:28:29+00:00",
   "items": [
     {
       "id": "50853193",
@@ -570,13 +570,13 @@
     },
     "401909100": {
       "date": "2026-12-26",
-      "checked_at": "2026-12-26T05:58:22+00:00",
+      "checked_at": "2026-12-27T11:28:29+00:00",
       "schema_revision": 2,
       "denied": false
     },
     "401909099": {
       "date": "2026-12-25",
-      "checked_at": "2026-12-26T05:58:22+00:00",
+      "checked_at": "2026-12-27T11:28:29+00:00",
       "schema_revision": 2,
       "denied": false
     },
@@ -619,6 +619,12 @@
     "401910190": {
       "date": "2026-12-26",
       "checked_at": "2026-12-27T05:50:53+00:00",
+      "schema_revision": 2,
+      "denied": false
+    },
+    "401910194": {
+      "date": "2026-12-27",
+      "checked_at": "2026-12-27T11:28:29+00:00",
       "schema_revision": 2,
       "denied": false
     }
