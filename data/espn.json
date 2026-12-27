@@ -1,26 +1,8 @@
 {
   "source": "ESPN public NBA game summaries",
-  "status": "ok",
-  "updated_at": "2026-12-27T11:28:29+00:00",
-  "items": [
-    {
-      "id": "50853193",
-      "event_id": "401910159",
-      "date": "2026-12-22",
-      "teams": [
-        "CHA",
-        "PHI"
-      ],
-      "title": "76ers tough defense leads to an Anfernee Simons bucket",
-      "kind": "clip",
-      "duration": 27,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/dm_261221_76ers/dm_261221_76ers.mp4",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910159",
-      "expires": "",
-      "probe": "mp4_header_ok",
-      "checked_at": "2026-12-24T11:58:31+00:00"
-    }
-  ],
+  "status": "no_verified_media",
+  "updated_at": "2026-12-27T13:24:56+00:00",
+  "items": [],
   "events": {
     "401910091": {
       "date": "2026-12-13",
