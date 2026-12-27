@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:12:58+00:00",
+  "updated_at": "2026-12-27T11:17:16+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -601,6 +601,29 @@
       "checked_at": "2026-12-21T23:07:21+00:00"
     },
     {
+      "id": "BV1vnyGzpEV4",
+      "bvid": "BV1vnyGzpEV4",
+      "cid": 43812982612,
+      "owner_mid": 1744580599,
+      "title": "关键一击定乾坤！2018年勇士对快船，库里狂砍42分最后0.5秒突破上篮准绝杀！",
+      "date": "2026-11-22",
+      "pubdate": 1795348800,
+      "duration": 36,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1vnyGzpEV4/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43812982612,
+          "duration": 36,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-27T11:17:16+00:00"
+    },
+    {
       "id": "BV1ZKyhzyEUU",
       "bvid": "BV1ZKyhzyEUU",
       "cid": 43782966298,
@@ -760,6 +783,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-26T20:12:58+00:00"
+    },
+    {
+      "id": "BV13MWs67En2",
+      "bvid": "BV13MWs67En2",
+      "cid": 43451091928,
+      "owner_mid": 1744580599,
+      "title": "三分雨下不停！21年库里面对老鹰轰下50分🔥",
+      "date": "2026-11-09",
+      "pubdate": 1794225600,
+      "duration": 101,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV13MWs67En2/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 43451091928,
+          "duration": 101,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-27T11:17:16+00:00"
     },
     {
       "id": "BV13E4m1978w",
@@ -992,6 +1038,29 @@
       "checked_at": "2026-12-23T21:24:08+00:00"
     },
     {
+      "id": "BV1UDnm6KEro",
+      "bvid": "BV1UDnm6KEro",
+      "cid": 42952360026,
+      "owner_mid": 1744580599,
+      "title": "重温揭幕日🎬库里赛季首夜40分，首节狂轰24分！",
+      "date": "2026-10-22",
+      "pubdate": 1792670400,
+      "duration": 125,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1UDnm6KEro/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42952360026,
+          "duration": 125,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-27T11:17:16+00:00"
+    },
+    {
       "id": "BV1DznF6MEXG",
       "bvid": "BV1DznF6MEXG",
       "cid": 42888921433,
@@ -1015,6 +1084,29 @@
       "checked_at": "2026-12-14T06:33:53+00:00"
     },
     {
+      "id": "BV1ASnE65EFJ",
+      "bvid": "BV1ASnE65EFJ",
+      "cid": 42861528774,
+      "owner_mid": 1744580599,
+      "title": "当库里听到外界对他们本赛季的期望仅仅是打进季后赛......",
+      "date": "2026-10-19",
+      "pubdate": 1792411200,
+      "duration": 23,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1ASnE65EFJ/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42861528774,
+          "duration": 23,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-27T11:17:16+00:00"
+    },
+    {
       "id": "BV1nhJe6UEUF",
       "bvid": "BV1nhJe6UEUF",
       "cid": 42814867892,
@@ -1036,6 +1128,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-23T21:24:08+00:00"
+    },
+    {
+      "id": "BV1wrJ66KEEQ",
+      "bvid": "BV1wrJ66KEEQ",
+      "cid": 42751823576,
+      "owner_mid": 1744580599,
+      "title": "库里，你，是我的三分神！",
+      "date": "2026-10-15",
+      "pubdate": 1792062000,
+      "duration": 1017,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1wrJ66KEEQ/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42751823576,
+          "duration": 1017,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-27T11:17:16+00:00"
     },
     {
       "id": "BV1bjJ16ZEjT",
@@ -1265,7 +1380,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-13T19:17:42+00:00"
+      "checked_at": "2026-12-27T11:17:16+00:00"
     },
     {
       "id": "BV18JHz6EEZJ",
@@ -1357,7 +1472,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-13T06:31:34+00:00"
+      "checked_at": "2026-12-27T11:17:16+00:00"
     },
     {
       "id": "BV11EYN63Edg",
@@ -1449,7 +1564,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-13T19:17:42+00:00"
+      "checked_at": "2026-12-27T11:17:16+00:00"
     },
     {
       "id": "BV18wa46zEnK",
@@ -1771,7 +1886,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-13T06:31:34+00:00"
+      "checked_at": "2026-12-27T11:17:16+00:00"
     },
     {
       "id": "BV1vzeF6LEiC",
@@ -1841,29 +1956,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-26T20:12:58+00:00"
-    },
-    {
-      "id": "BV1rQY66vESL",
-      "bvid": "BV1rQY66vESL",
-      "cid": 41876652226,
-      "owner_mid": 1744580599,
-      "title": "温馨提示：该视频不含AI生成画面👀",
-      "date": "2026-09-14",
-      "pubdate": 1789383600,
-      "duration": 127,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1rQY66vESL/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 41876652226,
-          "duration": 127,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV1VUYr64E7J",
@@ -2002,29 +2094,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-15T12:49:42+00:00"
-    },
-    {
-      "id": "BV1ZjYK6hEcH",
-      "bvid": "BV1ZjYK6hEcH",
-      "cid": 41745514918,
-      "owner_mid": 1744580599,
-      "title": "38岁依旧无解｜重温2025-2026赛季库里高光时刻",
-      "date": "2026-09-10",
-      "pubdate": 1789041600,
-      "duration": 318,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1ZjYK6hEcH/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 41745514918,
-          "duration": 318,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV1z2Ys6QEB8",
@@ -2301,29 +2370,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-13T19:17:42+00:00"
-    },
-    {
-      "id": "BV1QM8X6kEc2",
-      "bvid": "BV1QM8X6kEc2",
-      "cid": 41309111276,
-      "owner_mid": 1744580599,
-      "title": "时间所剩无几？把球交给库里！盘点库里生涯那些不可思议的压哨进球",
-      "date": "2026-08-26",
-      "pubdate": 1787742000,
-      "duration": 194,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1QM8X6kEc2/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 41309111276,
-          "duration": 194,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-13T06:31:34+00:00"
     },
     {
       "id": "BV1t58X6BEzt",
@@ -3405,52 +3451,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-25T21:23:23+00:00"
-    },
-    {
-      "id": "BV1UU3y6qErK",
-      "bvid": "BV1UU3y6qErK",
-      "cid": 40397704181,
-      "owner_mid": 1744580599,
-      "title": "从8号到24号，从小飞侠到黑曼巴！科比生涯40佳球回顾！",
-      "date": "2026-07-29",
-      "pubdate": 1785315600,
-      "duration": 655,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1UU3y6qErK/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40397704181,
-          "duration": 655,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-25T21:23:23+00:00"
-    },
-    {
-      "id": "BV1Gd3r6KE4P",
-      "bvid": "BV1Gd3r6KE4P",
-      "cid": 40393510863,
-      "owner_mid": 1744580599,
-      "title": "载入史册！欧文16年圣诞大战3.4秒后仰跳投绝杀勇士！",
-      "date": "2026-07-29",
-      "pubdate": 1785308400,
-      "duration": 146,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1Gd3r6KE4P/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40393510863,
-          "duration": 146,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-26T20:12:58+00:00"
     }
   ]
 }
