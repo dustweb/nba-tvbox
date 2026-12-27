@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-27T21:24:58+08:00",
+  "updated_at": "2026-12-28T02:54:15+08:00",
   "items": [
     {
       "url": "https://sports.cctv.com/2026/12/27/VIDEB3R550SdEiJUed4v0n09261227.shtml",
@@ -511,9 +511,9 @@
       "kind": "long",
       "duration": 5079,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-27T02:53:42+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata",
-      "failures": 4,
+      "failures": 5,
       "last_error": "http_403"
     },
     {
@@ -1763,7 +1763,7 @@
       "kind": "highlight",
       "duration": 22,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T14:07:58+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2099,7 +2099,7 @@
       "kind": "highlight",
       "duration": 82,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2110,7 +2110,7 @@
       "kind": "highlight",
       "duration": 63,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2121,7 +2121,7 @@
       "kind": "highlight",
       "duration": 42,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2132,7 +2132,7 @@
       "kind": "highlight",
       "duration": 127,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2143,7 +2143,7 @@
       "kind": "highlight",
       "duration": 185,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2155,7 +2155,7 @@
       "kind": "highlight",
       "duration": 91,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2183,7 +2183,7 @@
       "kind": "highlight",
       "duration": 128,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T06:58:52+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2203,7 +2203,7 @@
       "kind": "highlight",
       "duration": 95,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T14:07:58+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2393,9 +2393,9 @@
       "kind": "long",
       "duration": 6021,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-27T02:53:42+08:00",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata",
-      "failures": 15,
+      "failures": 16,
       "last_error": "http_403"
     },
     {
@@ -3231,10 +3231,11 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/9fab21f0810143738a46d579672d2625-65411577-1.jpg",
       "kind": "long",
       "duration": 6179,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-27T21:24:58+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-28T02:54:15+08:00",
       "duration_source": "official_metadata",
-      "failures": 24
+      "failures": 25,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/11/28/VIDE7bedwEdSkhcGEzUsfgHV261128.shtml",
@@ -3272,34 +3273,6 @@
       "url": "https://tv.cctv.com/2026/11/28/VIDEPM0tZdwg9tm35nR941Cy261128.shtml",
       "title": "[NBA]马刺胜湖人晋级NBA杯八强",
       "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/27/VIDEVBQDBvgJf9BK8TuAhp0b261127.shtml",
-      "title": "[NBA]布里奇斯三分绝杀领衔上周NBA十佳球",
-      "date": "2026-11-27",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/27/cb0326c2f83449bb854b11df35b79a90-65384839-1.jpg",
-      "kind": "top",
-      "duration": 164,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T19:49:49+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/27/VIDEPRBZUVB3kw7815w6IWNZ261127.shtml",
-      "title": "[NBA]杜兰特生涯里程碑 火箭战胜太阳",
-      "date": "2026-11-27",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/27/VIDE2uBDoxVPXJof1b4JzGsA261127.shtml",
-      "title": "[NBA]骑士双后卫空砍58分 尼克斯末节逆转取胜",
-      "date": "2026-11-27",
       "image": "",
       "kind": "other",
       "duration": 0
