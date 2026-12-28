@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-28T21:44:01+08:00",
+  "updated_at": "2026-12-29T03:06:33+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/28/VIDEabibYW6BRnDrTUxG5rHL261228.shtml",
@@ -24,6 +24,25 @@
     {
       "url": "https://tv.cctv.com/2026/12/28/VIDEDJTcve6hlGqH3g2YWpjX261228.shtml",
       "title": "[NBA]九人因伤缺阵 雷霆爆冷胜火箭",
+      "date": "2026-12-28",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/28/VIDEmkpdoJGKj5X8fYcxbIXY261228.shtml",
+      "title": "[NBA]卡特·布莱恩特战斧劈扣领衔12月28日NBA五佳球",
+      "date": "2026-12-28",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/28/fcba4bf6fec14183ad758f19d7e0f9bf-66511671-1.jpg",
+      "kind": "top",
+      "duration": 75,
+      "checked_at": "2026-12-29T03:06:33+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/28/VIDEg1HjCSLwECvHhwKMBmdi261228.shtml",
+      "title": "[NBA]战胜奇才 骑士取得四连胜",
       "date": "2026-12-28",
       "image": "",
       "kind": "other",
@@ -538,9 +557,9 @@
       "kind": "long",
       "duration": 5079,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-28T02:54:15+08:00",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata",
-      "failures": 5,
+      "failures": 6,
       "last_error": "http_403"
     },
     {
@@ -935,7 +954,7 @@
       "kind": "highlight",
       "duration": 67,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-26T03:52:30+08:00",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1464,11 +1483,10 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/18/f266f2131d554f1faa7092c04390ca59-66227719-1.jpg",
       "kind": "top",
       "duration": 73,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-26T03:52:30+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
-      "last_error": "http_403"
+      "failures": 2
     },
     {
       "url": "https://tv.cctv.com/2026/12/18/VIDEHAYAXlIRKbIwFH0po0uM261218.shtml",
@@ -1584,10 +1602,11 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/16/18589f80e91f450bb6e5a2aca179bc9c-66145035-1.jpg",
       "kind": "long",
       "duration": 6325,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-28T21:44:01+08:00",
+      "probe_status": "manifest_unavailable",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata",
-      "failures": 11
+      "failures": 12,
+      "last_error": "http_403"
     },
     {
       "url": "https://sports.cctv.com/2026/12/16/VIDE084mqyzTXMsnCEkBjbkz261216.shtml",
@@ -1812,7 +1831,7 @@
       "kind": "long",
       "duration": 6786,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-28T21:44:01+08:00",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata",
       "failures": 13
     },
@@ -2067,11 +2086,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/13/f326b311daa14cc289af76a9e0a576e5-66018257-1.jpg",
       "kind": "highlight",
       "duration": 77,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-26T03:52:30+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata",
-      "failures": 1,
-      "last_error": "http_403"
+      "failures": 1
     },
     {
       "url": "https://tv.cctv.com/2026/12/13/VIDEhMaCKySBuVBubdvuuSsT261213.shtml",
@@ -2080,11 +2098,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/13/6c4370afaf2d4780b9a2dbb95a63e8dc-66033899-1.jpg",
       "kind": "top",
       "duration": 67,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-26T03:52:30+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
-      "last_error": "http_403"
+      "failures": 2
     },
     {
       "url": "https://tv.cctv.com/2026/12/13/VIDE90tTt64hpSdN4Xi673fV261213.shtml",
@@ -2394,7 +2411,7 @@
       "kind": "top",
       "duration": 69,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-26T03:52:30+08:00",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2421,9 +2438,9 @@
       "kind": "long",
       "duration": 6021,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-28T02:54:15+08:00",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata",
-      "failures": 16,
+      "failures": 17,
       "last_error": "http_403"
     },
     {
@@ -2610,7 +2627,7 @@
       "kind": "highlight",
       "duration": 159,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-26T03:52:30+08:00",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2754,7 +2771,7 @@
       "kind": "long",
       "duration": 5739,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-28T21:44:01+08:00",
+      "checked_at": "2026-12-29T03:06:33+08:00",
       "duration_source": "official_metadata",
       "failures": 18
     },
@@ -3159,147 +3176,6 @@
       "url": "https://tv.cctv.com/2026/11/29/VIDEuqEG6J2fFyZDnRhxscIF261129.shtml",
       "title": "[NBA]雷霆遭遇四连败",
       "date": "2026-11-29",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDErZMIEfkTLc9qUSzFWAEc261128.shtml",
-      "title": "[NBA]哈珀抢断快速反击 拉杆飞身上篮得手",
-      "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDEidPr2zi8z7YNZghq89SI261128.shtml",
-      "title": "[NBA]东契奇中路突破 罚球线急停抛投打进",
-      "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/28/VIDEWg6AUx3p1NsiT2qFVGfy261128.shtml",
-      "title": "[NBA]杨瀚森：只想证明自己有能力在NBA立足",
-      "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDEHTW6b9iV41k58C4C2Da8261128.shtml",
-      "title": "[NBA]NBA杯11月28日：湖人VS马刺 东契奇集锦",
-      "date": "2026-11-28",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/b5c44a24dafe4bf78733c3d5cc8c5840-65410301-1.jpg",
-      "kind": "highlight",
-      "duration": 179,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-28T07:57:59+08:00",
-      "duration_source": "official_metadata",
-      "failures": 3
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDEYAXH5ZkrgG23MRfwqiQe261128.shtml",
-      "title": "[NBA]NBA杯11月28日：湖人VS马刺 卡斯尔集锦",
-      "date": "2026-11-28",
-      "image": "https://p2.img.cctvpic.com/fmspic/2026/11/28/77d689d04f9d405e86a30329ba3af2df-65410115-1.jpg",
-      "kind": "highlight",
-      "duration": 91,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-28T21:44:01+08:00",
-      "duration_source": "official_metadata",
-      "failures": 2
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDExWcbkxKOkKRM7KENA3zu261128.shtml",
-      "title": "[NBA]塞克斯顿强突篮下 急停跳投命中2+1",
-      "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDEGWWp7vP316QysGEGrmQ4261128.shtml",
-      "title": "[NBA]东契奇控球过半场 虚晃跳投打进2+1",
-      "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDEtsAwnxpqRgHNX3EzNqbB261128.shtml",
-      "title": "[NBA]福克斯断球再反击 加速突破拉杆上篮",
-      "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDEeuJjoOl7jkwOnaCtPdWl261128.shtml",
-      "title": "[NBA]塞克斯顿外线突破 高抛挑战文班亚马",
-      "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDEbty1QcLsRZddfR5IRfGz261128.shtml",
-      "title": "[NBA]卡斯尔高抛助攻 科内特空接双手暴扣",
-      "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDE4gfSi3AWPxXZUypYYqgO261128.shtml",
-      "title": "[NBA]NBA杯11月28日：湖人VS马刺",
-      "date": "2026-11-28",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/9fab21f0810143738a46d579672d2625-65411577-1.jpg",
-      "kind": "long",
-      "duration": 6179,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-28T02:54:15+08:00",
-      "duration_source": "official_metadata",
-      "failures": 25,
-      "last_error": "http_403"
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDE7bedwEdSkhcGEzUsfgHV261128.shtml",
-      "title": "[NBA]NBA杯11月28日：湖人VS马刺 集锦",
-      "date": "2026-11-28",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/11/28/5e62804d509c40808914cd076ec8a158-65411445-1.jpg",
-      "kind": "highlight",
-      "duration": 228,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-28T21:44:01+08:00",
-      "duration_source": "official_metadata",
-      "failures": 1
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDE8TmGFfIA1iu9L3CRll2j261128.shtml",
-      "title": "[NBA]卡斯尔弧顶被放空 三分命中一箭穿心",
-      "date": "2026-11-28",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://sports.cctv.com/2026/11/28/VIDEJb67yEp0OS9apmLZ7Cyd261128.shtml",
-      "title": "[NBA]NBA杯11月28日：湖人VS马刺 文班亚马集锦",
-      "date": "2026-11-28",
-      "image": "https://p5.img.cctvpic.com/fmspic/2026/11/28/4de5fbc34b6b4c6f91ad34b9b7d82bd1-65410131-1.jpg",
-      "kind": "highlight",
-      "duration": 102,
-      "probe_status": "not_rechecked",
-      "checked_at": "2026-12-26T21:12:07+08:00",
-      "duration_source": "official_metadata",
-      "failures": 4
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/28/VIDEPM0tZdwg9tm35nR941Cy261128.shtml",
-      "title": "[NBA]马刺胜湖人晋级NBA杯八强",
-      "date": "2026-11-28",
       "image": "",
       "kind": "other",
       "duration": 0
