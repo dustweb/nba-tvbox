@@ -1,7 +1,18 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-28T07:57:59+08:00",
+  "updated_at": "2026-12-28T14:43:44+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2026/12/28/VIDEabibYW6BRnDrTUxG5rHL261228.shtml",
+      "title": "[NBA]弗拉格双手隔扣领衔12月27日五佳球",
+      "date": "2026-12-28",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/28/7fba24b6537e43d3b11484a6ea99b769-66487717-1.jpg",
+      "kind": "top",
+      "duration": 79,
+      "checked_at": "2026-12-28T14:43:44+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
     {
       "url": "https://sports.cctv.com/2026/12/27/VIDEB3R550SdEiJUed4v0n09261227.shtml",
       "title": "[NBA]常规赛12月26日：马刺VS尼克斯 比赛回顾",
@@ -766,7 +777,7 @@
       "kind": "top",
       "duration": 167,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T21:53:22+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -835,9 +846,9 @@
       "kind": "long",
       "duration": 6668,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-27T13:50:59+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata",
-      "failures": 7,
+      "failures": 8,
       "last_error": "http_403"
     },
     {
@@ -1118,9 +1129,9 @@
       "kind": "long",
       "duration": 5552,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-27T13:50:59+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata",
-      "failures": 8,
+      "failures": 9,
       "last_error": "http_403"
     },
     {
@@ -1811,7 +1822,7 @@
       "kind": "highlight",
       "duration": 122,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T19:49:49+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1822,7 +1833,7 @@
       "kind": "highlight",
       "duration": 137,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T19:49:49+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1864,11 +1875,10 @@
       "image": "https://p5.img.cctvpic.com/fmspic/2026/12/13/0b13759f7d1c4d58844b29f799b5c609-66020969-1.jpg",
       "kind": "highlight",
       "duration": 62,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-25T21:53:22+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
-      "last_error": "http_403"
+      "failures": 2
     },
     {
       "url": "https://sports.cctv.com/2026/12/13/VIDE8N5EhhnE28FcKceuvje9261213.shtml",
@@ -1886,7 +1896,7 @@
       "kind": "highlight",
       "duration": 70,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T21:53:22+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -1906,7 +1916,7 @@
       "kind": "highlight",
       "duration": 84,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T21:53:22+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1949,7 +1959,7 @@
       "kind": "highlight",
       "duration": 77,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T21:53:22+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1992,7 +2002,7 @@
       "kind": "highlight",
       "duration": 80,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-25T21:53:22+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2086,9 +2096,9 @@
       "kind": "long",
       "duration": 5713,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-27T13:50:59+08:00",
+      "checked_at": "2026-12-28T14:43:44+08:00",
       "duration_source": "official_metadata",
-      "failures": 13,
+      "failures": 14,
       "last_error": "http_403"
     },
     {
