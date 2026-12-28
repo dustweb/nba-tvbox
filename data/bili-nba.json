@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:48:25+00:00",
+  "updated_at": "2026-12-28T13:27:15+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -230,7 +230,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
+      "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
       "id": "BV12zkpzAEzR",
@@ -483,7 +483,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
+      "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
       "id": "BV19A1MzGEoK",
@@ -644,7 +644,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
+      "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
       "id": "BV1xtsv6ME3y",
@@ -690,7 +690,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
+      "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
       "id": "BV1Lcsg6SEm3",
@@ -1127,7 +1127,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
+      "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
       "id": "BV1ASnE65EFJ",
@@ -1357,7 +1357,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
+      "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
       "id": "BV1AVHS6PE8b",
@@ -1475,29 +1475,6 @@
       "checked_at": "2026-12-27T11:17:16+00:00"
     },
     {
-      "id": "BV18JHz6EEZJ",
-      "bvid": "BV18JHz6EEZJ",
-      "cid": 42444457700,
-      "owner_mid": 1744580599,
-      "title": "焕然一新！詹姆斯&布朗亮相76人公开训练",
-      "date": "2026-10-04",
-      "pubdate": 1791081662,
-      "duration": 80,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV18JHz6EEZJ/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 42444457700,
-          "duration": 80,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
-    },
-    {
       "id": "BV1VzHh6YEL6",
       "bvid": "BV1VzHh6YEL6",
       "cid": 42414703298,
@@ -1587,7 +1564,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-15T12:49:42+00:00"
+      "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
       "id": "BV1sJYN66Emz",
@@ -1705,29 +1682,6 @@
       "checked_at": "2026-12-27T11:17:16+00:00"
     },
     {
-      "id": "BV18wa46zEnK",
-      "bvid": "BV18wa46zEnK",
-      "cid": 42236248573,
-      "owner_mid": 1744580599,
-      "title": "这里的人说话都好听👀詹姆斯MSG经典名场面🎬",
-      "date": "2026-09-27",
-      "pubdate": 1790506800,
-      "duration": 1211,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV18wa46zEnK/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 42236248573,
-          "duration": 1211,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
-    },
-    {
       "id": "BV1VbhD65EYx",
       "bvid": "BV1VbhD65EYx",
       "cid": 42208922569,
@@ -1795,29 +1749,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-19T19:53:33+00:00"
-    },
-    {
-      "id": "BV15DaA6mE37",
-      "bvid": "BV15DaA6mE37",
-      "cid": 42158459918,
-      "owner_mid": 1744580599,
-      "title": "詹姆斯，只是略懂“火锅”！",
-      "date": "2026-09-24",
-      "pubdate": 1790251200,
-      "duration": 1195,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV15DaA6mE37/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 42158459918,
-          "duration": 1195,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
     },
     {
       "id": "BV1ZsaP6WEV4",
@@ -1909,7 +1840,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-14T06:33:53+00:00"
+      "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
       "id": "BV1JGev6DEZY",
@@ -2047,7 +1978,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-15T12:49:42+00:00"
+      "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
       "id": "BV1NSej6CEPa",
