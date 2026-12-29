@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:38:02+08:00",
+  "updated_at": "2026-12-29T21:08:16+08:00",
   "catalogue": "ok",
   "total": 336,
   "categories": {
@@ -10,8 +10,8 @@
   },
   "probe_status": {
     "untested": 198,
-    "not_rechecked": 119,
-    "manifest_unavailable": 19
+    "not_rechecked": 116,
+    "manifest_unavailable": 22
   },
   "attempts_this_run": 12,
   "known_duration": 138,
