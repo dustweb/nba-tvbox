@@ -1,103 +1,113 @@
 {
-  "checked_at": "2026-12-29T00:40:59+00:00",
+  "checked_at": "2026-12-29T12:50:20+00:00",
   "status": "ok",
   "collections": "ok",
   "samples": [
     {
-      "bvid": "BV1NSej6CEPa",
+      "bvid": "BV1U9bG6dE5W",
       "status": "decode_ok",
-      "date": "2026-09-15",
+      "date": "2026-09-08",
       "kind": "highlight",
-      "duration": 519,
+      "duration": 352,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1VUYr64E7J",
+      "bvid": "BV1QbtT6yELn",
       "status": "decode_ok",
-      "date": "2026-09-14",
+      "date": "2026-09-01",
       "kind": "highlight",
-      "duration": 715,
+      "duration": 214,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1XaJA62ED9",
+      "bvid": "BV1AzEF6HEG7",
       "status": "decode_ok",
-      "date": "2026-06-14",
+      "date": "2026-06-04",
       "kind": "top",
-      "duration": 167,
+      "duration": 86,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1K5Ev6xE99",
+      "bvid": "BV122Vn6BE2k",
       "status": "decode_ok",
-      "date": "2026-06-11",
+      "date": "2026-05-31",
       "kind": "top",
-      "duration": 181,
+      "duration": 95,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1eNEj6UEKu",
+      "bvid": "BV1a3Vb6vEFa",
       "status": "decode_ok",
-      "date": "2026-06-09",
+      "date": "2026-05-29",
       "kind": "top",
-      "duration": 158,
+      "duration": 77,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1uT1SzDE7n",
+      "bvid": "BV1RWYQ6WErG",
       "status": "decode_ok",
-      "date": "2026-11-30",
+      "date": "2026-09-12",
+      "kind": "other",
+      "duration": 404,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1HC3p6aEf7",
+      "status": "decode_ok",
+      "date": "2026-07-30",
       "kind": "highlight",
-      "duration": 307,
+      "duration": 193,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1FZhD6sEjL",
-      "status": "not_public_or_not_official"
-    },
-    {
-      "bvid": "BV15DaA6mE37",
+      "bvid": "BV1XC3W6nEZf",
       "status": "decode_ok",
-      "date": "2026-09-24",
-      "kind": "other",
-      "duration": 1195,
-      "parts": 1,
-      "frames": 12
-    },
-    {
-      "bvid": "BV1Ebhe6gEZv",
-      "status": "decode_ok",
-      "date": "2026-09-21",
+      "date": "2026-07-30",
       "kind": "highlight",
-      "duration": 1461,
+      "duration": 575,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1E2eQ6aEMj",
-      "status": "not_public_or_not_official"
-    },
-    {
-      "bvid": "BV13zYY6hE7k",
+      "bvid": "BV1UU3y6qErK",
       "status": "decode_ok",
-      "date": "2026-09-13",
-      "kind": "other",
-      "duration": 218,
+      "date": "2026-07-29",
+      "kind": "highlight",
+      "duration": 655,
       "parts": 1,
       "frames": 12
     },
     {
-      "bvid": "BV1sm8Y65Etz",
+      "bvid": "BV1Sb3e6rEim",
       "status": "decode_ok",
-      "date": "2026-08-24",
+      "date": "2026-07-28",
       "kind": "other",
-      "duration": 1671,
+      "duration": 68,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1vegf6nEz7",
+      "status": "decode_ok",
+      "date": "2026-07-27",
+      "kind": "highlight",
+      "duration": 183,
+      "parts": 1,
+      "frames": 12
+    },
+    {
+      "bvid": "BV1Vqgf6EExH",
+      "status": "decode_ok",
+      "date": "2026-07-27",
+      "kind": "highlight",
+      "duration": 710,
       "parts": 1,
       "frames": 12
     }
@@ -115,7 +125,7 @@
       "type": "seasons_list",
       "id": 8218969,
       "name": "合集·十佳球",
-      "total": 71
+      "total": 72
     },
     {
       "type": "seasons_list",
@@ -264,49 +274,35 @@
       "count": 20
     },
     {
-      "name": "合集·科比专属频道",
+      "name": "0基础篮球教学",
       "page": 1,
       "status": "ok",
-      "count": 12
+      "count": 9
     },
     {
-      "name": "合集·75大专题片",
-      "page": 2,
+      "name": "合集·慢调美学",
+      "page": 1,
       "status": "ok",
-      "count": 20
+      "count": 5
     }
   ],
-  "candidate_count": 166,
+  "candidate_count": 143,
   "candidate_kinds": {
     "replay": 0,
     "game": 0,
     "fragment": 4,
-    "top": 24,
-    "highlight": 82,
-    "other": 56
+    "top": 23,
+    "highlight": 68,
+    "other": 48
   },
-  "classic_metadata": {
-    "status": "not_checked"
-  },
-  "team_metadata": {
-    "bvid": "BV1iAgY61E9y",
-    "owner": "金州勇士",
-    "owner_mid": 1006662958,
-    "title": "Wiggins In Flight！维金斯勇士生涯炸裂扣篮集锦🤯",
-    "duration": 570,
-    "no_reprint": false,
-    "restricted": false,
-    "checked_at": "2026-12-29T00:40:59+00:00",
-    "status": "metadata_only_identity_review"
-  },
-  "added": 5,
+  "added": 4,
   "long_replay_candidates": 0,
   "game_highlights": 0,
   "game_fragments": 4,
   "archive_cursor_count": 24,
-  "previously_verified": 147,
+  "previously_verified": 146,
   "verified_multipart": 0,
   "verified_parts": 150,
-  "media_budget_used": 10,
+  "media_budget_used": 12,
   "note": "Original upload IDs and metadata only. Decode checks sample video frames; not TV acceptance or full-game proof. On upstream refusal stop requests; retain independently verified unexpired entries, recheck at playback."
 }
