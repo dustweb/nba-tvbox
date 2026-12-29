@@ -1,10 +1,37 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-29T21:08:16+08:00",
+  "updated_at": "2026-12-30T05:14:28+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/29/VIDE3oCLv1mjlYUlmmILdxpa261229.shtml",
       "title": "[NBA]伦德博格关键五分 勇士一分险胜森林狼",
+      "date": "2026-12-29",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/29/VIDE3UPPa8folJNLXrOWY1zP261229.shtml",
+      "title": "[NBA]米切尔闪转腾挪领衔12月29日NBA五佳球",
+      "date": "2026-12-29",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/29/9edd2f4f853c4326a63ad6df510541c3-66550679-1.jpg",
+      "kind": "top",
+      "duration": 84,
+      "checked_at": "2026-12-30T05:14:28+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/29/VIDEPz66NvopVBkNkCl67su1261229.shtml",
+      "title": "[NBA]凯尔特人迎来12连胜",
+      "date": "2026-12-29",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://tv.cctv.com/2026/12/29/VIDEY3fTK1wnI0UnaqtUEQ51261229.shtml",
+      "title": "[NBA]14个赛季等一回 三分无效胜利到手",
       "date": "2026-12-29",
       "image": "",
       "kind": "other",
@@ -183,9 +210,9 @@
       "kind": "long",
       "duration": 5539,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-28T21:44:01+08:00",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata",
-      "failures": 2,
+      "failures": 3,
       "last_error": "http_403"
     },
     {
@@ -319,9 +346,9 @@
       "kind": "long",
       "duration": 5515,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-28T21:44:01+08:00",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata",
-      "failures": 3,
+      "failures": 4,
       "last_error": "http_403"
     },
     {
@@ -561,11 +588,10 @@
       "image": "https://p4.img.cctvpic.com/fmspic/2026/12/23/0788a9282df744968be294cf019187d1-66363841-1.jpg",
       "kind": "long",
       "duration": 5079,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-29T03:06:33+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata",
-      "failures": 6,
-      "last_error": "http_403"
+      "failures": 6
     },
     {
       "url": "https://sports.cctv.com/2026/12/23/VIDEfnQF3V9bVrxJyYCSJoci261223.shtml",
@@ -756,7 +782,7 @@
       "kind": "top",
       "duration": 77,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-26T21:12:07+08:00",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1129,7 +1155,7 @@
       "kind": "highlight",
       "duration": 106,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-26T19:18:59+08:00",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -1611,11 +1637,10 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/16/18589f80e91f450bb6e5a2aca179bc9c-66145035-1.jpg",
       "kind": "long",
       "duration": 6325,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-29T03:06:33+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata",
-      "failures": 12,
-      "last_error": "http_403"
+      "failures": 12
     },
     {
       "url": "https://sports.cctv.com/2026/12/16/VIDE084mqyzTXMsnCEkBjbkz261216.shtml",
@@ -1625,7 +1650,7 @@
       "kind": "highlight",
       "duration": 342,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-26T21:12:07+08:00",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -1644,7 +1669,7 @@
       "kind": "highlight",
       "duration": 65,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-26T21:12:07+08:00",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -2447,11 +2472,10 @@
       "image": "https://p3.img.cctvpic.com/fmspic/2026/12/09/b03abe4e3b394b18b1606b4bd85e9b91-65856243-1.jpg",
       "kind": "long",
       "duration": 6021,
-      "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-29T03:06:33+08:00",
+      "probe_status": "not_rechecked",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata",
-      "failures": 17,
-      "last_error": "http_403"
+      "failures": 17
     },
     {
       "url": "https://sports.cctv.com/2026/12/09/VIDE6LR87S2mz18dJSdJpWxv261209.shtml",
@@ -2461,7 +2485,7 @@
       "kind": "highlight",
       "duration": 195,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-26T21:12:07+08:00",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -2948,9 +2972,9 @@
       "kind": "long",
       "duration": 5849,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-28T21:44:01+08:00",
+      "checked_at": "2026-12-30T05:14:28+08:00",
       "duration_source": "official_metadata",
-      "failures": 23,
+      "failures": 24,
       "last_error": "http_403"
     },
     {
@@ -3180,14 +3204,6 @@
       "url": "https://sports.cctv.com/2026/12/02/VIDE9I5VDeXJCc4To5bRyuu7261202.shtml",
       "title": "[NBA]戈贝尔脑后传球 库明加跟进上篮得手",
       "date": "2026-12-02",
-      "image": "",
-      "kind": "other",
-      "duration": 0
-    },
-    {
-      "url": "https://tv.cctv.com/2026/11/29/VIDEuqEG6J2fFyZDnRhxscIF261129.shtml",
-      "title": "[NBA]雷霆遭遇四连败",
-      "date": "2026-11-29",
       "image": "",
       "kind": "other",
       "duration": 0
