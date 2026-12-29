@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:27:15+00:00",
+  "updated_at": "2026-12-29T00:40:59+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -392,6 +392,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-17T11:05:48+00:00"
+    },
+    {
+      "id": "BV1uT1SzDE7n",
+      "bvid": "BV1uT1SzDE7n",
+      "cid": 44040520498,
+      "owner_mid": 1744580599,
+      "title": "最后一舞！科比15-16赛季高光集锦回顾🎬",
+      "date": "2026-11-30",
+      "pubdate": 1796040000,
+      "duration": 307,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1uT1SzDE7n/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 44040520498,
+          "duration": 307,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-29T00:40:59+00:00"
     },
     {
       "id": "BV1Sb1DzsEjR",
@@ -1751,6 +1774,29 @@
       "checked_at": "2026-12-19T19:53:33+00:00"
     },
     {
+      "id": "BV15DaA6mE37",
+      "bvid": "BV15DaA6mE37",
+      "cid": 42158459918,
+      "owner_mid": 1744580599,
+      "title": "詹姆斯，只是略懂“火锅”！",
+      "date": "2026-09-24",
+      "pubdate": 1790251200,
+      "duration": 1195,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV15DaA6mE37/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42158459918,
+          "duration": 1195,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-29T00:40:59+00:00"
+    },
+    {
       "id": "BV1ZsaP6WEV4",
       "bvid": "BV1ZsaP6WEV4",
       "cid": 42156753265,
@@ -1795,6 +1841,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-19T19:53:33+00:00"
+    },
+    {
+      "id": "BV1Ebhe6gEZv",
+      "bvid": "BV1Ebhe6gEZv",
+      "cid": 42070510384,
+      "owner_mid": 1744580599,
+      "title": "传奇落幕，曼巴永恒♾️24分钟回顾科比最后一个赛季",
+      "date": "2026-09-21",
+      "pubdate": 1789988400,
+      "duration": 1461,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1Ebhe6gEZv/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 42070510384,
+          "duration": 1461,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-29T00:40:59+00:00"
     },
     {
       "id": "BV1HPhv6jEiS",
@@ -2001,7 +2070,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-15T12:49:42+00:00"
+      "checked_at": "2026-12-29T00:40:59+00:00"
     },
     {
       "id": "BV1QVYr6nE3s",
@@ -2047,7 +2116,30 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-15T12:49:42+00:00"
+      "checked_at": "2026-12-29T00:40:59+00:00"
+    },
+    {
+      "id": "BV13zYY6hE7k",
+      "bvid": "BV13zYY6hE7k",
+      "cid": 41846047582,
+      "owner_mid": 1744580599,
+      "title": "曼巴精神永存！致敬科比MV-because of you！",
+      "date": "2026-09-13",
+      "pubdate": 1789297200,
+      "duration": 218,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV13zYY6hE7k/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41846047582,
+          "duration": 218,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-29T00:40:59+00:00"
     },
     {
       "id": "BV1oTYe63Eog",
@@ -2416,6 +2508,29 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-18T20:38:52+00:00"
+    },
+    {
+      "id": "BV1sm8Y65Etz",
+      "bvid": "BV1sm8Y65Etz",
+      "cid": 41206744923,
+      "owner_mid": 1744580599,
+      "title": "81分屠龙之夜——20年之后，神迹再回眸！",
+      "date": "2026-08-24",
+      "pubdate": 1787569200,
+      "duration": 1671,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1sm8Y65Etz/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41206744923,
+          "duration": 1671,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-29T00:40:59+00:00"
     },
     {
       "id": "BV1s18Y61EsH",
@@ -3330,52 +3445,6 @@
           "page": 1,
           "cid": 40460553198,
           "duration": 599,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-25T21:23:23+00:00"
-    },
-    {
-      "id": "BV1HC3p6aEf7",
-      "bvid": "BV1HC3p6aEf7",
-      "cid": 40425950886,
-      "owner_mid": 1744580599,
-      "title": "“小飞侠”横空出世！科比1997夺得扣篮大赛冠军",
-      "date": "2026-07-30",
-      "pubdate": 1785412800,
-      "duration": 193,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1HC3p6aEf7/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40425950886,
-          "duration": 193,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-25T21:23:23+00:00"
-    },
-    {
-      "id": "BV1XC3W6nEZf",
-      "bvid": "BV1XC3W6nEZf",
-      "cid": 40424311764,
-      "owner_mid": 1744580599,
-      "title": "天马行空！NBA赛场上那些想象力十足的杂耍妙传",
-      "date": "2026-07-30",
-      "pubdate": 1785409200,
-      "duration": 575,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1XC3W6nEZf/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 40424311764,
-          "duration": 575,
           "frames": 12
         }
       ],
