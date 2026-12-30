@@ -1,6 +1,6 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2026-12-30T10:43:56+08:00",
+  "updated_at": "2026-12-30T19:55:34+08:00",
   "items": [
     {
       "url": "https://tv.cctv.com/2026/12/30/VIDEbD0fWuXXzToZGtbuK4Bc261230.shtml",
@@ -16,6 +16,198 @@
       "date": "2026-12-30",
       "image": "",
       "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEQ7yWLYDooVQLicnujrZc261230.shtml",
+      "title": "[NBA]常规赛12月30日：火箭VS湖人",
+      "date": "2026-12-30",
+      "image": "https://p5.img.cctvpic.com/fmspic/2026/12/30/c4c0b7365e4b426e9abac88f75569f1c-66583771-1.jpg",
+      "kind": "long",
+      "duration": 6069,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEfWpzVHu4oCahpbZxbfA2261230.shtml",
+      "title": "[NBA]常规赛12月30日：火箭VS湖人 申京集锦",
+      "date": "2026-12-30",
+      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/30/ca35112088cd4a7f886a66375e4d14c8-66583865-1.jpg",
+      "kind": "highlight",
+      "duration": 97,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEVZ6kHuTTjUY3EBy3kTBV261230.shtml",
+      "title": "[NBA]常规赛12月30日：火箭VS湖人 杜兰特集锦",
+      "date": "2026-12-30",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/30/b47fc3c2f7ed464b8efc37b9272ba3ee-66583875-1.jpg",
+      "kind": "highlight",
+      "duration": 54,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEiDEmWKieFKTZb5xzyjuN261230.shtml",
+      "title": "[NBA]常规赛12月30日：火箭VS湖人 东契奇集锦",
+      "date": "2026-12-30",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/30/13885912e2cb4f50ba11f7937e4a5c72-66583741-1.jpg",
+      "kind": "highlight",
+      "duration": 181,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEDWBOTZIffJRdIofmAIUk261230.shtml",
+      "title": "[NBA]常规赛12月30日：火箭VS湖人 集锦",
+      "date": "2026-12-30",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/30/6658e93c5e30447cb8d9b070b7bf8480-66583701-1.jpg",
+      "kind": "highlight",
+      "duration": 154,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEtBvqzJreD6pa5NVSLiZn261230.shtml",
+      "title": "[NBA]常规赛12月29日：骑士VS凯尔特人 比赛回顾",
+      "date": "2026-12-30",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/30/064b8b2d08e24a8496e4d8ef75570422-66582587-1.jpg",
+      "kind": "highlight",
+      "duration": 133,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEM3RzPLOApGaFhddIRXxf261230.shtml",
+      "title": "[NBA]杜兰特推反击 长驱直入双手暴扣",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEspsojrSIyzMVnOBS1F0K261230.shtml",
+      "title": "[NBA]常规赛12月29日：鹈鹕VS猛龙 比赛回顾",
+      "date": "2026-12-30",
+      "image": "https://p3.img.cctvpic.com/fmspic/2026/12/30/706dc0ead5e34a0784d31d6d2d0feebc-66582065-1.jpg",
+      "kind": "highlight",
+      "duration": 76,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEycIVy2QzCe96M0wn98rX261230.shtml",
+      "title": "[NBA]湖人快速反击 里夫斯助拉拉维亚打成2+1",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEWgOZZrsNLUYrzxfyoblB261230.shtml",
+      "title": "[NBA]常规赛12月29日：勇士VS太阳 比赛回顾",
+      "date": "2026-12-30",
+      "image": "https://p2.img.cctvpic.com/fmspic/2026/12/30/3923383c6796447683dddf0fad0a7ce8-66581291-1.jpg",
+      "kind": "highlight",
+      "duration": 166,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDErB04MuPoXv8qVePkopHE261230.shtml",
+      "title": "[NBA]斯玛特抢断反击 助阿门轻松得分",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDE6CrfOOHyONwXvKl38GV6261230.shtml",
+      "title": "[NBA]常规赛12月29日：森林狼VS掘金 比赛回顾",
+      "date": "2026-12-30",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/30/27736072788344558ca0fbd6d1d5b81f-66580651-1.jpg",
+      "kind": "highlight",
+      "duration": 178,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEC6fGq0TZfJlmIf503Xmr261230.shtml",
+      "title": "[NBA]火箭多点开花 谢泼德追身三分打停湖人",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDE8JvmOqUi6xSRyPBFElL3261230.shtml",
+      "title": "[NBA]阿门突分外线 斯玛特侧翼三分稳稳命中",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEExblO8AoI7pgN48Cu0Kf261230.shtml",
+      "title": "[NBA]东契奇手感火热 三分线外突施冷箭",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDE99xy8g90QDFa89GHWgFJ261230.shtml",
+      "title": "[NBA]凯斯勒手递手传球 东契奇对抗抛投打进加罚",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDE1NxQRjasYKLlFbiubhcq261230.shtml",
+      "title": "[NBA]杜兰特假投真传 范弗里特底角三分一击即中",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEccL7SbzXTdHwrxKt5Xkl261230.shtml",
+      "title": "[NBA]申京快速突破 举火烧天上篮打进",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEZKOdsw5wGA2gfwFUdaew261230.shtml",
+      "title": "[NBA]常规赛12月28日：雷霆VS火箭 比赛回顾",
+      "date": "2026-12-30",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/30/bf1eddb60820475c88a51bb8fce5acce-66579785-1.jpg",
+      "kind": "highlight",
+      "duration": 82,
+      "checked_at": "2026-12-30T19:55:34+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2026/12/30/VIDEXOx3csLnUZ6hoLdqWIxV261230.shtml",
+      "title": "[NBA]常规赛12月28日：灰熊VS湖人 比赛回顾",
+      "date": "2026-12-30",
+      "image": "",
+      "kind": "highlight",
       "duration": 0
     },
     {
@@ -1882,9 +2074,9 @@
       "kind": "long",
       "duration": 6786,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-29T10:59:28+08:00",
+      "checked_at": "2026-12-30T19:55:34+08:00",
       "duration_source": "official_metadata",
-      "failures": 14,
+      "failures": 15,
       "last_error": "http_403"
     },
     {
@@ -2824,9 +3016,9 @@
       "kind": "long",
       "duration": 5739,
       "probe_status": "manifest_unavailable",
-      "checked_at": "2026-12-29T10:59:28+08:00",
+      "checked_at": "2026-12-30T19:55:34+08:00",
       "duration_source": "official_metadata",
-      "failures": 19,
+      "failures": 20,
       "last_error": "http_403"
     },
     {
