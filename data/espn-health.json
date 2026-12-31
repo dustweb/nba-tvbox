@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-31T09:29:27+00:00",
+  "checked_at": "2026-12-31T12:45:06+00:00",
   "status": "no_verified_media",
   "verified_mp4": 0,
   "categories": {},
   "counts": {
     "completed_events": 17,
     "scoreboard_days_ok": 4,
-    "summaries_attempted": 8,
+    "summaries_attempted": 6,
     "eligible_candidates": 0
   },
   "scoreboard_days": {
@@ -16,12 +16,12 @@
     "20261228": "ok"
   },
   "filter_reasons": {
-    "videos_seen": 57,
-    "explicit_access_restriction": 57
+    "videos_seen": 38,
+    "explicit_access_restriction": 38
   },
   "summary_schema": [
     {
-      "event_id": "401910220",
+      "event_id": "401910214",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -44,7 +44,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 10,
+      "videos_count": 17,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -64,7 +64,50 @@
       ]
     },
     {
-      "event_id": "401910221",
+      "event_id": "401910215",
+      "summary_fields": [
+        "againstTheSpread",
+        "article",
+        "boxscore",
+        "broadcasts",
+        "format",
+        "gameInfo",
+        "header",
+        "injuries",
+        "leaders",
+        "meta",
+        "news",
+        "odds",
+        "pickcenter",
+        "plays",
+        "seasonseries",
+        "standings",
+        "videos",
+        "wallclockAvailable",
+        "winprobability"
+      ],
+      "videos_type": "list",
+      "videos_count": 1,
+      "first_video_fields": [
+        "ad",
+        "cerebroId",
+        "description",
+        "deviceRestrictions",
+        "duration",
+        "geoRestrictions",
+        "headline",
+        "id",
+        "lastModified",
+        "links",
+        "originalPublishDate",
+        "source",
+        "thumbnail",
+        "timeRestrictions",
+        "tracking"
+      ]
+    },
+    {
+      "event_id": "401910216",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -107,7 +150,7 @@
       ]
     },
     {
-      "event_id": "401910222",
+      "event_id": "401910217",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -130,50 +173,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 6,
-      "first_video_fields": [
-        "ad",
-        "cerebroId",
-        "description",
-        "deviceRestrictions",
-        "duration",
-        "geoRestrictions",
-        "headline",
-        "id",
-        "lastModified",
-        "links",
-        "originalPublishDate",
-        "source",
-        "thumbnail",
-        "timeRestrictions",
-        "tracking"
-      ]
-    },
-    {
-      "event_id": "401910223",
-      "summary_fields": [
-        "againstTheSpread",
-        "article",
-        "boxscore",
-        "broadcasts",
-        "format",
-        "gameInfo",
-        "header",
-        "injuries",
-        "leaders",
-        "meta",
-        "news",
-        "odds",
-        "pickcenter",
-        "plays",
-        "seasonseries",
-        "standings",
-        "videos",
-        "wallclockAvailable",
-        "winprobability"
-      ],
-      "videos_type": "list",
-      "videos_count": 12,
+      "videos_count": 5,
       "first_video_fields": [
         "ad",
         "cerebroId",

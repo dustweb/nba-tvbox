@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T12:26:55+00:00",
+  "checked_at": "2026-12-31T12:45:14+00:00",
   "decoded_count": 5,
   "recent_count": 0,
   "discovery": {
@@ -27,11 +27,6 @@
       },
       {
         "source": "https://www.nba.com/news/visualizing-the-game-statistical-leaders-2026",
-        "status": "ok",
-        "candidates": 0
-      },
-      {
-        "source": "https://www.nba.com/news/nba-fantasy-salary-cap-edition-week-10-recap",
         "status": "ok",
         "candidates": 0
       }
