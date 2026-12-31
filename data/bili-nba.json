@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:31:37+00:00",
+  "updated_at": "2026-12-31T21:58:07+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -897,7 +897,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-18T10:40:20+00:00"
+      "checked_at": "2026-12-31T21:58:07+00:00"
     },
     {
       "id": "BV1CQso6cE7x",
@@ -966,7 +966,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-18T10:40:20+00:00"
+      "checked_at": "2026-12-31T21:58:07+00:00"
     },
     {
       "id": "BV16RHP6qEd4",
@@ -3361,96 +3361,96 @@
       "checked_at": "2026-12-29T12:50:20+00:00"
     },
     {
-      "id": "BV1X8NY6bEtA",
-      "bvid": "BV1X8NY6bEtA",
-      "cid": 39958218430,
+      "id": "BV1UU3y6qErK",
+      "bvid": "BV1UU3y6qErK",
+      "cid": 40397704181,
       "owner_mid": 1744580599,
-      "title": "风骚的传球大师！每球都是艺术！纳什生涯十大助攻名场面！",
-      "date": "2026-07-15",
-      "pubdate": 1784106000,
-      "duration": 170,
+      "title": "从8号到24号，从小飞侠到黑曼巴！科比生涯40佳球回顾！",
+      "date": "2026-07-29",
+      "pubdate": 1785315600,
+      "duration": 655,
       "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1X8NY6bEtA/",
+      "source": "https://www.bilibili.com/video/BV1UU3y6qErK/",
       "parts": [
         {
           "page": 1,
-          "cid": 39958218430,
-          "duration": 170,
+          "cid": 40397704181,
+          "duration": 655,
           "frames": 12
         }
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-31T12:31:37+00:00"
+      "checked_at": "2026-12-31T21:58:07+00:00"
     },
     {
-      "id": "BV1WTNY6LELv",
-      "bvid": "BV1WTNY6LELv",
-      "cid": 39959595127,
+      "id": "BV1Sb3e6rEim",
+      "bvid": "BV1Sb3e6rEim",
+      "cid": 40363557599,
       "owner_mid": 1744580599,
-      "title": "0基础篮球教学！NBA教练教你罚球小技巧！",
-      "date": "2026-07-15",
-      "pubdate": 1784098800,
-      "duration": 76,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1WTNY6LELv/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 39959595127,
-          "duration": 76,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-31T12:31:37+00:00"
-    },
-    {
-      "id": "BV1ghN96JEU4",
-      "bvid": "BV1ghN96JEU4",
-      "cid": 39934823821,
-      "owner_mid": 1744580599,
-      "title": "紫金永恒的传奇！科比-布莱恩特黑曼巴生涯高燃混剪！",
-      "date": "2026-07-14",
-      "pubdate": 1784019600,
-      "duration": 1157,
+      "title": "伤病无法困住圣保罗｜抢七大战保罗拖着伤腿抛投绝杀马刺",
+      "date": "2026-07-28",
+      "pubdate": 1785222000,
+      "duration": 68,
       "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1ghN96JEU4/",
+      "source": "https://www.bilibili.com/video/BV1Sb3e6rEim/",
       "parts": [
         {
           "page": 1,
-          "cid": 39934823821,
-          "duration": 1157,
+          "cid": 40363557599,
+          "duration": 68,
           "frames": 12
         }
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-31T12:31:37+00:00"
+      "checked_at": "2026-12-31T21:58:07+00:00"
     },
     {
-      "id": "BV1L7NQ6nETS",
-      "bvid": "BV1L7NQ6nETS",
-      "cid": 39931742852,
+      "id": "BV1vegf6nEz7",
+      "bvid": "BV1vegf6nEz7",
+      "cid": 40334000869,
       "owner_mid": 1744580599,
-      "title": "进来学绝活！NBA中投王投篮动作拆解，教你学会稳定出手！",
-      "date": "2026-07-14",
-      "pubdate": 1784012400,
-      "duration": 193,
+      "title": "白马长枪！麦迪职业生涯十佳扣篮，看看有没有你印象中那球？",
+      "date": "2026-07-27",
+      "pubdate": 1785142800,
+      "duration": 183,
       "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1L7NQ6nETS/",
+      "source": "https://www.bilibili.com/video/BV1vegf6nEz7/",
       "parts": [
         {
           "page": 1,
-          "cid": 39931742852,
-          "duration": 193,
+          "cid": 40334000869,
+          "duration": 183,
           "frames": 12
         }
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-31T12:31:37+00:00"
+      "checked_at": "2026-12-31T21:58:07+00:00"
+    },
+    {
+      "id": "BV1Vqgf6EExH",
+      "bvid": "BV1Vqgf6EExH",
+      "cid": 40332952377,
+      "owner_mid": 1744580599,
+      "title": "暴力美学！锡安职业生涯50大扣篮火热来袭！🔥",
+      "date": "2026-07-27",
+      "pubdate": 1785135600,
+      "duration": 710,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1Vqgf6EExH/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40332952377,
+          "duration": 710,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-31T21:58:07+00:00"
     }
   ]
 }
