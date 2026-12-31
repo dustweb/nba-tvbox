@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:00:44+00:00",
+  "updated_at": "2026-12-31T12:31:37+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -46,7 +46,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-17T11:05:48+00:00"
+      "checked_at": "2026-12-31T12:31:37+00:00"
     },
     {
       "id": "BV1aNUPzKEzz",
@@ -279,29 +279,6 @@
       "checked_at": "2026-12-25T21:23:23+00:00"
     },
     {
-      "id": "BV1F3kpzpEv4",
-      "bvid": "BV1F3kpzpEv4",
-      "cid": 44159862370,
-      "owner_mid": 1744580599,
-      "title": "12月4日十佳球：克莱创三分纪录 迪班萨空接展示天赋！",
-      "date": "2026-12-04",
-      "pubdate": 1796371545,
-      "duration": 146,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1F3kpzpEv4/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 44159862370,
-          "duration": 146,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-16T23:08:29+00:00"
-    },
-    {
       "id": "BV16tkkzGEmt",
       "bvid": "BV16tkkzGEmt",
       "cid": 44127946632,
@@ -323,29 +300,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-18T20:38:52+00:00"
-    },
-    {
-      "id": "BV1MGkkzWEMc",
-      "bvid": "BV1MGkkzWEMc",
-      "cid": 44130438195,
-      "owner_mid": 1744580599,
-      "title": "12月3日十佳球：马拉一飞冲天无视防守、海兰漂移中投绝杀老东家！",
-      "date": "2026-12-03",
-      "pubdate": 1796283691,
-      "duration": 162,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1MGkkzWEMc/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 44130438195,
-          "duration": 162,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-16T23:08:29+00:00"
     },
     {
       "id": "BV1ua1rzaErT",
@@ -392,29 +346,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-21T12:01:54+00:00"
-    },
-    {
-      "id": "BV1T61azNEav",
-      "bvid": "BV1T61azNEav",
-      "cid": 44071913624,
-      "owner_mid": 1744580599,
-      "title": "12月1日十佳球：东契奇脑后妙传 里德隔扣萨尔",
-      "date": "2026-12-01",
-      "pubdate": 1796115600,
-      "duration": 147,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1T61azNEav/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 44071913624,
-          "duration": 147,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-17T11:05:48+00:00"
     },
     {
       "id": "BV1uT1SzDE7n",
@@ -486,29 +417,6 @@
       "checked_at": "2026-12-18T20:38:52+00:00"
     },
     {
-      "id": "BV1si1jzQEef",
-      "bvid": "BV1si1jzQEef",
-      "cid": 44018303058,
-      "owner_mid": 1744580599,
-      "title": "11月29日十佳球：科比-怀特小防大逆天封盖 申京顺下暴扣无视防守！",
-      "date": "2026-11-29",
-      "pubdate": 1795935201,
-      "duration": 140,
-      "kind": "top",
-      "source": "https://www.bilibili.com/video/BV1si1jzQEef/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 44018303058,
-          "duration": 140,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-17T11:05:48+00:00"
-    },
-    {
       "id": "BV1qS1AziE6i",
       "bvid": "BV1qS1AziE6i",
       "cid": 43984292540,
@@ -552,7 +460,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-17T20:39:18+00:00"
+      "checked_at": "2026-12-31T12:31:37+00:00"
     },
     {
       "id": "BV1Moymz1ESK",
@@ -575,7 +483,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-17T20:39:18+00:00"
+      "checked_at": "2026-12-31T12:31:37+00:00"
     },
     {
       "id": "BV1dNyBzbEbj",
@@ -3451,6 +3359,98 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-29T12:50:20+00:00"
+    },
+    {
+      "id": "BV1X8NY6bEtA",
+      "bvid": "BV1X8NY6bEtA",
+      "cid": 39958218430,
+      "owner_mid": 1744580599,
+      "title": "风骚的传球大师！每球都是艺术！纳什生涯十大助攻名场面！",
+      "date": "2026-07-15",
+      "pubdate": 1784106000,
+      "duration": 170,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1X8NY6bEtA/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39958218430,
+          "duration": 170,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-31T12:31:37+00:00"
+    },
+    {
+      "id": "BV1WTNY6LELv",
+      "bvid": "BV1WTNY6LELv",
+      "cid": 39959595127,
+      "owner_mid": 1744580599,
+      "title": "0基础篮球教学！NBA教练教你罚球小技巧！",
+      "date": "2026-07-15",
+      "pubdate": 1784098800,
+      "duration": 76,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1WTNY6LELv/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39959595127,
+          "duration": 76,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-31T12:31:37+00:00"
+    },
+    {
+      "id": "BV1ghN96JEU4",
+      "bvid": "BV1ghN96JEU4",
+      "cid": 39934823821,
+      "owner_mid": 1744580599,
+      "title": "紫金永恒的传奇！科比-布莱恩特黑曼巴生涯高燃混剪！",
+      "date": "2026-07-14",
+      "pubdate": 1784019600,
+      "duration": 1157,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1ghN96JEU4/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39934823821,
+          "duration": 1157,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-31T12:31:37+00:00"
+    },
+    {
+      "id": "BV1L7NQ6nETS",
+      "bvid": "BV1L7NQ6nETS",
+      "cid": 39931742852,
+      "owner_mid": 1744580599,
+      "title": "进来学绝活！NBA中投王投篮动作拆解，教你学会稳定出手！",
+      "date": "2026-07-14",
+      "pubdate": 1784012400,
+      "duration": 193,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1L7NQ6nETS/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 39931742852,
+          "duration": 193,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2026-12-31T12:31:37+00:00"
     }
   ]
 }
