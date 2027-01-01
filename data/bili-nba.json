@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:58:07+00:00",
+  "updated_at": "2027-01-01T12:58:53+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -184,7 +184,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
+      "checked_at": "2027-01-01T12:58:53+00:00"
     },
     {
       "id": "BV1WmCMzsE5X",
@@ -299,7 +299,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
+      "checked_at": "2027-01-01T12:58:53+00:00"
     },
     {
       "id": "BV1ua1rzaErT",
@@ -2165,52 +2165,6 @@
       "checked_at": "2026-12-29T12:50:20+00:00"
     },
     {
-      "id": "BV1mUbJ6GEzA",
-      "bvid": "BV1mUbJ6GEzA",
-      "cid": 41629058820,
-      "owner_mid": 1744580599,
-      "title": "NBA特笑：库里之歌 | 狂拽酷炫三分球，让你膜拜没理由！",
-      "date": "2026-09-06",
-      "pubdate": 1788696000,
-      "duration": 35,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1mUbJ6GEzA/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 41629058820,
-          "duration": 35,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T10:40:20+00:00"
-    },
-    {
-      "id": "BV1D6t16SETC",
-      "bvid": "BV1D6t16SETC",
-      "cid": 41597210122,
-      "owner_mid": 1744580599,
-      "title": "大风吹来了____？芬森&老詹那些年的爱恨情仇！",
-      "date": "2026-09-05",
-      "pubdate": 1788609600,
-      "duration": 38,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1D6t16SETC/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 41597210122,
-          "duration": 38,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T10:40:20+00:00"
-    },
-    {
       "id": "BV1QbtT6yELn",
       "bvid": "BV1QbtT6yELn",
       "cid": 41479309254,
@@ -3451,6 +3405,52 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-31T21:58:07+00:00"
+    },
+    {
+      "id": "BV1dugZ6mEWS",
+      "bvid": "BV1dugZ6mEWS",
+      "cid": 40338459383,
+      "owner_mid": 1744580599,
+      "title": "詹姆斯波普76人重聚——一起来杯好茶摇一摇🥤",
+      "date": "2026-07-27",
+      "pubdate": 1785132780,
+      "duration": 23,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1dugZ6mEWS/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40338459383,
+          "duration": 23,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T12:58:53+00:00"
+    },
+    {
+      "id": "BV1jhgf6pEtv",
+      "bvid": "BV1jhgf6pEtv",
+      "cid": 40333804227,
+      "owner_mid": 1744580599,
+      "title": "乔大将军！乔治生涯风车扣篮集锦！",
+      "date": "2026-07-27",
+      "pubdate": 1785128400,
+      "duration": 219,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1jhgf6pEtv/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40333804227,
+          "duration": 219,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T12:58:53+00:00"
     }
   ]
 }
