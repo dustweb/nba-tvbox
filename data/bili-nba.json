@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:58:53+00:00",
+  "updated_at": "2027-01-01T22:21:09+00:00",
   "owner_mid": 1744580599,
   "items": [
     {
@@ -69,7 +69,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-19T10:11:20+00:00"
+      "checked_at": "2027-01-01T22:21:09+00:00"
     },
     {
       "id": "BV1D6yTzPEEW",
@@ -302,29 +302,6 @@
       "checked_at": "2027-01-01T12:58:53+00:00"
     },
     {
-      "id": "BV1ua1rzaErT",
-      "bvid": "BV1ua1rzaErT",
-      "cid": 44094459009,
-      "owner_mid": 1744580599,
-      "title": "杨少侠初出江湖！特雷-杨抛投准绝杀，助老鹰险胜76人！",
-      "date": "2026-12-02",
-      "pubdate": 1796212800,
-      "duration": 236,
-      "kind": "fragment",
-      "source": "https://www.bilibili.com/video/BV1ua1rzaErT/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 44094459009,
-          "duration": 236,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
-    },
-    {
       "id": "BV17i1kzmEoD",
       "bvid": "BV17i1kzmEoD",
       "cid": 44104355620,
@@ -394,29 +371,6 @@
       "checked_at": "2026-12-21T23:07:21+00:00"
     },
     {
-      "id": "BV1jS15zNESF",
-      "bvid": "BV1jS15zNESF",
-      "cid": 44012014980,
-      "owner_mid": 1744580599,
-      "title": "巅峰火箭登！哈登狂砍48分带领火箭加时21分逆转湖人",
-      "date": "2026-11-29",
-      "pubdate": 1795953600,
-      "duration": 320,
-      "kind": "fragment",
-      "source": "https://www.bilibili.com/video/BV1jS15zNESF/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 44012014980,
-          "duration": 320,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
-    },
-    {
       "id": "BV1qS1AziE6i",
       "bvid": "BV1qS1AziE6i",
       "cid": 43984292540,
@@ -484,29 +438,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-31T12:31:37+00:00"
-    },
-    {
-      "id": "BV1dNyBzbEbj",
-      "bvid": "BV1dNyBzbEbj",
-      "cid": 43904008273,
-      "owner_mid": 1744580599,
-      "title": "瀚海擎天柱！阿尔德里奇56分鏖战双加时率马刺胜雷霆",
-      "date": "2026-11-25",
-      "pubdate": 1795608000,
-      "duration": 414,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1dNyBzbEbj/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 43904008273,
-          "duration": 414,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
     },
     {
       "id": "BV1JCy6z3Enh",
@@ -601,29 +532,6 @@
       "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
-      "id": "BV1xtsv6ME3y",
-      "bvid": "BV1xtsv6ME3y",
-      "cid": 43755635557,
-      "owner_mid": 1744580599,
-      "title": "大心脏！2018.11.25对阵篮网！巴特勒撤步三分准绝杀！",
-      "date": "2026-11-20",
-      "pubdate": 1795176000,
-      "duration": 312,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1xtsv6ME3y/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 43755635557,
-          "duration": 312,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
-    },
-    {
       "id": "BV1Z8sb6rEro",
       "bvid": "BV1Z8sb6rEro",
       "cid": 43733028324,
@@ -647,29 +555,6 @@
       "checked_at": "2026-12-28T13:27:15+00:00"
     },
     {
-      "id": "BV1Lcsg6SEm3",
-      "bvid": "BV1Lcsg6SEm3",
-      "cid": 43676405691,
-      "owner_mid": 1744580599,
-      "title": "76人vs黄蜂对攻大战！肯巴-沃克空砍60分，巴特勒加时三分定胜负",
-      "date": "2026-11-17",
-      "pubdate": 1794916800,
-      "duration": 744,
-      "kind": "fragment",
-      "source": "https://www.bilibili.com/video/BV1Lcsg6SEm3/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 43676405691,
-          "duration": 744,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
-    },
-    {
       "id": "BV1joWv6sE5h",
       "bvid": "BV1joWv6sE5h",
       "cid": 26034773976,
@@ -691,29 +576,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-25T21:23:23+00:00"
-    },
-    {
-      "id": "BV1VoW96TEXG",
-      "bvid": "BV1VoW96TEXG",
-      "cid": 26034052715,
-      "owner_mid": 1744580599,
-      "title": "神的武器🤖一锤定音！伦纳德后仰跳投准绝杀篮网",
-      "date": "2026-11-12",
-      "pubdate": 1794484800,
-      "duration": 318,
-      "kind": "other",
-      "source": "https://www.bilibili.com/video/BV1VoW96TEXG/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 26034052715,
-          "duration": 318,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
     },
     {
       "id": "BV1YcW16kEGL",
@@ -760,52 +622,6 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2026-12-27T11:17:16+00:00"
-    },
-    {
-      "id": "BV13E4m1978w",
-      "bvid": "BV13E4m1978w",
-      "cid": 43423500909,
-      "owner_mid": 1744580599,
-      "title": "Luka Magic🪄｜2018.12.23对阵开拓者｜东契奇神仙绝平三分！",
-      "date": "2026-11-08",
-      "pubdate": 1794139200,
-      "duration": 391,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV13E4m1978w/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 43423500909,
-          "duration": 391,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
-    },
-    {
-      "id": "BV1oD476LEnt",
-      "bvid": "BV1oD476LEnt",
-      "cid": 43396564179,
-      "owner_mid": 1744580599,
-      "title": "金州死神时期！18年杜兰特无解轰下51分🔥末节大心脏绝平三分！",
-      "date": "2026-11-07",
-      "pubdate": 1794052800,
-      "duration": 307,
-      "kind": "highlight",
-      "source": "https://www.bilibili.com/video/BV1oD476LEnt/",
-      "parts": [
-        {
-          "page": 1,
-          "cid": 43396564179,
-          "duration": 307,
-          "frames": 12
-        }
-      ],
-      "status": "decode_ok",
-      "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
     },
     {
       "id": "BV1bG4F6EEqx",
@@ -989,7 +805,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
+      "checked_at": "2027-01-01T22:21:09+00:00"
     },
     {
       "id": "BV16Dnt6eEy8",
@@ -2165,6 +1981,52 @@
       "checked_at": "2026-12-29T12:50:20+00:00"
     },
     {
+      "id": "BV1mUbJ6GEzA",
+      "bvid": "BV1mUbJ6GEzA",
+      "cid": 41629058820,
+      "owner_mid": 1744580599,
+      "title": "NBA特笑：库里之歌 | 狂拽酷炫三分球，让你膜拜没理由！",
+      "date": "2026-09-06",
+      "pubdate": 1788696000,
+      "duration": 35,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1mUbJ6GEzA/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41629058820,
+          "duration": 35,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T22:21:09+00:00"
+    },
+    {
+      "id": "BV1D6t16SETC",
+      "bvid": "BV1D6t16SETC",
+      "cid": 41597210122,
+      "owner_mid": 1744580599,
+      "title": "大风吹来了____？芬森&老詹那些年的爱恨情仇！",
+      "date": "2026-09-05",
+      "pubdate": 1788609600,
+      "duration": 38,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1D6t16SETC/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 41597210122,
+          "duration": 38,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T22:21:09+00:00"
+    },
+    {
       "id": "BV1QbtT6yELn",
       "bvid": "BV1QbtT6yELn",
       "cid": 41479309254,
@@ -2323,7 +2185,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-18T20:38:52+00:00"
+      "checked_at": "2027-01-01T22:21:09+00:00"
     },
     {
       "id": "BV1sm8Y65Etz",
@@ -2369,7 +2231,7 @@
       ],
       "status": "decode_ok",
       "frames": 12,
-      "checked_at": "2026-12-19T10:11:20+00:00"
+      "checked_at": "2027-01-01T22:21:09+00:00"
     },
     {
       "id": "BV18i8Y6QEPg",
@@ -3451,6 +3313,144 @@
       "status": "decode_ok",
       "frames": 12,
       "checked_at": "2027-01-01T12:58:53+00:00"
+    },
+    {
+      "id": "BV1oqK46WED2",
+      "bvid": "BV1oqK46WED2",
+      "cid": 40152597932,
+      "owner_mid": 1744580599,
+      "title": "詹姆斯39分三双Carry！回顾15年骑勇G2关键时刻！",
+      "date": "2026-07-21",
+      "pubdate": 1784631600,
+      "duration": 393,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1oqK46WED2/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40152597932,
+          "duration": 393,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T22:21:09+00:00"
+    },
+    {
+      "id": "BV1iLK26gEy4",
+      "bvid": "BV1iLK26gEy4",
+      "cid": 40117931145,
+      "owner_mid": 1744580599,
+      "title": "一球铺平马刺首次冠军之路｜埃利奥特绝境三分绝杀开拓者",
+      "date": "2026-07-20",
+      "pubdate": 1784538000,
+      "duration": 54,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1iLK26gEy4/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40117931145,
+          "duration": 54,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T22:21:09+00:00"
+    },
+    {
+      "id": "BV1z3KU6DEp2",
+      "bvid": "BV1z3KU6DEp2",
+      "cid": 40123698151,
+      "owner_mid": 1744580599,
+      "title": "甲骨文球馆拉开骑勇初代对决序幕｜15年总决赛G1关键时刻",
+      "date": "2026-07-20",
+      "pubdate": 1784534400,
+      "duration": 541,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1z3KU6DEp2/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40123698151,
+          "duration": 541,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T22:21:09+00:00"
+    },
+    {
+      "id": "BV14YK26ZELh",
+      "bvid": "BV14YK26ZELh",
+      "cid": 40116421295,
+      "owner_mid": 1744580599,
+      "title": "洗刷08总决赛的遗憾｜09年总决赛G1科比40分封神表演",
+      "date": "2026-07-20",
+      "pubdate": 1784530800,
+      "duration": 893,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV14YK26ZELh/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40116421295,
+          "duration": 893,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T22:21:09+00:00"
+    },
+    {
+      "id": "BV1BSKv67ERF",
+      "bvid": "BV1BSKv67ERF",
+      "cid": 40088043720,
+      "owner_mid": 1744580599,
+      "title": "篮筐四颠，一投封神！伦纳德19年G7压哨绝杀76人！",
+      "date": "2026-07-19",
+      "pubdate": 1784444400,
+      "duration": 188,
+      "kind": "other",
+      "source": "https://www.bilibili.com/video/BV1BSKv67ERF/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40088043720,
+          "duration": 188,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T22:21:09+00:00"
+    },
+    {
+      "id": "BV1k7KF6pEvZ",
+      "bvid": "BV1k7KF6pEvZ",
+      "cid": 40059405326,
+      "owner_mid": 1744580599,
+      "title": "三步上篮到底怎么做？NBA教练教你上篮得分技巧！",
+      "date": "2026-07-18",
+      "pubdate": 1784376000,
+      "duration": 157,
+      "kind": "highlight",
+      "source": "https://www.bilibili.com/video/BV1k7KF6pEvZ/",
+      "parts": [
+        {
+          "page": 1,
+          "cid": 40059405326,
+          "duration": 157,
+          "frames": 12
+        }
+      ],
+      "status": "decode_ok",
+      "frames": 12,
+      "checked_at": "2027-01-01T22:21:09+00:00"
     }
   ]
 }
