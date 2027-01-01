@@ -1,12 +1,12 @@
 {
-  "checked_at": "2027-01-01T16:44:37+00:00",
+  "checked_at": "2027-01-01T23:43:18+00:00",
   "status": "no_verified_media",
   "verified_mp4": 0,
   "categories": {},
   "counts": {
     "completed_events": 23,
     "scoreboard_days_ok": 4,
-    "summaries_attempted": 4,
+    "summaries_attempted": 5,
     "eligible_candidates": 0
   },
   "scoreboard_days": {
@@ -16,12 +16,12 @@
     "20261229": "ok"
   },
   "filter_reasons": {
-    "videos_seen": 20,
-    "explicit_access_restriction": 20
+    "videos_seen": 22,
+    "explicit_access_restriction": 22
   },
   "summary_schema": [
     {
-      "event_id": "401910216",
+      "event_id": "401910226",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -44,7 +44,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 5,
+      "videos_count": 4,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "event_id": "401910217",
+      "event_id": "401910227",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -87,7 +87,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 5,
+      "videos_count": 3,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "event_id": "401910218",
+      "event_id": "401910228",
       "summary_fields": [
         "againstTheSpread",
         "article",
@@ -130,7 +130,7 @@
         "winprobability"
       ],
       "videos_type": "list",
-      "videos_count": 5,
+      "videos_count": 6,
       "first_video_fields": [
         "ad",
         "cerebroId",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "event_id": "401910219",
+      "event_id": "401910229",
       "summary_fields": [
         "againstTheSpread",
         "article",
