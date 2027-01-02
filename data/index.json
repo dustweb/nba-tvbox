@@ -1,7 +1,151 @@
 {
   "source": "https://sports.cctv.com/nba/videos/",
-  "updated_at": "2027-01-02T07:43:23+08:00",
+  "updated_at": "2027-01-02T14:27:52+08:00",
   "items": [
+    {
+      "url": "https://tv.cctv.com/2027/01/02/VIDEZ0MlVCZKWCQ53kRWR1fG270102.shtml",
+      "title": "[NBA]新年大战 残阵独行侠客场挑落火箭",
+      "date": "2027-01-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEVvWZ9Kh5MCoRC0ccjLwk270102.shtml",
+      "title": "[NBA]常规赛1月2日：独行侠VS火箭",
+      "date": "2027-01-02",
+      "image": "https://p3.img.cctvpic.com/fmspic/2027/01/02/e25d2e5f357b44498cabaede1688c974-66703109-1.jpg",
+      "kind": "long",
+      "duration": 5780,
+      "checked_at": "2027-01-02T14:27:52+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEFUne2tjMTyvCWxaSFkWD270102.shtml",
+      "title": "[NBA]常规赛1月2日：独行侠VS火箭 集锦",
+      "date": "2027-01-02",
+      "image": "https://p4.img.cctvpic.com/fmspic/2027/01/02/890fd7867c1149c48cd20f1cf0607c24-66703165-1.jpg",
+      "kind": "highlight",
+      "duration": 338,
+      "checked_at": "2027-01-02T14:27:52+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEhTEhRwvSokS22ehiJBHi270102.shtml",
+      "title": "[NBA]阿门接球转移底角 伊森抢射三分命中",
+      "date": "2027-01-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEYfH6PWYbKZOAbfiDURW0270102.shtml",
+      "title": "[NBA]常规赛1月2日：独行侠VS火箭 里萨谢集锦",
+      "date": "2027-01-02",
+      "image": "https://p5.img.cctvpic.com/fmspic/2027/01/02/bf5c026f06be4fdd9d43ee2f7d458c73-66702891-1.jpg",
+      "kind": "highlight",
+      "duration": 61,
+      "checked_at": "2027-01-02T14:27:52+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "manifest_unavailable",
+      "failures": 1,
+      "last_error": "http_403"
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEDr9o5qVowNol1CuxgTeh270102.shtml",
+      "title": "[NBA]常规赛1月2日：独行侠VS火箭 阿尔达马集锦",
+      "date": "2027-01-02",
+      "image": "https://p3.img.cctvpic.com/fmspic/2027/01/02/04efa36aa5ae4b3d8ac53520af7ecfe2-66702873-1.jpg",
+      "kind": "highlight",
+      "duration": 96,
+      "checked_at": "2027-01-02T14:27:52+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDENmr3hYWZuInzf3SN4N2s270102.shtml",
+      "title": "[NBA]阿门持球击地助攻 申京接球转身扣篮",
+      "date": "2027-01-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEzpGKqmA1WeV09PsDP5Rl270102.shtml",
+      "title": "[NBA]常规赛1月2日：独行侠VS火箭 申京集锦",
+      "date": "2027-01-02",
+      "image": "https://p4.img.cctvpic.com/fmspic/2027/01/02/1316e5fbf0dd4deca2cb45595e007480-66702363-1.jpg",
+      "kind": "highlight",
+      "duration": 103,
+      "checked_at": "2027-01-02T14:27:52+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDE0eNmgwAuEl3OfyE8LPeK270102.shtml",
+      "title": "[NBA]常规赛1月2日：独行侠VS火箭 杜兰特集锦",
+      "date": "2027-01-02",
+      "image": "https://p5.img.cctvpic.com/fmspic/2027/01/02/507e1efcd1d8430cabaf15582259cf6a-66702375-1.jpg",
+      "kind": "highlight",
+      "duration": 47,
+      "checked_at": "2027-01-02T14:27:52+08:00",
+      "duration_source": "official_metadata",
+      "probe_status": "not_rechecked"
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEKexTts5udYdEzdJV7N4o270102.shtml",
+      "title": "[NBA]伊森底角突破一穿三 强起上篮打进2+1",
+      "date": "2027-01-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEWY4mBK5JGGzYYYjxVpRO270102.shtml",
+      "title": "[NBA]杜兰特接球打反击 大踏步拉杆上篮2+1",
+      "date": "2027-01-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEBoMCY6DQLOSdgsrp0RDv270102.shtml",
+      "title": "[NBA]杜兰特接球再横移 干拔三分轻松命中",
+      "date": "2027-01-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEdyPaL7VCM0JBGBPnEK1z270102.shtml",
+      "title": "[NBA]萨瑟断球起快攻 一条龙飞身上篮得手",
+      "date": "2027-01-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDEhseavuj8PaLaAqb0mrm2270102.shtml",
+      "title": "[NBA]申京中路加速突进 转身上篮轻松打进",
+      "date": "2027-01-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
+    {
+      "url": "https://sports.cctv.com/2027/01/02/VIDED6uo0szkKVEHF4fqTODz270102.shtml",
+      "title": "[NBA]克莱顿绕掩护突击 西塞顺下空接砸扣",
+      "date": "2027-01-02",
+      "image": "",
+      "kind": "other",
+      "duration": 0
+    },
     {
       "url": "https://tv.cctv.com/2027/01/01/VIDElbseJKJjMXKUnD1SXcGY270101.shtml",
       "title": "[NBA]双核69分 湖人三连胜",
@@ -550,7 +694,7 @@
       "kind": "highlight",
       "duration": 83,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-29T20:38:02+08:00",
+      "checked_at": "2027-01-02T14:27:52+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -570,7 +714,7 @@
       "kind": "highlight",
       "duration": 150,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-29T20:38:02+08:00",
+      "checked_at": "2027-01-02T14:27:52+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -582,7 +726,7 @@
       "kind": "highlight",
       "duration": 168,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-29T20:38:02+08:00",
+      "checked_at": "2027-01-02T14:27:52+08:00",
       "duration_source": "official_metadata",
       "failures": 1
     },
@@ -594,7 +738,7 @@
       "kind": "highlight",
       "duration": 178,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-29T20:38:02+08:00",
+      "checked_at": "2027-01-02T14:27:52+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -938,7 +1082,7 @@
       "kind": "highlight",
       "duration": 129,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-29T20:38:02+08:00",
+      "checked_at": "2027-01-02T14:27:52+08:00",
       "duration_source": "official_metadata"
     },
     {
@@ -957,7 +1101,7 @@
       "kind": "highlight",
       "duration": 113,
       "probe_status": "not_rechecked",
-      "checked_at": "2026-12-29T20:38:02+08:00",
+      "checked_at": "2027-01-02T14:27:52+08:00",
       "duration_source": "official_metadata"
     },
     {
